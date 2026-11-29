@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-28T13:21:35.312Z",
-    "staleAfter": "2026-11-30T13:21:35.312Z",
+    "generatedAt": "2026-11-29T13:37:54.972Z",
+    "staleAfter": "2026-12-01T13:37:54.972Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,26 +10,27 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-11-28T13:21:35.312Z"
+        "retrievedAt": "2026-11-29T13:37:54.972Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-11-28T13:21:35.312Z"
+        "retrievedAt": "2026-11-29T13:37:54.972Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-11-28T13:21:35.312Z"
+        "retrievedAt": "2026-11-29T13:37:54.972Z"
       }
     ],
     "warnings": [
-      "contact-picker: feed votes 3 differed from GitHub 4; GitHub value used.",
-      "initial-letter: feed votes 18 differed from GitHub 19; GitHub value used.",
-      "ink: feed votes 3 differed from GitHub 4; GitHub value used.",
-      "line-clamp: feed votes 63 differed from GitHub 64; GitHub value used.",
-      "text-wrap-pretty: feed votes 35 differed from GitHub 36; GitHub value used.",
-      "webcodecs: feed votes 12 differed from GitHub 13; GitHub value used."
+      "barcode: feed votes 18 differed from GitHub 19; GitHub value used.",
+      "battery: feed votes 7 differed from GitHub 8; GitHub value used.",
+      "container-scroll-state-queries: feed votes 78 differed from GitHub 79; GitHub value used.",
+      "edit-context: feed votes 21 differed from GitHub 22; GitHub value used.",
+      "meta-theme-color: feed votes 17 differed from GitHub 18; GitHub value used.",
+      "web-midi: feed votes 21 differed from GitHub 22; GitHub value used.",
+      "webdriver-bidi: feed votes 4 differed from GitHub 5; GitHub value used."
     ]
   },
   "features": [
@@ -1054,20 +1055,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-10-25",
-          "votes": 276,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.5,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.6
-          }
-        },
-        {
           "date": "2026-10-26",
           "votes": 276,
           "qualifiedAuthors": 3,
@@ -1486,9 +1473,23 @@
             "workaroundBurden": 23.5,
             "composite": 62.9
           }
+        },
+        {
+          "date": "2026-11-28",
+          "votes": 285,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91,
+            "useCaseEvidence": 39.6,
+            "workaroundBurden": 23.5,
+            "composite": 62.9
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:07Z"
+      "lastActivityAt": "2026-11-28T14:36:07Z"
     },
     {
       "id": "attr",
@@ -2087,13 +2088,13 @@
         "firefox",
         "safari"
       ],
-      "votes": 151,
+      "votes": 152,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.16,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 80.8,
+        "voteDemand": 80.9,
         "useCaseEvidence": 40.8,
         "workaroundBurden": 0,
         "composite": 54.7
@@ -2101,11 +2102,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.53,
-        "rationale": "3 distinct qualified authors; 151 issue votes; 50% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 152 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 17,
-        "votes30d": 22,
+        "votes7d": 18,
+        "votes30d": 23,
         "score7d": 3.7,
         "score30d": 15.6
       },
@@ -2254,13 +2255,13 @@
         },
         {
           "date": "2026-10-04",
-          "votes": 151,
+          "votes": 152,
           "qualifiedAuthors": 3,
           "reactionBoost": 0.16,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 80.8,
+            "voteDemand": 80.9,
             "useCaseEvidence": 40.8,
             "workaroundBurden": 0,
             "composite": 54.7
@@ -4409,27 +4410,27 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 21,
+      "votes": 22,
       "qualifiedAuthors": 2,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 49.7,
+        "voteDemand": 50.4,
         "useCaseEvidence": 31.4,
         "workaroundBurden": 0,
-        "composite": 35.9
+        "composite": 36.2
       },
       "confidence": {
         "level": "low",
-        "score": 0.38,
-        "rationale": "2 distinct qualified authors; 21 issue votes; 50% of reviewed comments qualified."
+        "score": 0.39,
+        "rationale": "2 distinct qualified authors; 22 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 3,
-        "votes30d": 5,
-        "score7d": 5.3,
-        "score30d": 6.2
+        "votes7d": 4,
+        "votes30d": 6,
+        "score7d": 5.6,
+        "score30d": 6.5
       },
       "comments": [
         {
@@ -4548,16 +4549,16 @@
         },
         {
           "date": "2026-11-17",
-          "votes": 21,
+          "votes": 22,
           "qualifiedAuthors": 2,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 49.7,
+            "voteDemand": 50.4,
             "useCaseEvidence": 31.4,
             "workaroundBurden": 0,
-            "composite": 35.9
+            "composite": 36.2
           }
         }
       ],
@@ -4816,27 +4817,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 78,
+      "votes": 79,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 70.3,
+        "voteDemand": 70.5,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 35.1
+        "composite": 35.2
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 78 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 79 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
-        "score7d": 0.1,
-        "score30d": 0.1
+        "votes7d": 2,
+        "votes30d": 2,
+        "score7d": 0.2,
+        "score30d": 0.2
       },
       "comments": [
         {
@@ -4891,16 +4892,16 @@
         },
         {
           "date": "2026-11-05",
-          "votes": 78,
+          "votes": 79,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 70.3,
+            "voteDemand": 70.5,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 35.1
+            "composite": 35.2
           }
         }
       ],
@@ -6091,27 +6092,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 21,
+      "votes": 22,
       "qualifiedAuthors": 1,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 49.7,
+        "voteDemand": 50.4,
         "useCaseEvidence": 19.8,
         "workaroundBurden": 0,
-        "composite": 31.8
+        "composite": 32.2
       },
       "confidence": {
         "level": "low",
-        "score": 0.34,
-        "rationale": "1 distinct qualified author; 21 issue votes; 50% of reviewed comments qualified."
+        "score": 0.35,
+        "rationale": "1 distinct qualified author; 22 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 8,
-        "votes30d": 8,
-        "score7d": 10.6,
-        "score30d": 10.6
+        "votes7d": 9,
+        "votes30d": 9,
+        "score7d": 11,
+        "score30d": 11
       },
       "comments": [
         {
@@ -6167,16 +6168,16 @@
         },
         {
           "date": "2026-09-25",
-          "votes": 21,
+          "votes": 22,
           "qualifiedAuthors": 1,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 49.7,
+            "voteDemand": 50.4,
             "useCaseEvidence": 19.8,
             "workaroundBurden": 0,
-            "composite": 31.8
+            "composite": 32.2
           }
         }
       ],
@@ -6257,6 +6258,180 @@
         }
       ],
       "lastActivityAt": "2026-11-02T13:41:26Z"
+    },
+    {
+      "id": "barcode",
+      "slug": "barcode",
+      "title": "Barcode detector",
+      "summary": "The BarcodeDetector API recognizes various barcode formats in images.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 121,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/121"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/barcode/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 19,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0.04,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 48.2,
+        "useCaseEvidence": 20.4,
+        "workaroundBurden": 0,
+        "composite": 31.2
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.29,
+        "rationale": "1 distinct qualified author; 19 issue votes; 25% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 2,
+        "votes30d": 2,
+        "score7d": 0.8,
+        "score30d": 0.8
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABRDpzbQ",
+          "author": "LeaVerou",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-5439648621",
+          "createdAt": "2026-08-27T13:13:32Z",
+          "body": "I needed this when trying to build a collaborative game via WebRTC using QR codes for signaling. The flow needed two QR codes, but using the phone camera to scan each meant a whole new page, which was poor UX. This would allow using the app itself to scan the second QR code. ",
+          "positiveReactions": 1,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I needed this when trying to build a collaborative game via WebRTC using QR codes for signaling. The flow needed two QR codes, but using the phone camera to scan each meant a whol…",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABeDXERw",
+          "author": "MrCheatEugene",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-6311756871",
+          "createdAt": "2026-10-21T08:38:57Z",
+          "body": "## What I want to do with this feature\n\nI'm a seller on Ozon (Russian Amazon), and I develop some applications for inside usage. Like, forming supplies, etc. I've got sheets of barcodes stickers printed without labels, and to not confuse them, I have to scan them before applying. Not each, but at least one from every sheet. Same with supplies: supply sticker has a barcode, and absolutely no information about the supply contents. \nI want to make an application that'll at least tell me the barcode itself, the leftover stock, the supplies related with it, and if I scan a supply barcode - then the supply details. \nOr, for orders: order barcodes are just a label with a QR-code and a order number. It would be nice if I can scan and check it through my app/system. \n\nOn mobile systems, it would make a great api.\nOn desktop, it could help with developing a \"qr scanner\" extension, with UI like the screenshot feature in Firefox. \n\n## What I'm having to do in the meantime\n\nI have to use proprietary Ozon Seller software, which works, but makes me use multiple apps. It would be nice if by using this API I could make the application fully-web, without any JS/WASM dependencies, natively \nWithout it, I have to import additional dependencies, which work really slow. \n\nI have to use extra websites when I need to scan QR's on desktop, and barely any support \"paste to upload\", so I have to save the screenshot & upload it, which's slow. \n",
+          "parsedGoal": "I'm a seller on Ozon (Russian Amazon), and I develop some applications for inside usage. Like, forming supplies, etc. I've got sheets of barcodes stickers printed without labels, and to not confuse them, I have to scan them before applying. Not each, but at least one from every sheet. Same with supplies: supply sticker has a barcode, and absolutely no information about the supply contents. I want to make an application that'll at least tell me the barcode itself, the leftover stock, the supplies related with it, and if I scan a supply barcode - then the supply details. Or, for orders: order barcodes are just a label with a QR-code and a order number. It would be nice if I can scan and check it through my app/system. On mobile systems, it would make a great api. On desktop, it could help with developing a \"qr scanner\" extension, with UI like the screenshot feature in Firefox.",
+          "parsedWorkaround": "I have to use proprietary Ozon Seller software, which works, but makes me use multiple apps. It would be nice if by using this API I could make the application fully-web, without any JS/WASM dependencies, natively Without it, I have to import additional dependencies, which work really slow. I have to use extra websites when I need to scan QR's on desktop, and barely any support \"paste to upload\", so I have to save the screenshot & upload it, which's slow.",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABfx8KSA",
+          "author": "frimp73",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-6427707976",
+          "createdAt": "2026-10-26T21:25:37Z",
+          "body": "## What I want to do with this feature\nWe place QR Codes on several places on our assembly lines, that contain parameterized links to our Smartphone PWA.\nThese help our maintenance staff to identify the assembly units very easily.\n\n## What I'm having to do in the meantime\nTo interpret the QR Codes we need a 3rd-party library.\n\nAs we usually use Android phones, this works fine without additional libs - but with the risk, that this feature is removed one day.\nIn China we can't use Android for political reasons and use iPhones instead - as Safari is the default Browser, it would help when all Browsers support it. As soon as this feature gets out of the \"experimental\" state we can rely on,that the Barcode Detection API  stays and we can remove the additional dependency.\n",
+          "parsedGoal": "We place QR Codes on several places on our assembly lines, that contain parameterized links to our Smartphone PWA. These help our maintenance staff to identify the assembly units very easily.",
+          "parsedWorkaround": "To interpret the QR Codes we need a 3rd-party library. As we usually use Android phones, this works fine without additional libs - but with the risk, that this feature is removed one day. In China we can't use Android for political reasons and use iPhones instead - as Safari is the default Browser, it would help when all Browsers support it. As soon as this feature gets out of the \"experimental\" state we can rely on,that the Barcode Detection API stays and we can remove the additional dependency.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "installed apps"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABrhR-9w",
+          "author": "radenwijaya",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-7215546103",
+          "createdAt": "2026-11-27T10:09:37Z",
+          "body": "## What I want to do with this feature\nOpening camera then reading barcode, if it become standard, it should make development a much less hassle.  Especially when its able to be directly fed as string in HTML form, or perhaps even better, as another html input type.  \n\nThat would be nice, I think.\n\n## What I'm having to do in the meantime\nUsing thrid party library to process the barcode as a string, and then dump it to a text field on a html form.",
+          "parsedGoal": "Opening camera then reading barcode, if it become standard, it should make development a much less hassle. Especially when its able to be directly fed as string in HTML form, or perhaps even better, as another html input type. That would be nice, I think.",
+          "parsedWorkaround": "Using thrid party library to process the barcode as a string, and then dump it to a text field on a html form.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-27",
+          "votes": 16,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 45.6,
+            "useCaseEvidence": 20.4,
+            "workaroundBurden": 0,
+            "composite": 29.9
+          }
+        },
+        {
+          "date": "2026-10-21",
+          "votes": 16,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 45.6,
+            "useCaseEvidence": 20.4,
+            "workaroundBurden": 0,
+            "composite": 29.9
+          }
+        },
+        {
+          "date": "2026-10-26",
+          "votes": 17,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 46.5,
+            "useCaseEvidence": 20.4,
+            "workaroundBurden": 0,
+            "composite": 30.4
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "votes": 19,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 48.2,
+            "useCaseEvidence": 20.4,
+            "workaroundBurden": 0,
+            "composite": 31.2
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-27T10:12:40Z"
     },
     {
       "id": "local-fonts",
@@ -6442,180 +6617,6 @@
       "lastActivityAt": "2026-08-26T12:10:34Z"
     },
     {
-      "id": "barcode",
-      "slug": "barcode",
-      "title": "Barcode detector",
-      "summary": "The BarcodeDetector API recognizes various barcode formats in images.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 121,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/121"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/barcode/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 18,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0.04,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 47.4,
-        "useCaseEvidence": 20.4,
-        "workaroundBurden": 0,
-        "composite": 30.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.28,
-        "rationale": "1 distinct qualified author; 18 issue votes; 25% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
-        "score7d": 0.4,
-        "score30d": 0.4
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABRDpzbQ",
-          "author": "LeaVerou",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-5439648621",
-          "createdAt": "2026-08-27T13:13:32Z",
-          "body": "I needed this when trying to build a collaborative game via WebRTC using QR codes for signaling. The flow needed two QR codes, but using the phone camera to scan each meant a whole new page, which was poor UX. This would allow using the app itself to scan the second QR code. ",
-          "positiveReactions": 1,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I needed this when trying to build a collaborative game via WebRTC using QR codes for signaling. The flow needed two QR codes, but using the phone camera to scan each meant a whol…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABeDXERw",
-          "author": "MrCheatEugene",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-6311756871",
-          "createdAt": "2026-10-21T08:38:57Z",
-          "body": "## What I want to do with this feature\n\nI'm a seller on Ozon (Russian Amazon), and I develop some applications for inside usage. Like, forming supplies, etc. I've got sheets of barcodes stickers printed without labels, and to not confuse them, I have to scan them before applying. Not each, but at least one from every sheet. Same with supplies: supply sticker has a barcode, and absolutely no information about the supply contents. \nI want to make an application that'll at least tell me the barcode itself, the leftover stock, the supplies related with it, and if I scan a supply barcode - then the supply details. \nOr, for orders: order barcodes are just a label with a QR-code and a order number. It would be nice if I can scan and check it through my app/system. \n\nOn mobile systems, it would make a great api.\nOn desktop, it could help with developing a \"qr scanner\" extension, with UI like the screenshot feature in Firefox. \n\n## What I'm having to do in the meantime\n\nI have to use proprietary Ozon Seller software, which works, but makes me use multiple apps. It would be nice if by using this API I could make the application fully-web, without any JS/WASM dependencies, natively \nWithout it, I have to import additional dependencies, which work really slow. \n\nI have to use extra websites when I need to scan QR's on desktop, and barely any support \"paste to upload\", so I have to save the screenshot & upload it, which's slow. \n",
-          "parsedGoal": "I'm a seller on Ozon (Russian Amazon), and I develop some applications for inside usage. Like, forming supplies, etc. I've got sheets of barcodes stickers printed without labels, and to not confuse them, I have to scan them before applying. Not each, but at least one from every sheet. Same with supplies: supply sticker has a barcode, and absolutely no information about the supply contents. I want to make an application that'll at least tell me the barcode itself, the leftover stock, the supplies related with it, and if I scan a supply barcode - then the supply details. Or, for orders: order barcodes are just a label with a QR-code and a order number. It would be nice if I can scan and check it through my app/system. On mobile systems, it would make a great api. On desktop, it could help with developing a \"qr scanner\" extension, with UI like the screenshot feature in Firefox.",
-          "parsedWorkaround": "I have to use proprietary Ozon Seller software, which works, but makes me use multiple apps. It would be nice if by using this API I could make the application fully-web, without any JS/WASM dependencies, natively Without it, I have to import additional dependencies, which work really slow. I have to use extra websites when I need to scan QR's on desktop, and barely any support \"paste to upload\", so I have to save the screenshot & upload it, which's slow.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABfx8KSA",
-          "author": "frimp73",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-6427707976",
-          "createdAt": "2026-10-26T21:25:37Z",
-          "body": "## What I want to do with this feature\nWe place QR Codes on several places on our assembly lines, that contain parameterized links to our Smartphone PWA.\nThese help our maintenance staff to identify the assembly units very easily.\n\n## What I'm having to do in the meantime\nTo interpret the QR Codes we need a 3rd-party library.\n\nAs we usually use Android phones, this works fine without additional libs - but with the risk, that this feature is removed one day.\nIn China we can't use Android for political reasons and use iPhones instead - as Safari is the default Browser, it would help when all Browsers support it. As soon as this feature gets out of the \"experimental\" state we can rely on,that the Barcode Detection API  stays and we can remove the additional dependency.\n",
-          "parsedGoal": "We place QR Codes on several places on our assembly lines, that contain parameterized links to our Smartphone PWA. These help our maintenance staff to identify the assembly units very easily.",
-          "parsedWorkaround": "To interpret the QR Codes we need a 3rd-party library. As we usually use Android phones, this works fine without additional libs - but with the risk, that this feature is removed one day. In China we can't use Android for political reasons and use iPhones instead - as Safari is the default Browser, it would help when all Browsers support it. As soon as this feature gets out of the \"experimental\" state we can rely on,that the Barcode Detection API stays and we can remove the additional dependency.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "installed apps"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABrhR-9w",
-          "author": "radenwijaya",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/121#issuecomment-7215546103",
-          "createdAt": "2026-11-27T10:09:37Z",
-          "body": "## What I want to do with this feature\nOpening camera then reading barcode, if it become standard, it should make development a much less hassle.  Especially when its able to be directly fed as string in HTML form, or perhaps even better, as another html input type.  \n\nThat would be nice, I think.\n\n## What I'm having to do in the meantime\nUsing thrid party library to process the barcode as a string, and then dump it to a text field on a html form.",
-          "parsedGoal": "Opening camera then reading barcode, if it become standard, it should make development a much less hassle. Especially when its able to be directly fed as string in HTML form, or perhaps even better, as another html input type. That would be nice, I think.",
-          "parsedWorkaround": "Using thrid party library to process the barcode as a string, and then dump it to a text field on a html form.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-27",
-          "votes": 16,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 45.6,
-            "useCaseEvidence": 20.4,
-            "workaroundBurden": 0,
-            "composite": 29.9
-          }
-        },
-        {
-          "date": "2026-10-21",
-          "votes": 16,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 45.6,
-            "useCaseEvidence": 20.4,
-            "workaroundBurden": 0,
-            "composite": 29.9
-          }
-        },
-        {
-          "date": "2026-10-26",
-          "votes": 17,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 46.5,
-            "useCaseEvidence": 20.4,
-            "workaroundBurden": 0,
-            "composite": 30.4
-          }
-        },
-        {
-          "date": "2026-11-27",
-          "votes": 18,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 20.4,
-            "workaroundBurden": 0,
-            "composite": 30.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-27T10:12:40Z"
-    },
-    {
       "id": "css-modules",
       "slug": "css-modules",
       "title": "CSS import attributes",
@@ -6675,6 +6676,103 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:48:05Z"
+    },
+    {
+      "id": "meta-theme-color",
+      "slug": "meta-theme-color",
+      "title": "<meta name=\"theme-color\">",
+      "summary": "The name=\"theme-color\" attribute for the <meta> HTML element suggests a color that the browser can use to customize the display of the page or the browser user interface.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 145,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/145"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/meta-theme-color/",
+      "categories": [
+        "HTML"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "votes": 18,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0.04,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 47.4,
+        "useCaseEvidence": 20.4,
+        "workaroundBurden": 0,
+        "composite": 30.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.33,
+        "rationale": "1 distinct qualified author; 18 issue votes; 50% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM7cawkx",
+          "author": "itsjavi",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/145#issuecomment-3698002225",
+          "createdAt": "2025-12-30T01:31:46Z",
+          "body": "## What I want to do with this feature\n\nRight now it is hard to keep that color in sync with CSS.\nwhy isn't `theme-color` part of the CSS spec, same as `color-scheme`?\n\n```css\n:root {\n   --bg-color: #FFF8B2;\n   theme-color: var(--bg-color); /** initial | unset | auto | <color> **/\n}\n\nbody {\n   background-color: var(--bg-color);\n}\n```\n\n## What I'm having to do in the meantime\nEvery time colors change in my CSS, I have to remember to manually edit the theme color in the meta tag and also in the web manifest.",
+          "parsedGoal": "Right now it is hard to keep that color in sync with CSS. why isn't theme-color part of the CSS spec, same as color-scheme? code sample",
+          "parsedWorkaround": "Every time colors change in my CSS, I have to remember to manually edit the theme color in the meta tag and also in the web manifest.",
+          "positiveReactions": 2,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABK7Vl_A",
+          "author": "tinacious",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/145#issuecomment-5028275708",
+          "createdAt": "2026-07-20T23:28:59Z",
+          "body": "This feature used to be supported on mobile Safari and it would be great to have it back! This would help out with making the browser chrome less contrasting when building \"fake fullscreen\" experiences considering the limitations on iOS since mobile Safari on iPhone doesn't allow us to call `requestFullscreen()` on an HTML element ([ref](https://developer.mozilla.org/en-US/docs/Web/API/Element/requestFullscreen#browser_compatibility)). I guess this seems like a lot to work around mobile Safari being the Internet Explorer of 2026 but it would be nice to have this theme colour customization back. I'd be happy to have it either as the original meta tag or equivalent functionality in CSS. Thank you!",
+          "positiveReactions": 1,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "This feature used to be supported on mobile Safari and it would be great to have it back! This would help out with making the browser chrome less contrasting when building \"fake f…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 18,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 20.4,
+            "workaroundBurden": 0,
+            "composite": 30.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-26T12:10:04Z"
     },
     {
       "id": "beforeinstallprompt",
@@ -6849,103 +6947,6 @@
         }
       ],
       "lastActivityAt": "2026-09-19T15:49:25Z"
-    },
-    {
-      "id": "meta-theme-color",
-      "slug": "meta-theme-color",
-      "title": "<meta name=\"theme-color\">",
-      "summary": "The name=\"theme-color\" attribute for the <meta> HTML element suggests a color that the browser can use to customize the display of the page or the browser user interface.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 145,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/145"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/meta-theme-color/",
-      "categories": [
-        "HTML"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 17,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0.04,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 46.5,
-        "useCaseEvidence": 20.4,
-        "workaroundBurden": 0,
-        "composite": 30.4
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.33,
-        "rationale": "1 distinct qualified author; 17 issue votes; 50% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7cawkx",
-          "author": "itsjavi",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/145#issuecomment-3698002225",
-          "createdAt": "2025-12-30T01:31:46Z",
-          "body": "## What I want to do with this feature\n\nRight now it is hard to keep that color in sync with CSS.\nwhy isn't `theme-color` part of the CSS spec, same as `color-scheme`?\n\n```css\n:root {\n   --bg-color: #FFF8B2;\n   theme-color: var(--bg-color); /** initial | unset | auto | <color> **/\n}\n\nbody {\n   background-color: var(--bg-color);\n}\n```\n\n## What I'm having to do in the meantime\nEvery time colors change in my CSS, I have to remember to manually edit the theme color in the meta tag and also in the web manifest.",
-          "parsedGoal": "Right now it is hard to keep that color in sync with CSS. why isn't theme-color part of the CSS spec, same as color-scheme? code sample",
-          "parsedWorkaround": "Every time colors change in my CSS, I have to remember to manually edit the theme color in the meta tag and also in the web manifest.",
-          "positiveReactions": 2,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABK7Vl_A",
-          "author": "tinacious",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/145#issuecomment-5028275708",
-          "createdAt": "2026-07-20T23:28:59Z",
-          "body": "This feature used to be supported on mobile Safari and it would be great to have it back! This would help out with making the browser chrome less contrasting when building \"fake fullscreen\" experiences considering the limitations on iOS since mobile Safari on iPhone doesn't allow us to call `requestFullscreen()` on an HTML element ([ref](https://developer.mozilla.org/en-US/docs/Web/API/Element/requestFullscreen#browser_compatibility)). I guess this seems like a lot to work around mobile Safari being the Internet Explorer of 2026 but it would be nice to have this theme colour customization back. I'd be happy to have it either as the original meta tag or equivalent functionality in CSS. Thank you!",
-          "positiveReactions": 1,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "This feature used to be supported on mobile Safari and it would be great to have it back! This would help out with making the browser chrome less contrasting when building \"fake f…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 17,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 46.5,
-            "useCaseEvidence": 20.4,
-            "workaroundBurden": 0,
-            "composite": 30.4
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:10:04Z"
     },
     {
       "id": "heading-selectors",
@@ -9929,20 +9930,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-25",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-10-26",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -10361,9 +10348,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-11-28",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:06Z"
+      "lastActivityAt": "2026-11-28T14:36:06Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -12684,20 +12685,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-25",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
-        {
           "date": "2026-10-26",
           "votes": 14,
           "qualifiedAuthors": 0,
@@ -13116,9 +13103,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-11-28",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:09Z"
+      "lastActivityAt": "2026-11-28T14:36:09Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15235,20 +15236,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-10-25",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
-        {
           "date": "2026-10-26",
           "votes": 9,
           "qualifiedAuthors": 0,
@@ -15667,9 +15654,23 @@
             "workaroundBurden": 0,
             "composite": 19.3
           }
+        },
+        {
+          "date": "2026-11-28",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:13Z"
+      "lastActivityAt": "2026-11-28T14:36:12Z"
     },
     {
       "id": "meta-text-scale",
@@ -16829,6 +16830,68 @@
       "lastActivityAt": "2026-10-07T21:57:50Z"
     },
     {
+      "id": "battery",
+      "slug": "battery",
+      "title": "Battery status",
+      "summary": "The navigator.getBattery() API obtains information about the device's battery, including charge level and status. Also known as the Battery API.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 45,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/45"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/battery/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 8,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 35.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 17.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.14,
+        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 8,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 35.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 17.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:45:15Z"
+    },
+    {
       "id": "beforeunload",
       "slug": "beforeunload",
       "title": "beforeunload",
@@ -17793,68 +17856,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:11Z"
-    },
-    {
-      "id": "battery",
-      "slug": "battery",
-      "title": "Battery status",
-      "summary": "The navigator.getBattery() API obtains information about the device's battery, including charge level and status. Also known as the Battery API.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 45,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/45"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/battery/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 7,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 16.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:45:15Z"
     },
     {
       "id": "color-mix-variadic",
@@ -20672,6 +20673,81 @@
       "lastActivityAt": "2026-08-14T14:48:58Z"
     },
     {
+      "id": "webdriver-bidi",
+      "slug": "webdriver-bidi",
+      "title": "WebDriver BiDi",
+      "summary": "WebDriver BiDi is a bidirectional protocol that allows a WebDriver client and a browser to communicate with each other.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 175,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/175"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webdriver-bidi/",
+      "categories": [
+        "WebDriver"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 5,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 28.8,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 14.4
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.12,
+        "rationale": "0 distinct qualified authors; 5 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 3,
+        "votes30d": 0,
+        "score7d": 5.6,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T16:17:35Z"
+    },
+    {
       "id": "webgpu-subgroups",
       "slug": "webgpu-subgroups",
       "title": "WebGPU subgroups",
@@ -21905,81 +21981,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:09:20Z"
-    },
-    {
-      "id": "webdriver-bidi",
-      "slug": "webdriver-bidi",
-      "title": "WebDriver BiDi",
-      "summary": "WebDriver BiDi is a bidirectional protocol that allows a WebDriver client and a browser to communicate with each other.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 175,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/175"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webdriver-bidi/",
-      "categories": [
-        "WebDriver"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 4,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 25.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 12.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.1,
-        "rationale": "0 distinct qualified authors; 4 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 2,
-        "votes30d": 0,
-        "score7d": 4.1,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 4,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 25.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 12.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T16:17:35Z"
     },
     {
       "id": "baseline-source",
@@ -27268,20 +27269,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-25",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-26",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -27700,9 +27687,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-11-28",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:11Z"
+      "lastActivityAt": "2026-11-28T14:36:11Z"
     },
     {
       "id": "iterator-join",
@@ -27747,20 +27748,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-25",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-26",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28179,9 +28166,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-11-28",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:10Z"
+      "lastActivityAt": "2026-11-28T14:36:10Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -31117,20 +31118,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-25",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
           "date": "2026-10-26",
           "votes": 0,
           "qualifiedAuthors": 0,
@@ -31549,9 +31536,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-11-28",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:08Z"
+      "lastActivityAt": "2026-11-28T14:36:08Z"
     },
     {
       "id": "navigation-source",

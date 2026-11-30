@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-29T13:37:54.972Z",
-    "staleAfter": "2026-12-01T13:37:54.972Z",
+    "generatedAt": "2026-11-30T15:53:18.778Z",
+    "staleAfter": "2026-12-02T15:53:18.778Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,28 +10,20 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-11-29T13:37:54.972Z"
+        "retrievedAt": "2026-11-30T15:53:18.778Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-11-29T13:37:54.972Z"
+        "retrievedAt": "2026-11-30T15:53:18.778Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-11-29T13:37:54.972Z"
+        "retrievedAt": "2026-11-30T15:53:18.778Z"
       }
     ],
-    "warnings": [
-      "barcode: feed votes 18 differed from GitHub 19; GitHub value used.",
-      "battery: feed votes 7 differed from GitHub 8; GitHub value used.",
-      "container-scroll-state-queries: feed votes 78 differed from GitHub 79; GitHub value used.",
-      "edit-context: feed votes 21 differed from GitHub 22; GitHub value used.",
-      "meta-theme-color: feed votes 17 differed from GitHub 18; GitHub value used.",
-      "web-midi: feed votes 21 differed from GitHub 22; GitHub value used.",
-      "webdriver-bidi: feed votes 4 differed from GitHub 5; GitHub value used."
-    ]
+    "warnings": []
   },
   "features": [
     {
@@ -877,7 +869,7 @@
       },
       "trend": {
         "votes7d": 1,
-        "votes30d": 8,
+        "votes30d": 7,
         "score7d": 0,
         "score30d": 0.2
       },
@@ -1054,20 +1046,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-10-26",
-          "votes": 276,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.5,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.6
-          }
-        },
         {
           "date": "2026-10-27",
           "votes": 276,
@@ -1487,9 +1465,23 @@
             "workaroundBurden": 23.5,
             "composite": 62.9
           }
+        },
+        {
+          "date": "2026-11-30",
+          "votes": 285,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91,
+            "useCaseEvidence": 39.6,
+            "workaroundBurden": 23.5,
+            "composite": 62.9
+          }
         }
       ],
-      "lastActivityAt": "2026-11-28T14:36:07Z"
+      "lastActivityAt": "2026-11-30T13:40:42Z"
     },
     {
       "id": "attr",
@@ -7164,21 +7156,21 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 40,
+      "votes": 41,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 59.7,
+        "voteDemand": 60.1,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 29.9
+        "composite": 30.1
       },
       "confidence": {
         "level": "low",
         "score": 0.24,
-        "rationale": "0 distinct qualified authors; 40 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 41 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -7190,16 +7182,16 @@
       "snapshots": [
         {
           "date": "2026-09-03",
-          "votes": 40,
+          "votes": 41,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 59.7,
+            "voteDemand": 60.1,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 29.9
+            "composite": 30.1
           }
         }
       ],
@@ -9930,20 +9922,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-26",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-10-27",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -10362,9 +10340,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-11-30",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-11-28T14:36:06Z"
+      "lastActivityAt": "2026-11-30T13:40:41Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -10551,6 +10543,70 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:41Z"
+    },
+    {
+      "id": "input-color-alpha",
+      "slug": "input-color-alpha",
+      "title": "alpha and colorspace attributes for <input type=color>",
+      "summary": "The ability to control the opacity of a color picked using <input type=\"color\"> and determine the colorspace of the selected color.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 397,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/397"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/input-color-alpha/",
+      "categories": [
+        "Forms",
+        "HTML elements"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "votes": 21,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 49.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 24.9
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.2,
+        "rationale": "0 distinct qualified authors; 21 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 21,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 49.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 24.9
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:11Z"
     },
     {
       "id": "translator",
@@ -10944,70 +11000,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:30Z"
-    },
-    {
-      "id": "input-color-alpha",
-      "slug": "input-color-alpha",
-      "title": "alpha and colorspace attributes for <input type=color>",
-      "summary": "The ability to control the opacity of a color picked using <input type=\"color\"> and determine the colorspace of the selected color.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 397,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/397"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/input-color-alpha/",
-      "categories": [
-        "Forms",
-        "HTML elements"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 19,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 48.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 24.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.19,
-        "rationale": "0 distinct qualified authors; 19 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 19,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 48.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 24.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:11Z"
     },
     {
       "id": "justify-self-block",
@@ -12685,20 +12677,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-26",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
-        {
           "date": "2026-10-27",
           "votes": 14,
           "qualifiedAuthors": 0,
@@ -13117,9 +13095,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-11-30",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-11-28T14:36:09Z"
+      "lastActivityAt": "2026-11-30T13:40:44Z"
     },
     {
       "id": "virtual-keyboard",
@@ -14309,6 +14301,67 @@
       "lastActivityAt": "2026-09-05T09:30:24Z"
     },
     {
+      "id": "overscroll-behavior",
+      "slug": "overscroll-behavior",
+      "title": "overscroll-behavior",
+      "summary": "The overscroll-behavior CSS property disables default scrolling behaviors when the edges of a scrolling area are reached.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 567,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/567"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overscroll-behavior/",
+      "categories": [
+        "Scrolling"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 12,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 41.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 20.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.17,
+        "rationale": "0 distinct qualified authors; 12 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 12,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 41.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:37Z"
+    },
+    {
       "id": "payment-request",
       "slug": "payment-request",
       "title": "Payment request",
@@ -15236,20 +15289,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-10-26",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
-        {
           "date": "2026-10-27",
           "votes": 9,
           "qualifiedAuthors": 0,
@@ -15668,9 +15707,23 @@
             "workaroundBurden": 0,
             "composite": 19.3
           }
+        },
+        {
+          "date": "2026-11-30",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
         }
       ],
-      "lastActivityAt": "2026-11-28T14:36:12Z"
+      "lastActivityAt": "2026-11-30T13:40:47Z"
     },
     {
       "id": "meta-text-scale",
@@ -15733,67 +15786,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:49:32Z"
-    },
-    {
-      "id": "overscroll-behavior",
-      "slug": "overscroll-behavior",
-      "title": "overscroll-behavior",
-      "summary": "The overscroll-behavior CSS property disables default scrolling behaviors when the edges of a scrolling area are reached.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 567,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/567"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overscroll-behavior/",
-      "categories": [
-        "Scrolling"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 10,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 38.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 19.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.16,
-        "rationale": "0 distinct qualified authors; 10 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:37Z"
     },
     {
       "id": "permissions-policy",
@@ -27269,20 +27261,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-26",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-27",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -27701,9 +27679,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-11-30",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-11-28T14:36:11Z"
+      "lastActivityAt": "2026-11-30T13:40:46Z"
     },
     {
       "id": "iterator-join",
@@ -27748,20 +27740,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-26",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-27",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28180,9 +28158,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-11-30",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-11-28T14:36:10Z"
+      "lastActivityAt": "2026-11-30T13:40:45Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -31118,20 +31110,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-26",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
           "date": "2026-10-27",
           "votes": 0,
           "qualifiedAuthors": 0,
@@ -31550,9 +31528,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-11-30",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-11-28T14:36:08Z"
+      "lastActivityAt": "2026-11-30T13:40:43Z"
     },
     {
       "id": "navigation-source",

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-30T15:53:18.778Z",
-    "staleAfter": "2026-12-02T15:53:18.778Z",
+    "generatedAt": "2026-12-01T22:55:04.432Z",
+    "staleAfter": "2026-12-03T22:55:04.432Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,20 +10,26 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-11-30T15:53:18.778Z"
+        "retrievedAt": "2026-12-01T22:55:04.432Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-11-30T15:53:18.778Z"
+        "retrievedAt": "2026-12-01T22:55:04.432Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-11-30T15:53:18.778Z"
+        "retrievedAt": "2026-12-01T22:55:04.432Z"
       }
     ],
-    "warnings": []
+    "warnings": [
+      "app-launch-handler: feed votes 13 differed from GitHub 28; GitHub value used.",
+      "install: feed votes 20 differed from GitHub 21; GitHub value used.",
+      "jpegxl: feed votes 538 differed from GitHub 539; GitHub value used.",
+      "margin-trim: feed votes 46 differed from GitHub 47; GitHub value used.",
+      "temporal: feed votes 285 differed from GitHub 286; GitHub value used."
+    ]
   },
   "features": [
     {
@@ -48,7 +54,7 @@
         "edge",
         "firefox"
       ],
-      "votes": 538,
+      "votes": 539,
       "qualifiedAuthors": 8,
       "reactionBoost": 0.96,
       "workaroundBurdenRaw": 0,
@@ -62,11 +68,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.67,
-        "rationale": "8 distinct qualified authors; 538 issue votes; 19% of reviewed comments qualified."
+        "rationale": "8 distinct qualified authors; 539 issue votes; 19% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
-        "votes30d": 4,
+        "votes7d": 2,
+        "votes30d": 5,
         "score7d": 1.1,
         "score30d": 2.2
       },
@@ -816,7 +822,7 @@
         },
         {
           "date": "2026-11-22",
-          "votes": 538,
+          "votes": 539,
           "qualifiedAuthors": 8,
           "reactionBoost": 0.96,
           "workaroundBurdenRaw": 0,
@@ -851,7 +857,7 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 285,
+      "votes": 286,
       "qualifiedAuthors": 3,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 1,
@@ -865,11 +871,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.49,
-        "rationale": "3 distinct qualified authors; 285 issue votes; 30% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 286 issue votes; 30% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 1,
-        "votes30d": 7,
+        "votes30d": 8,
         "score7d": 0,
         "score30d": 0.2
       },
@@ -1046,20 +1052,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-10-27",
-          "votes": 276,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.5,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.6
-          }
-        },
         {
           "date": "2026-10-28",
           "votes": 277,
@@ -1479,9 +1471,23 @@
             "workaroundBurden": 23.5,
             "composite": 62.9
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 286,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91,
+            "useCaseEvidence": 39.6,
+            "workaroundBurden": 23.5,
+            "composite": 62.9
+          }
         }
       ],
-      "lastActivityAt": "2026-11-30T13:40:42Z"
+      "lastActivityAt": "2026-12-01T08:11:47Z"
     },
     {
       "id": "attr",
@@ -1984,7 +1990,7 @@
           "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-4225289440",
           "createdAt": "2026-04-10T16:37:39Z",
           "body": "I'm aware of that. When I say \"masonry layout\", I'm referring generically to that arrangement of items, regardless of whether the layout was created using JavaScript, CSS, Figma, Photoshop, or arranging sheets of paper on the floor.",
-          "positiveReactions": 1,
+          "positiveReactions": 2,
           "classification": "excluded",
           "exclusionReason": "duplicate-author",
           "themes": [
@@ -2453,7 +2459,7 @@
           "body": "## What I want to do with this feature\n\nLike others, my immediate need is to replace tedious boilerplate with a single function. This will reduce the amount of code I ship over the wire and simplify my CSS.\n\n## What I'm having to do in the meantime\n\nI've considered writing a PostCSS or Lightning CSS plugin to support the basic, static function spec. This leaves out conditional logic but get me at least the primary features I want. I could also use Sass functions. However, for large scale apps, the additional complexity and build time just aren't worth it. I'm waiting for the native feature to be available in all the browsers I support.",
           "parsedGoal": "Like others, my immediate need is to replace tedious boilerplate with a single function. This will reduce the amount of code I ship over the wire and simplify my CSS.",
           "parsedWorkaround": "I've considered writing a PostCSS or Lightning CSS plugin to support the basic, static function spec. This leaves out conditional logic but get me at least the primary features I want. I could also use Sass functions. However, for large scale apps, the additional complexity and build time just aren't worth it. I'm waiting for the native feature to be available in all the browsers I support.",
-          "positiveReactions": 1,
+          "positiveReactions": 2,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -5311,6 +5317,87 @@
       "lastActivityAt": "2026-09-15T21:11:57Z"
     },
     {
+      "id": "app-launch-handler",
+      "slug": "app-launch-handler",
+      "title": "Launch handler",
+      "summary": "The launch_handler web app manifest member, with the client_mode property, configure how web app launches behave when an instance of the app is already open. For example, you can choose to focus the existing app instance instead of launching a new one.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 190,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/190"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/app-launch-handler/",
+      "categories": [
+        "Progressive web app"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 28,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 54.2,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 34
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.46,
+        "rationale": "1 distinct qualified author; 28 issue votes; 100% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABNx18sQ",
+          "author": "GurusoftHub",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/190#issuecomment-5219646641",
+          "createdAt": "2026-08-07T16:37:58Z",
+          "body": "## What I want to do with this feature\n\nMy best use case is when I want to have my users authenticated. If they are already authenticated in another regular app windows, for sharing files, they need to authenticate again in a new window without this feature. Some of the apps have single login and auto log off on new login. When they use Web share API, the sign in toggles and app goes through lot of processing to manage logins which is unnecessary.\n\n## What I'm having to do in the meantime\n Currently, suggesting users to use more modern browsers: Chrome /Edge. ",
+          "parsedGoal": "My best use case is when I want to have my users authenticated. If they are already authenticated in another regular app windows, for sharing files, they need to authenticate again in a new window without this feature. Some of the apps have single login and auto log off on new login. When they use Web share API, the sign in toggles and app goes through lot of processing to manage logins which is unnecessary.",
+          "parsedWorkaround": "Currently, suggesting users to use more modern browsers: Chrome /Edge.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "My best use case is when I want to have my users authenticated. If they are already authenticated in another regular app windows, for sharing files, they need to authenticate agai…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 28,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 54.2,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 34
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-26T12:10:31Z"
+    },
+    {
       "id": "overlay",
       "slug": "overlay",
       "title": "overlay",
@@ -5446,9 +5533,9 @@
       },
       "trend": {
         "votes7d": 0,
-        "votes30d": 2,
-        "score7d": 6.9,
-        "score30d": 7.5
+        "votes30d": 1,
+        "score7d": 0,
+        "score30d": 7.2
       },
       "comments": [
         {
@@ -5603,9 +5690,23 @@
             "workaroundBurden": 0,
             "composite": 33.7
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 27,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53.6,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 33.7
+          }
         }
       ],
-      "lastActivityAt": "2026-11-24T13:43:26Z"
+      "lastActivityAt": "2026-12-01T08:11:27Z"
     },
     {
       "id": "line-clamp",
@@ -6549,21 +6650,21 @@
         "edge",
         "firefox"
       ],
-      "votes": 46,
+      "votes": 47,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 61.9,
+        "voteDemand": 62.3,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 31
+        "composite": 31.1
       },
       "confidence": {
         "level": "low",
         "score": 0.25,
-        "rationale": "0 distinct qualified authors; 46 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 47 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -6593,16 +6694,16 @@
       "snapshots": [
         {
           "date": "2026-08-26",
-          "votes": 46,
+          "votes": 47,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 61.9,
+            "voteDemand": 62.3,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 31
+            "composite": 31.1
           }
         }
       ],
@@ -7761,6 +7862,82 @@
       "lastActivityAt": "2026-08-14T14:49:54Z"
     },
     {
+      "id": "container-anchor-position-queries",
+      "slug": "container-anchor-position-queries",
+      "title": "Anchor position container queries",
+      "summary": "Anchor position container queries with the @container anchored(fallback: …) at-rule apply styles to an element based on the element's anchor position.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 466,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/466"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/container-anchor-position-queries/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 36,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 36 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 9,
+        "votes30d": 9,
+        "score7d": 2.2,
+        "score30d": 2.2
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 27,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.8
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 36,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T16:17:50Z"
+    },
+    {
       "id": "link-parameters",
       "slug": "link-parameters",
       "title": "Link parameters",
@@ -8143,82 +8320,6 @@
         }
       ],
       "lastActivityAt": "2026-11-01T05:22:39Z"
-    },
-    {
-      "id": "container-anchor-position-queries",
-      "slug": "container-anchor-position-queries",
-      "title": "Anchor position container queries",
-      "summary": "Anchor position container queries with the @container anchored(fallback: …) at-rule apply styles to an element based on the element's anchor position.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 466,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/466"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/container-anchor-position-queries/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 35,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 57.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 35 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 8,
-        "votes30d": 8,
-        "score7d": 2,
-        "score30d": 2
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 27,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.8
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 35,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 57.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T16:17:50Z"
     },
     {
       "id": "navigator-install",
@@ -9537,6 +9638,67 @@
         "edge",
         "firefox"
       ],
+      "votes": 25,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 52.4,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 26.2
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.21,
+        "rationale": "0 distinct qualified authors; 25 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 25,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 52.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.2
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:49:40Z"
+    },
+    {
+      "id": "manifest",
+      "slug": "manifest",
+      "title": "Web app manifest",
+      "summary": "A web app manifest file provides metadata about the site. The browser can use the metadata to install the site as a standalone application on the user's device. The metadata usually includes the app's name, icon, description, and ways in which the app wishes to integrate with the device.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 57,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/57"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/manifest/",
+      "categories": [
+        "Progressive web app"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox"
+      ],
       "votes": 24,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
@@ -9562,7 +9724,7 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-08-14",
+          "date": "2026-08-26",
           "votes": 24,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -9576,7 +9738,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-08-14T14:49:40Z"
+      "lastActivityAt": "2026-08-26T12:09:06Z"
     },
     {
       "id": "user-select",
@@ -9638,148 +9800,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:09:08Z"
-    },
-    {
-      "id": "manifest",
-      "slug": "manifest",
-      "title": "Web app manifest",
-      "summary": "A web app manifest file provides metadata about the site. The browser can use the metadata to install the site as a standalone application on the user's device. The metadata usually includes the app's name, icon, description, and ways in which the app wishes to integrate with the device.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 57,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/57"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/manifest/",
-      "categories": [
-        "Progressive web app"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 23,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 51.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 25.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 23 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 23,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 51.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:06Z"
-    },
-    {
-      "id": "app-launch-handler",
-      "slug": "app-launch-handler",
-      "title": "Launch handler",
-      "summary": "The launch_handler web app manifest member, with the client_mode property, configure how web app launches behave when an instance of the app is already open. For example, you can choose to focus the existing app instance instead of launching a new one.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 190,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/190"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/app-launch-handler/",
-      "categories": [
-        "Progressive web app"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 9,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 37,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 25.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.39,
-        "rationale": "1 distinct qualified author; 9 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABNx18sQ",
-          "author": "GurusoftHub",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/190#issuecomment-5219646641",
-          "createdAt": "2026-08-07T16:37:58Z",
-          "body": "## What I want to do with this feature\n\nMy best use case is when I want to have my users authenticated. If they are already authenticated in another regular app windows, for sharing files, they need to authenticate again in a new window without this feature. Some of the apps have single login and auto log off on new login. When they use Web share API, the sign in toggles and app goes through lot of processing to manage logins which is unnecessary.\n\n## What I'm having to do in the meantime\n Currently, suggesting users to use more modern browsers: Chrome /Edge. ",
-          "parsedGoal": "My best use case is when I want to have my users authenticated. If they are already authenticated in another regular app windows, for sharing files, they need to authenticate again in a new window without this feature. Some of the apps have single login and auto log off on new login. When they use Web share API, the sign in toggles and app goes through lot of processing to manage logins which is unnecessary.",
-          "parsedWorkaround": "Currently, suggesting users to use more modern browsers: Chrome /Edge.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "My best use case is when I want to have my users authenticated. If they are already authenticated in another regular app windows, for sharing files, they need to authenticate agai…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 9,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 25.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:10:31Z"
     },
     {
       "id": "explicit-resource-management",
@@ -9921,20 +9941,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-10-27",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
         {
           "date": "2026-10-28",
           "votes": 22,
@@ -10354,9 +10360,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-11-30T13:40:41Z"
+      "lastActivityAt": "2026-12-01T08:11:46Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -10609,6 +10629,84 @@
       "lastActivityAt": "2026-09-03T14:35:11Z"
     },
     {
+      "id": "install",
+      "slug": "install",
+      "title": "<install>",
+      "summary": "The <install> HTML element represents a button that, upon activation, prompts the user to choose whether to install a progressive web app.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 522,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/522"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/install/",
+      "categories": [
+        "Progressive web app"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 21,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 49.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 24.9
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.2,
+        "rationale": "0 distinct qualified authors; 21 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 11,
+        "votes30d": 0,
+        "score7d": 5.6,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 21,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 49.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 24.9
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T16:18:14Z"
+    },
+    {
       "id": "translator",
       "slug": "translator",
       "title": "Translator",
@@ -10800,84 +10898,6 @@
       "lastActivityAt": "2026-11-16T22:03:56Z"
     },
     {
-      "id": "install",
-      "slug": "install",
-      "title": "<install>",
-      "summary": "The <install> HTML element represents a button that, upon activation, prompts the user to choose whether to install a progressive web app.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 522,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/522"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/install/",
-      "categories": [
-        "Progressive web app"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 20,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 49,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 24.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.2,
-        "rationale": "0 distinct qualified authors; 20 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 10,
-        "votes30d": 0,
-        "score7d": 5.2,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 20,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 49,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 24.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T16:18:14Z"
-    },
-    {
       "id": "template-for",
       "slug": "template-for",
       "title": "<template for>",
@@ -10938,6 +10958,82 @@
         }
       ],
       "lastActivityAt": "2026-09-05T09:30:22Z"
+    },
+    {
+      "id": "text-fit",
+      "slug": "text-fit",
+      "title": "text-fit",
+      "summary": "The text-fit CSS property scales text to fill the inline size of its container. You can use this to grow or shrink headlines, captions, or pull quotes to fit a container.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 846,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/846"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/text-fit/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 20,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 49,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 24.5
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.2,
+        "rationale": "0 distinct qualified authors; 20 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 10,
+        "votes30d": 10,
+        "score7d": 5.2,
+        "score30d": 5.2
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 20,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 49,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 24.5
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T10:06:28Z"
     },
     {
       "id": "initial-letter",
@@ -11170,82 +11266,6 @@
         }
       ],
       "lastActivityAt": "2026-10-06T08:20:00Z"
-    },
-    {
-      "id": "text-fit",
-      "slug": "text-fit",
-      "title": "text-fit",
-      "summary": "The text-fit CSS property scales text to fill the inline size of its container. You can use this to grow or shrink headlines, captions, or pull quotes to fit a container.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 846,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/846"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/text-fit/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 19,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 48.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 24.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.19,
-        "rationale": "0 distinct qualified authors; 19 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 9,
-        "votes30d": 9,
-        "score7d": 4.8,
-        "score30d": 4.8
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 19,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 48.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 24.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T10:06:28Z"
     },
     {
       "id": "app-file-handlers",
@@ -11698,6 +11718,101 @@
       "lastActivityAt": "2026-11-09T07:08:50Z"
     },
     {
+      "id": "app-share-targets",
+      "slug": "app-share-targets",
+      "title": "Share targets",
+      "summary": "The share_target web app manifest member registers an installed web app as a handler for shared content. When a user shares content by using the device share dialog, the installed app can be listed as an option for handling the shared content.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 107,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/107"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/app-share-targets/",
+      "categories": [
+        "Progressive web app"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 17,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 46.5,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 23.2
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.19,
+        "rationale": "0 distinct qualified authors; 17 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 7,
+        "votes30d": 0,
+        "score7d": 3.9,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABVyNBfQ",
+          "author": "mlantin",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/107#issuecomment-5756895613",
+          "createdAt": "2026-09-21T07:25:39Z",
+          "body": "## What I want to do with this feature\n\nI have a PWA that has several places where I could add a media contribution. If I'm already logged in I would like to be able to, say, take a picture and share it with the app. It would pop up a dialog asking where to share it and then post.\n\n## What I'm having to do in the meantime\n\nThe only alternative I could think of would be to add a global contribute button on the app's home screen or burger menu and provide a quicker way to add media that way. It's just not in keeping with a clean UI and it is not in keeping with the spontaneity I want when capturing media.\n\nI could also build an iOS native companion app that takes care of the sharing as a middle man. Seems a bit over the top but that might be an option.",
+          "parsedGoal": "I have a PWA that has several places where I could add a media contribution. If I'm already logged in I would like to be able to, say, take a picture and share it with the app. It would pop up a dialog asking where to share it and then post.",
+          "parsedWorkaround": "The only alternative I could think of would be to add a global contribute button on the app's home screen or burger menu and provide a quicker way to add media that way. It's just not in keeping with a clean UI and it is not in keeping with the spontaneity I want when capturing media. I could also build an iOS native companion app that takes care of the sharing as a middle man. Seems a bit over the top but that might be an option.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "media",
+            "installed apps"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
+        },
+        {
+          "date": "2026-09-21",
+          "votes": 17,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 46.5,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.2
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-21T07:25:39Z"
+    },
+    {
       "id": "selection",
       "slug": "selection",
       "title": "::selection",
@@ -11836,101 +11951,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:08:44Z"
-    },
-    {
-      "id": "app-share-targets",
-      "slug": "app-share-targets",
-      "title": "Share targets",
-      "summary": "The share_target web app manifest member registers an installed web app as a handler for shared content. When a user shares content by using the device share dialog, the installed app can be listed as an option for handling the shared content.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 107,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/107"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/app-share-targets/",
-      "categories": [
-        "Progressive web app"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 16,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 45.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 22.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.18,
-        "rationale": "0 distinct qualified authors; 16 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 6,
-        "votes30d": 0,
-        "score7d": 3.5,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABVyNBfQ",
-          "author": "mlantin",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/107#issuecomment-5756895613",
-          "createdAt": "2026-09-21T07:25:39Z",
-          "body": "## What I want to do with this feature\n\nI have a PWA that has several places where I could add a media contribution. If I'm already logged in I would like to be able to, say, take a picture and share it with the app. It would pop up a dialog asking where to share it and then post.\n\n## What I'm having to do in the meantime\n\nThe only alternative I could think of would be to add a global contribute button on the app's home screen or burger menu and provide a quicker way to add media that way. It's just not in keeping with a clean UI and it is not in keeping with the spontaneity I want when capturing media.\n\nI could also build an iOS native companion app that takes care of the sharing as a middle man. Seems a bit over the top but that might be an option.",
-          "parsedGoal": "I have a PWA that has several places where I could add a media contribution. If I'm already logged in I would like to be able to, say, take a picture and share it with the app. It would pop up a dialog asking where to share it and then post.",
-          "parsedWorkaround": "The only alternative I could think of would be to add a global contribute button on the app's home screen or burger menu and provide a quicker way to add media that way. It's just not in keeping with a clean UI and it is not in keeping with the spontaneity I want when capturing media. I could also build an iOS native companion app that takes care of the sharing as a middle man. Seems a bit over the top but that might be an option.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "media",
-            "installed apps"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
-          "date": "2026-09-21",
-          "votes": 16,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 45.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-21T07:25:39Z"
     },
     {
       "id": "display-contents",
@@ -12677,20 +12697,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-27",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
-        {
           "date": "2026-10-28",
           "votes": 14,
           "qualifiedAuthors": 0,
@@ -13109,9 +13115,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-11-30T13:40:44Z"
+      "lastActivityAt": "2026-12-01T08:11:49Z"
     },
     {
       "id": "virtual-keyboard",
@@ -14935,97 +14955,6 @@
       "lastActivityAt": "2026-10-29T09:06:48Z"
     },
     {
-      "id": "media-pseudos",
-      "slug": "media-pseudos",
-      "title": "Media element pseudo-classes",
-      "summary": "The :playing, :paused, :seeking, :buffering, :stalled, :muted, and :volume-locked CSS pseudo-classes match <audio> and <video> elements based on their state.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 166,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/166"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/media-pseudos/",
-      "categories": [
-        "Media elements"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "edge"
-      ],
-      "votes": 11,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 40,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 20
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.16,
-        "rationale": "0 distinct qualified authors; 11 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABTRUGWg",
-          "author": "github-actions",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/166#issuecomment-5588190810",
-          "createdAt": "2026-09-08T16:07:46Z",
-          "body": "This feature reached Baseline status on Aug 28, 2026, which means it's now fully supported across browsers. Developer signals are no longer needed for this feature, so this issue can be closed.\n\nThank you to everyone who provided feedback! 🎉",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "bot",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-19",
-          "votes": 11,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 40,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 20
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 11,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 40,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 20
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-24T10:09:48Z"
-    },
-    {
       "id": "overflow-clip-margin",
       "slug": "overflow-clip-margin",
       "title": "overflow-clip-margin",
@@ -15105,6 +15034,86 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:45Z"
+    },
+    {
+      "id": "permissions-policy",
+      "slug": "permissions-policy",
+      "title": "Permissions policy",
+      "summary": "The Permissions-Policy response header and the allow attribute for <iframe> elements sets whether a policy-controlled feature, such as an API, may be used in a document.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 479,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/479"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/permissions-policy/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 11,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 40,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 20
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.16,
+        "rationale": "0 distinct qualified authors; 11 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM7yAjXC",
+          "author": "GwynethLlewelyn",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/479#issuecomment-4060231106",
+          "createdAt": "2026-03-14T10:23:02Z",
+          "body": "## What I want to do with this feature\n\nEssentially, replace the now-deprecated `Feature-policy` with just **one** header, i.e., `Permissions-Policy`.\n\n## What I'm having to do in the meantime\n\nEven though [caniuse.com](https://caniuse.com) reports that 75% of all browsers support `Permissions-Policy`, it's obvious that all these are Chromium-based browsers. Apple's Safari, which powers a billion Apple devices, does not recognise `Permissions-Policy`, and even `Feature-policy` has limited support.\n\nIt's always annoying to have to send _two_ headers that specify very similar configurations/settings because of a change in specifications. Since, as said, `Feature-policy` is limited in many browsers, a better approach, IMHO, would be to lobby for direct implementation of  `Permissions-Policy` instead, skipping whatever developer time was allocated by the browser developer to 'finish up' the now-deprecated `Feature-policy` header.\n\n('Annoying' in this context should be read as 'wasting unnecessary bytes on the payload')\n\nOne interesting possibility would be to have all policies 'off' by default and only modify those that are to be 'on'. Unfortunately, the number of policies that _most_ developers expect to be present (such as support for Aria, or full-screen, or even snapshots...) is quite extensive as well, so any thoughts of saving bytes sent on the headers would probably be moot.\n\nAlternatives would be to either have abbreviations for each setting (at the cost of making the headers less legible) or a very compact representation format, such as allowing an alternative directive configuration string using just two letters for each directive that is set to `'*'`, e.g., \"_ARCMCP\" would turn 'on' the policies for `aria-notify`, `camera`, and `compute-pressure`. The first character, `'_'` is just a marker to say 'alternative configuration string follows', and the rest is just a sequence of two ASCII characters for each policy to be turned 'on' — which, in turn, would naturally require a specification of which policy each pair of characters encodes...",
+          "parsedGoal": "Essentially, replace the now-deprecated Feature-policy with just one header, i.e., Permissions-Policy.",
+          "parsedWorkaround": "Even though caniuse.com reports that 75% of all browsers support Permissions-Policy, it's obvious that all these are Chromium-based browsers. Apple's Safari, which powers a billion Apple devices, does not recognise Permissions-Policy, and even Feature-policy has limited support. It's always annoying to have to send two headers that specify very similar configurations/settings because of a change in specifications. Since, as said, Feature-policy is limited in many browsers, a better approach, IMHO, would be to lobby for direct implementation of Permissions-Policy instead, skipping whatever developer time was allocated by the browser developer to 'finish up' the now-deprecated Feature-policy header. ('Annoying' in this context should be read as 'wasting unnecessary bytes on the payload') One interesting possibility would be to have all policies 'off' by default and only modify those that are to be 'on'. Unfortunately, the number of policies that most developers expect to be present (such as support for Aria, or full-screen, or even snapshots...) is quite extensive as well, so any thoughts of saving bytes sent on the headers would probably be moot. Alternatives would be to either have abbreviations for each setting (at the cost of making the headers less legible) or a very compact representation format, such as allowing an alternative directive configuration string using just two letters for each directive that is set to '', e.g., \"ARCMCP\" would turn 'on' the policies for aria-notify, camera, and compute-pressure. The first character, '' is just a marker to say 'alternative configuration string follows', and the rest is just a sequence of two ASCII characters for each policy to be turned 'on' — which, in turn, would naturally require a specification of which policy each pair of characters encodes...",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:47:26Z"
     },
     {
       "id": "view-transitions-element-scoped",
@@ -15288,20 +15297,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-10-27",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
         {
           "date": "2026-10-28",
           "votes": 9,
@@ -15721,9 +15716,23 @@
             "workaroundBurden": 0,
             "composite": 19.3
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
         }
       ],
-      "lastActivityAt": "2026-11-30T13:40:47Z"
+      "lastActivityAt": "2026-12-01T08:11:52Z"
     },
     {
       "id": "meta-text-scale",
@@ -15786,86 +15795,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:49:32Z"
-    },
-    {
-      "id": "permissions-policy",
-      "slug": "permissions-policy",
-      "title": "Permissions policy",
-      "summary": "The Permissions-Policy response header and the allow attribute for <iframe> elements sets whether a policy-controlled feature, such as an API, may be used in a document.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 479,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/479"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/permissions-policy/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 10,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 38.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 19.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.16,
-        "rationale": "0 distinct qualified authors; 10 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7yAjXC",
-          "author": "GwynethLlewelyn",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/479#issuecomment-4060231106",
-          "createdAt": "2026-03-14T10:23:02Z",
-          "body": "## What I want to do with this feature\n\nEssentially, replace the now-deprecated `Feature-policy` with just **one** header, i.e., `Permissions-Policy`.\n\n## What I'm having to do in the meantime\n\nEven though [caniuse.com](https://caniuse.com) reports that 75% of all browsers support `Permissions-Policy`, it's obvious that all these are Chromium-based browsers. Apple's Safari, which powers a billion Apple devices, does not recognise `Permissions-Policy`, and even `Feature-policy` has limited support.\n\nIt's always annoying to have to send _two_ headers that specify very similar configurations/settings because of a change in specifications. Since, as said, `Feature-policy` is limited in many browsers, a better approach, IMHO, would be to lobby for direct implementation of  `Permissions-Policy` instead, skipping whatever developer time was allocated by the browser developer to 'finish up' the now-deprecated `Feature-policy` header.\n\n('Annoying' in this context should be read as 'wasting unnecessary bytes on the payload')\n\nOne interesting possibility would be to have all policies 'off' by default and only modify those that are to be 'on'. Unfortunately, the number of policies that _most_ developers expect to be present (such as support for Aria, or full-screen, or even snapshots...) is quite extensive as well, so any thoughts of saving bytes sent on the headers would probably be moot.\n\nAlternatives would be to either have abbreviations for each setting (at the cost of making the headers less legible) or a very compact representation format, such as allowing an alternative directive configuration string using just two letters for each directive that is set to `'*'`, e.g., \"_ARCMCP\" would turn 'on' the policies for `aria-notify`, `camera`, and `compute-pressure`. The first character, `'_'` is just a marker to say 'alternative configuration string follows', and the rest is just a sequence of two ASCII characters for each policy to be turned 'on' — which, in turn, would naturally require a specification of which policy each pair of characters encodes...",
-          "parsedGoal": "Essentially, replace the now-deprecated Feature-policy with just one header, i.e., Permissions-Policy.",
-          "parsedWorkaround": "Even though caniuse.com reports that 75% of all browsers support Permissions-Policy, it's obvious that all these are Chromium-based browsers. Apple's Safari, which powers a billion Apple devices, does not recognise Permissions-Policy, and even Feature-policy has limited support. It's always annoying to have to send two headers that specify very similar configurations/settings because of a change in specifications. Since, as said, Feature-policy is limited in many browsers, a better approach, IMHO, would be to lobby for direct implementation of Permissions-Policy instead, skipping whatever developer time was allocated by the browser developer to 'finish up' the now-deprecated Feature-policy header. ('Annoying' in this context should be read as 'wasting unnecessary bytes on the payload') One interesting possibility would be to have all policies 'off' by default and only modify those that are to be 'on'. Unfortunately, the number of policies that most developers expect to be present (such as support for Aria, or full-screen, or even snapshots...) is quite extensive as well, so any thoughts of saving bytes sent on the headers would probably be moot. Alternatives would be to either have abbreviations for each setting (at the cost of making the headers less legible) or a very compact representation format, such as allowing an alternative directive configuration string using just two letters for each directive that is set to '', e.g., \"ARCMCP\" would turn 'on' the policies for aria-notify, camera, and compute-pressure. The first character, '' is just a marker to say 'alternative configuration string follows', and the rest is just a sequence of two ASCII characters for each policy to be turned 'on' — which, in turn, would naturally require a specification of which policy each pair of characters encodes...",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:47:26Z"
     },
     {
       "id": "wasm-memory64",
@@ -17113,67 +17042,6 @@
       "lastActivityAt": "2026-08-26T12:09:11Z"
     },
     {
-      "id": "css-typed-om",
-      "slug": "css-typed-om",
-      "title": "CSS typed object model",
-      "summary": "The CSSStyleValue and its subclasses represent CSS values as distinct types instead of only strings. Also known as typed OM.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 85,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/85"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/css-typed-om/",
-      "categories": [
-        "CSS object models"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 8,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 35.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 17.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 8,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 35.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 17.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:22Z"
-    },
-    {
       "id": "getallrecords",
       "slug": "getallrecords",
       "title": "IndexedDB getAllRecords()",
@@ -18046,67 +17914,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:08:50Z"
-    },
-    {
-      "id": "devicepixelratio",
-      "slug": "devicepixelratio",
-      "title": "devicePixelRatio",
-      "summary": "The window.devicePixelRatio property is the ratio of the size of one CSS pixel to the vertical size of one physical pixel on the current display device.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 16,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/16"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/devicepixelratio/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 7,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 16.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:44:51Z"
     },
     {
       "id": "gpc",
@@ -19644,6 +19451,131 @@
       "lastActivityAt": "2026-09-03T14:36:14Z"
     },
     {
+      "id": "app-shortcuts",
+      "slug": "app-shortcuts",
+      "title": "Application shortcuts",
+      "summary": "The shortcuts web app manifest member registers common actions of an installed web app with the device. The device can present these actions to the user in contextually appropriate locations, such as jump lists on Windows or the app launcher on Android.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 124,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/124"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/app-shortcuts/",
+      "categories": [
+        "Progressive web app"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox"
+      ],
+      "votes": 5,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 28.8,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 14.4
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.12,
+        "rationale": "0 distinct qualified authors; 5 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-26T12:09:46Z"
+    },
+    {
+      "id": "contact-picker",
+      "slug": "contact-picker",
+      "title": "Contact picker",
+      "summary": "The navigator.contacts API allows you to ask users to share limited details about entries in their contact list with your application.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 114,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/114"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/contact-picker/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 5,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 28.8,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 14.4
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.12,
+        "rationale": "0 distinct qualified authors; 5 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:46:21Z"
+    },
+    {
       "id": "dynamic-range-limit",
       "slug": "dynamic-range-limit",
       "title": "dynamic-range-limit",
@@ -20941,67 +20873,6 @@
       "lastActivityAt": "2026-09-18T16:17:39Z"
     },
     {
-      "id": "app-shortcuts",
-      "slug": "app-shortcuts",
-      "title": "Application shortcuts",
-      "summary": "The shortcuts web app manifest member registers common actions of an installed web app with the device. The device can present these actions to the user in contextually appropriate locations, such as jump lists on Windows or the app launcher on Android.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 124,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/124"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/app-shortcuts/",
-      "categories": [
-        "Progressive web app"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 4,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 25.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 12.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.1,
-        "rationale": "0 distinct qualified authors; 4 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 4,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 25.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 12.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:46Z"
-    },
-    {
       "id": "audiolistener",
       "slug": "audiolistener",
       "title": "AudioListener",
@@ -21122,70 +20993,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:09:18Z"
-    },
-    {
-      "id": "contact-picker",
-      "slug": "contact-picker",
-      "title": "Contact picker",
-      "summary": "The navigator.contacts API allows you to ask users to share limited details about entries in their contact list with your application.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 114,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/114"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/contact-picker/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 4,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 25.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 12.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.1,
-        "rationale": "0 distinct qualified authors; 4 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 4,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 25.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 12.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:46:21Z"
     },
     {
       "id": "digital-goods",
@@ -22277,9 +22084,23 @@
             "workaroundBurden": 0,
             "composite": 11.1
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
         }
       ],
-      "lastActivityAt": "2026-08-26T12:10:22Z"
+      "lastActivityAt": "2026-12-01T08:11:19Z"
     },
     {
       "id": "clipboard-svg",
@@ -24802,6 +24623,65 @@
       "lastActivityAt": "2026-08-26T12:09:04Z"
     },
     {
+      "id": "field-content",
+      "slug": "field-content",
+      "title": "::field-content",
+      "summary": "Developer demand and implementation evidence for Field Content.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 979,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/979"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/field-content/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 2,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 17.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 8.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.07,
+        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-11-24",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-24T10:10:01Z"
+    },
+    {
       "id": "font-palette-animation",
       "slug": "font-palette-animation",
       "title": "font-palette animation",
@@ -25186,67 +25066,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:34:41Z"
-    },
-    {
-      "id": "numeric-factory-functions",
-      "slug": "numeric-factory-functions",
-      "title": "Numeric factory functions",
-      "summary": "The numeric factory functions, such as CSS.px() or CSS.kHz(), return a CSSUnitValue representing a CSS number value (as in 12px or 440kHz).",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 86,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/86"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/numeric-factory-functions/",
-      "categories": [
-        "CSS object models"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 2,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 17.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 8.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.07,
-        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:23Z"
     },
     {
       "id": "region-capture",
@@ -25648,6 +25467,65 @@
         }
       ],
       "lastActivityAt": "2026-09-18T16:17:37Z"
+    },
+    {
+      "id": "text-decoration-inset",
+      "slug": "text-decoration-inset",
+      "title": "text-decoration-inset",
+      "summary": "Developer demand and implementation evidence for Text Decoration Inset.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 977,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/977"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/text-decoration-inset/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 2,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 17.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 8.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.07,
+        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-11-24",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-24T10:09:53Z"
     },
     {
       "id": "text-decoration-selection",
@@ -26959,65 +26837,6 @@
       "lastActivityAt": "2026-08-26T12:09:32Z"
     },
     {
-      "id": "field-content",
-      "slug": "field-content",
-      "title": "::field-content",
-      "summary": "Developer demand and implementation evidence for Field Content.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 979,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/979"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/field-content/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 1,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 11.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 5.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.05,
-        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-24",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-24T10:10:01Z"
-    },
-    {
       "id": "interaction-contentful-paint",
       "slug": "interaction-contentful-paint",
       "title": "Interaction contentful paint",
@@ -27261,20 +27080,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-27",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-28",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -27693,9 +27498,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-11-30T13:40:46Z"
+      "lastActivityAt": "2026-12-01T08:11:51Z"
     },
     {
       "id": "iterator-join",
@@ -27740,20 +27559,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-27",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-28",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28172,9 +27977,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-11-30T13:40:45Z"
+      "lastActivityAt": "2026-12-01T08:11:50Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -29654,65 +29473,6 @@
       "lastActivityAt": "2026-09-18T16:17:49Z"
     },
     {
-      "id": "text-decoration-inset",
-      "slug": "text-decoration-inset",
-      "title": "text-decoration-inset",
-      "summary": "Developer demand and implementation evidence for Text Decoration Inset.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 977,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/977"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/text-decoration-inset/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 1,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 11.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 5.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.05,
-        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-24",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-24T10:09:53Z"
-    },
-    {
       "id": "virtual-sensors",
       "slug": "virtual-sensors",
       "title": "Virtual sensors",
@@ -30995,6 +30755,65 @@
       "lastActivityAt": "2026-11-05T21:41:23Z"
     },
     {
+      "id": "flow-start-flow-end",
+      "slug": "flow-start-flow-end",
+      "title": "flow-start and flow-end",
+      "summary": "Developer demand and implementation evidence for Flow Start Flow End.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 987,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/987"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/flow-start-flow-end/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 0,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 0,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 0
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0,
+        "rationale": "0 distinct qualified authors; 0 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-12-01",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-01T08:11:28Z"
+    },
+    {
       "id": "hyphenate-limit-lines",
       "slug": "hyphenate-limit-lines",
       "title": "hyphenate-limit-lines",
@@ -31109,20 +30928,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-10-27",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
         {
           "date": "2026-10-28",
           "votes": 0,
@@ -31542,9 +31347,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-11-30T13:40:43Z"
+      "lastActivityAt": "2026-12-01T08:11:48Z"
     },
     {
       "id": "navigation-source",
@@ -31674,9 +31493,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-11-24T10:10:04Z"
+      "lastActivityAt": "2026-12-01T08:11:29Z"
     },
     {
       "id": "random-item",
@@ -31938,9 +31771,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-10-14T07:24:31Z"
+      "lastActivityAt": "2026-12-01T08:11:26Z"
     },
     {
       "id": "scroll-snap-type-pair",

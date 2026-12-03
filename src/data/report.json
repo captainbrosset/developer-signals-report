@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-01T22:55:04.432Z",
-    "staleAfter": "2026-12-03T22:55:04.432Z",
+    "generatedAt": "2026-12-03T04:03:58.202Z",
+    "staleAfter": "2026-12-05T04:03:58.202Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,25 +10,24 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-01T22:55:04.432Z"
+        "retrievedAt": "2026-12-03T04:03:58.202Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-01T22:55:04.432Z"
+        "retrievedAt": "2026-12-03T04:03:58.202Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-01T22:55:04.432Z"
+        "retrievedAt": "2026-12-03T04:03:58.202Z"
       }
     ],
     "warnings": [
-      "app-launch-handler: feed votes 13 differed from GitHub 28; GitHub value used.",
-      "install: feed votes 20 differed from GitHub 21; GitHub value used.",
-      "jpegxl: feed votes 538 differed from GitHub 539; GitHub value used.",
-      "margin-trim: feed votes 46 differed from GitHub 47; GitHub value used.",
-      "temporal: feed votes 285 differed from GitHub 286; GitHub value used."
+      "barcode: feed votes 19 differed from GitHub 20; GitHub value used.",
+      "flexbox-flex-wrap-balance: feed votes 25 differed from GitHub 27; GitHub value used.",
+      "meta-text-scale: feed votes 10 differed from GitHub 11; GitHub value used.",
+      "periodic-background-sync: feed votes 15 differed from GitHub 16; GitHub value used."
     ]
   },
   "features": [
@@ -875,7 +874,7 @@
       },
       "trend": {
         "votes7d": 1,
-        "votes30d": 8,
+        "votes30d": 7,
         "score7d": 0,
         "score30d": 0.2
       },
@@ -1052,20 +1051,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-10-28",
-          "votes": 277,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.5,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.7
-          }
-        },
         {
           "date": "2026-10-29",
           "votes": 277,
@@ -1485,9 +1470,23 @@
             "workaroundBurden": 23.5,
             "composite": 62.9
           }
+        },
+        {
+          "date": "2026-12-02",
+          "votes": 286,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91,
+            "useCaseEvidence": 39.6,
+            "workaroundBurden": 23.5,
+            "composite": 62.9
+          }
         }
       ],
-      "lastActivityAt": "2026-12-01T08:11:47Z"
+      "lastActivityAt": "2026-12-02T00:30:20Z"
     },
     {
       "id": "attr",
@@ -6277,82 +6276,6 @@
       "lastActivityAt": "2026-09-25T19:25:38Z"
     },
     {
-      "id": "fedcm",
-      "slug": "fedcm",
-      "title": "Federated credential management",
-      "summary": "The IdentityCredential API delegates authentication to a third-party identity provider, instead of using third-party cookies. Also known as FedCM.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 208,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/208"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/fedcm/",
-      "categories": [
-        "Credential management"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 49,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 62.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 31.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.25,
-        "rationale": "0 distinct qualified authors; 49 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 49,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 62.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 31.5
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "votes": 49,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 62.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 31.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-02T13:41:26Z"
-    },
-    {
       "id": "barcode",
       "slug": "barcode",
       "title": "Barcode detector",
@@ -6375,27 +6298,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 19,
+      "votes": 20,
       "qualifiedAuthors": 1,
       "reactionBoost": 0.04,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 48.2,
+        "voteDemand": 49,
         "useCaseEvidence": 20.4,
         "workaroundBurden": 0,
-        "composite": 31.2
+        "composite": 31.6
       },
       "confidence": {
         "level": "low",
         "score": 0.29,
-        "rationale": "1 distinct qualified author; 19 issue votes; 25% of reviewed comments qualified."
+        "rationale": "1 distinct qualified author; 20 issue votes; 25% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 2,
-        "votes30d": 2,
-        "score7d": 0.8,
-        "score30d": 0.8
+        "votes7d": 3,
+        "votes30d": 3,
+        "score7d": 1.2,
+        "score30d": 1.2
       },
       "comments": [
         {
@@ -6511,20 +6434,96 @@
         },
         {
           "date": "2026-11-27",
-          "votes": 19,
+          "votes": 20,
           "qualifiedAuthors": 1,
           "reactionBoost": 0.04,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 48.2,
+            "voteDemand": 49,
             "useCaseEvidence": 20.4,
             "workaroundBurden": 0,
-            "composite": 31.2
+            "composite": 31.6
           }
         }
       ],
       "lastActivityAt": "2026-11-27T10:12:40Z"
+    },
+    {
+      "id": "fedcm",
+      "slug": "fedcm",
+      "title": "Federated credential management",
+      "summary": "The IdentityCredential API delegates authentication to a third-party identity provider, instead of using third-party cookies. Also known as FedCM.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 208,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/208"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/fedcm/",
+      "categories": [
+        "Credential management"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 49,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 62.9,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 31.5
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.25,
+        "rationale": "0 distinct qualified authors; 49 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 49,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 62.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 31.5
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "votes": 49,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 62.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 31.5
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-02T13:41:26Z"
     },
     {
       "id": "local-fonts",
@@ -7500,6 +7499,118 @@
         }
       ],
       "lastActivityAt": "2026-11-02T13:41:18Z"
+    },
+    {
+      "id": "periodic-background-sync",
+      "slug": "periodic-background-sync",
+      "title": "Periodic background sync",
+      "summary": "The periodic background synchronization API fires a recurring periodicsync event in a service worker. You can use this to update data in the background at regular intervals.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 380,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/380"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/periodic-background-sync/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 16,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 45.6,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 29.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.33,
+        "rationale": "1 distinct qualified author; 16 issue votes; 50% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 7.4,
+        "score30d": 7.4
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABK5Nf7w",
+          "author": "mircerlancerous",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/380#issuecomment-5026045935",
+          "createdAt": "2026-07-20T18:59:32Z",
+          "body": "## What I want to do with this feature\n\n- check for updates, messages, or notifications at periodic intervals, so that I can alert the user without them having to open the PWA.\n\n## What I'm having to do in the meantime\n\n- without this feature either the user has to open the app regularly, or I have to trick the browser into keeping the service worker running long-term (draining battery)",
+          "parsedGoal": "- check for updates, messages, or notifications at periodic intervals, so that I can alert the user without them having to open the PWA.",
+          "parsedWorkaround": "- without this feature either the user has to open the app regularly, or I have to trick the browser into keeping the service worker running long-term (draining battery)",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "date & time",
+            "installed apps"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABtu5YVQ",
+          "author": "j-m",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/380#issuecomment-7364040789",
+          "createdAt": "2026-12-03T01:10:34Z",
+          "body": "Pretty much ditto^.\nBit of a reversal, this feature is the workaround:\n\nIssue:\nPWAs can't schedule notifications (which seems silly as the browsers themselves obvs can).\n\nWorkaround:\nSo in the meantime, I'm using this feature to open the app at vaguely the right time and send a notification then. \nGreater precision would be nice but browser support is far more important. \n",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "date & time",
+            "installed apps"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "Pretty much ditto^. Bit of a reversal, this feature is the workaround: Issue: PWAs can't schedule notifications (which seems silly as the browsers themselves obvs can). Workaround…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 16,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 45.6,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 29.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-03T01:10:34Z"
     },
     {
       "id": "share",
@@ -9018,7 +9129,25 @@
         "score7d": 0,
         "score30d": 0
       },
-      "comments": [],
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABtR9cFA",
+          "author": "phantomxx29474",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/465#issuecomment-7333698580",
+          "createdAt": "2026-12-02T03:15:24Z",
+          "body": "## What I want to do with this feature\n\nCombine it with the advanced attr() to add dynamic and fluid content in the web without using JS writing conditional logic on the descendants without querying the if() on each elements.\n\nhttps://www.youtube.com/shorts/-fW2KFS022I\n\n## What I'm having to do in the meantime\n\nFor now I will use style queries on fixed values or use if() to style the web and wait for Safari support.",
+          "parsedGoal": "Combine it with the advanced attr() to add dynamic and fluid content in the web without using JS writing conditional logic on the descendants without querying the if() on each elements. https://www.youtube.com/shorts/-fW2KFS022I",
+          "parsedWorkaround": "For now I will use style queries on fixed values or use if() to style the web and wait for Safari support.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
       "snapshots": [
         {
           "date": "2026-09-03",
@@ -9033,9 +9162,85 @@
             "workaroundBurden": 0,
             "composite": 27.1
           }
+        },
+        {
+          "date": "2026-12-02",
+          "votes": 28,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 54.2,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.1
+          }
         }
       ],
-      "lastActivityAt": "2026-09-03T14:35:35Z"
+      "lastActivityAt": "2026-12-02T03:17:09Z"
+    },
+    {
+      "id": "flexbox-flex-wrap-balance",
+      "slug": "flexbox-flex-wrap-balance",
+      "title": "flex-wrap: balance",
+      "summary": "The flex-wrap: balance CSS declaration distributes items in a multi-line flex container such that each line has about the same number of items.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 906,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/906"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/flexbox-flex-wrap-balance/",
+      "categories": [
+        "Flexbox"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 27,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 53.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 26.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.22,
+        "rationale": "0 distinct qualified authors; 27 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 27,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:51Z"
     },
     {
       "id": "reading-flow",
@@ -9555,68 +9760,6 @@
       "lastActivityAt": "2026-08-25T16:53:32Z"
     },
     {
-      "id": "flexbox-flex-wrap-balance",
-      "slug": "flexbox-flex-wrap-balance",
-      "title": "flex-wrap: balance",
-      "summary": "The flex-wrap: balance CSS declaration distributes items in a multi-line flex container such that each line has about the same number of items.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 906,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/906"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/flexbox-flex-wrap-balance/",
-      "categories": [
-        "Flexbox"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 25,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 52.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 26.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 25 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 25,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 52.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:51Z"
-    },
-    {
       "id": "hanging-punctuation",
       "slug": "hanging-punctuation",
       "title": "Hanging punctuation",
@@ -9941,20 +10084,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-10-28",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
         {
           "date": "2026-10-29",
           "votes": 22,
@@ -10374,9 +10503,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-02",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-01T08:11:46Z"
+      "lastActivityAt": "2026-12-02T00:30:19Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -12570,87 +12713,6 @@
       "lastActivityAt": "2026-08-14T14:49:22Z"
     },
     {
-      "id": "periodic-background-sync",
-      "slug": "periodic-background-sync",
-      "title": "Periodic background sync",
-      "summary": "The periodic background synchronization API fires a recurring periodicsync event in a service worker. You can use this to update data in the background at regular intervals.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 380,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/380"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/periodic-background-sync/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 15,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 44.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 22.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.18,
-        "rationale": "0 distinct qualified authors; 15 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABK5Nf7w",
-          "author": "mircerlancerous",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/380#issuecomment-5026045935",
-          "createdAt": "2026-07-20T18:59:32Z",
-          "body": "## What I want to do with this feature\n\n- check for updates, messages, or notifications at periodic intervals, so that I can alert the user without them having to open the PWA.\n\n## What I'm having to do in the meantime\n\n- without this feature either the user has to open the app regularly, or I have to trick the browser into keeping the service worker running long-term (draining battery)",
-          "parsedGoal": "- check for updates, messages, or notifications at periodic intervals, so that I can alert the user without them having to open the PWA.",
-          "parsedWorkaround": "- without this feature either the user has to open the app regularly, or I have to trick the browser into keeping the service worker running long-term (draining battery)",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time",
-            "installed apps"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:46:20Z"
-    },
-    {
       "id": "text-modules",
       "slug": "text-modules",
       "title": "Text import attributes",
@@ -12696,20 +12758,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-10-28",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
         {
           "date": "2026-10-29",
           "votes": 14,
@@ -13129,9 +13177,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-02",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-01T08:11:49Z"
+      "lastActivityAt": "2026-12-02T00:30:22Z"
     },
     {
       "id": "virtual-keyboard",
@@ -14955,6 +15017,68 @@
       "lastActivityAt": "2026-10-29T09:06:48Z"
     },
     {
+      "id": "meta-text-scale",
+      "slug": "meta-text-scale",
+      "title": "<meta name=\"text-scale\">",
+      "summary": "The <meta name=\"text-scale\" content=\"scale\" /> HTML element allows the browser's initial font size to be affected by the operating system text scale settings. The <meta name=\"text-scale\" content=\"legacy\" /> element is the default behavior that respects only browser font-size settings.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 517,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/517"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/meta-text-scale/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 11,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 40,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 20
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.16,
+        "rationale": "0 distinct qualified authors; 11 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:49:32Z"
+    },
+    {
       "id": "overflow-clip-margin",
       "slug": "overflow-clip-margin",
       "title": "overflow-clip-margin",
@@ -15297,20 +15421,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-10-28",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
         {
           "date": "2026-10-29",
           "votes": 9,
@@ -15730,57 +15840,9 @@
             "workaroundBurden": 0,
             "composite": 19.3
           }
-        }
-      ],
-      "lastActivityAt": "2026-12-01T08:11:52Z"
-    },
-    {
-      "id": "meta-text-scale",
-      "slug": "meta-text-scale",
-      "title": "<meta name=\"text-scale\">",
-      "summary": "The <meta name=\"text-scale\" content=\"scale\" /> HTML element allows the browser's initial font size to be affected by the operating system text scale settings. The <meta name=\"text-scale\" content=\"legacy\" /> element is the default behavior that respects only browser font-size settings.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 517,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/517"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/meta-text-scale/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 10,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 38.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 19.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.16,
-        "rationale": "0 distinct qualified authors; 10 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
+        },
         {
-          "date": "2026-08-14",
+          "date": "2026-12-02",
           "votes": 10,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -15794,7 +15856,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-08-14T14:49:32Z"
+      "lastActivityAt": "2026-12-02T00:30:25Z"
     },
     {
       "id": "wasm-memory64",
@@ -27080,20 +27142,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-28",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-29",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -27512,9 +27560,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-02",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-01T08:11:51Z"
+      "lastActivityAt": "2026-12-02T00:30:24Z"
     },
     {
       "id": "iterator-join",
@@ -27559,20 +27621,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-28",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-29",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -27991,9 +28039,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-02",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-01T08:11:50Z"
+      "lastActivityAt": "2026-12-02T00:30:23Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -30929,20 +30991,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-28",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
           "date": "2026-10-29",
           "votes": 0,
           "qualifiedAuthors": 0,
@@ -31361,9 +31409,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-02",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-01T08:11:48Z"
+      "lastActivityAt": "2026-12-02T00:30:21Z"
     },
     {
       "id": "navigation-source",

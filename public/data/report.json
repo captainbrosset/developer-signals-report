@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-03T04:03:58.202Z",
-    "staleAfter": "2026-12-05T04:03:58.202Z",
+    "generatedAt": "2026-12-04T05:24:46.715Z",
+    "staleAfter": "2026-12-06T05:24:46.715Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,24 +10,23 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-03T04:03:58.202Z"
+        "retrievedAt": "2026-12-04T05:24:46.715Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-03T04:03:58.202Z"
+        "retrievedAt": "2026-12-04T05:24:46.715Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-03T04:03:58.202Z"
+        "retrievedAt": "2026-12-04T05:24:46.715Z"
       }
     ],
     "warnings": [
-      "barcode: feed votes 19 differed from GitHub 20; GitHub value used.",
-      "flexbox-flex-wrap-balance: feed votes 25 differed from GitHub 27; GitHub value used.",
-      "meta-text-scale: feed votes 10 differed from GitHub 11; GitHub value used.",
-      "periodic-background-sync: feed votes 15 differed from GitHub 16; GitHub value used."
+      "audio-video-tracks: feed votes 6 differed from GitHub 7; GitHub value used.",
+      "border-shape: feed votes 40 differed from GitHub 41; GitHub value used.",
+      "sanitizer: feed votes 115 differed from GitHub 116; GitHub value used."
     ]
   },
   "features": [
@@ -1052,20 +1051,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-10-29",
-          "votes": 277,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.5,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.7
-          }
-        },
-        {
           "date": "2026-10-30",
           "votes": 278,
           "qualifiedAuthors": 3,
@@ -1484,9 +1469,23 @@
             "workaroundBurden": 23.5,
             "composite": 62.9
           }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 286,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91,
+            "useCaseEvidence": 39.6,
+            "workaroundBurden": 23.5,
+            "composite": 62.9
+          }
         }
       ],
-      "lastActivityAt": "2026-12-02T00:30:20Z"
+      "lastActivityAt": "2026-12-03T05:43:43Z"
     },
     {
       "id": "attr",
@@ -3501,27 +3500,27 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 115,
+      "votes": 116,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 76.5,
+        "voteDemand": 76.6,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 38.2
+        "composite": 38.3
       },
       "confidence": {
         "level": "low",
         "score": 0.3,
-        "rationale": "0 distinct qualified authors; 115 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 116 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 27,
-        "votes30d": 36,
-        "score7d": 2.1,
-        "score30d": 3
+        "votes7d": 28,
+        "votes30d": 37,
+        "score7d": 2.2,
+        "score30d": 3.1
       },
       "comments": [
         {
@@ -3590,16 +3589,16 @@
         },
         {
           "date": "2026-09-18",
-          "votes": 115,
+          "votes": 116,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 76.5,
+            "voteDemand": 76.6,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 38.2
+            "composite": 38.3
           }
         }
       ],
@@ -3982,6 +3981,101 @@
       "lastActivityAt": "2026-08-14T14:46:01Z"
     },
     {
+      "id": "border-shape",
+      "slug": "border-shape",
+      "title": "border-shape",
+      "summary": "The border-shape CSS property sets the geometry of the border box, changing the shape of any applicable border, border image, focus outline, or shadow.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 555,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/555"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/border-shape/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 41,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 60.1,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 37
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.48,
+        "rationale": "1 distinct qualified author; 41 issue votes; 100% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 13,
+        "votes30d": 13,
+        "score7d": 9.9,
+        "score30d": 9.9
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABUYXNNw",
+          "author": "phantomxx29474",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/555#issuecomment-5662690615",
+          "createdAt": "2026-09-14T10:41:18Z",
+          "body": "### What I want to do with this feature:\n\nThe most obvious use case for the border-shape property is for an element to still retain its shapes as well as its shadows and borders without the element masking or clipping them out. Developers have been relying on various hacks on psuedo elements, masks and box-shadows to achieve these effects that they desire when using the clip-path property. The clip-path property's only disadvantage is that as soon as the developer draws a certain shape of any kind, it also removes box shadows and borders from that element.  \n\nThe border-shape property is a very powerful and solves this problem, that way developers can be able to draw shapes of an element and still retain their box shadows and borders without relying on the previous hacks that we used in the past. I am certain for sure that developers will be very happy if this property is supported in alll major browsers, since the shape() for the clip-path property became officially baseline thanks to Interop 2026. \n\n## What I'm having to do in the meantime:\nI will have to rely on other elements to the element to draw the shape using the clip-path property and use the previous hacks that I previously mentioned. \n\nAlso here are some videos and sources that explain the disadvantages of the previous hacks that we used and the border-shape property's capabilities:\n\nhttps://youtu.be/1rC4tPgpusU?si=yVTUBQ6ANTaIHQCv\n\nhttps://youtu.be/Z2iPLBS1bSY?si=9e121DNunT5GTlnZ\n\nhttps://css-tricks.com/get-ready-for-the-powerful-css-border-shape-property/\n\nhttps://una.im/border-shape\n\nDevelopers are very happy that the property was first implemented from Chrome and are waiting for other browsers to implement this feature alongside with the corner-shape property. ",
+          "parsedGoal": "The most obvious use case for the border-shape property is for an element to still retain its shapes as well as its shadows and borders without the element masking or clipping them out. Developers have been relying on various hacks on psuedo elements, masks and box-shadows to achieve these effects that they desire when using the clip-path property. The clip-path property's only disadvantage is that as soon as the developer draws a certain shape of any kind, it also removes box shadows and borders from that element. The border-shape property is a very powerful and solves this problem, that way developers can be able to draw shapes of an element and still retain their box shadows and borders without relying on the previous hacks that we used in the past. I am certain for sure that developers will be very happy if this property is supported in alll major browsers, since the shape() for the clip-path property became officially baseline thanks to Interop 2026.",
+          "parsedWorkaround": "I will have to rely on other elements to the element to draw the shape using the clip-path property and use the previous hacks that I previously mentioned. Also here are some videos and sources that explain the disadvantages of the previous hacks that we used and the border-shape property's capabilities: https://youtu.be/1rC4tPgpusU?si=yVTUBQ6ANTaIHQCv https://youtu.be/Z2iPLBS1bSY?si=9e121DNunT5GTlnZ https://css-tricks.com/get-ready-for-the-powerful-css-border-shape-property/ https://una.im/border-shape Developers are very happy that the property was first implemented from Chrome and are waiting for other browsers to implement this feature alongside with the corner-shape property.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "The most obvious use case for the border-shape property is for an element to still retain its shapes as well as its shadows and borders without the element masking or clipping the…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 28,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 54.2,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.1
+          }
+        },
+        {
+          "date": "2026-09-14",
+          "votes": 41,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 60.1,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 37
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-14T11:59:20Z"
+    },
+    {
       "id": "popover-hint",
       "slug": "popover-hint",
       "title": "popover=\"hint\"",
@@ -4041,101 +4135,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:58Z"
-    },
-    {
-      "id": "border-shape",
-      "slug": "border-shape",
-      "title": "border-shape",
-      "summary": "The border-shape CSS property sets the geometry of the border box, changing the shape of any applicable border, border image, focus outline, or shadow.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 555,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/555"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/border-shape/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 40,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 59.7,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 36.8
-      },
-      "confidence": {
-        "level": "medium",
-        "score": 0.48,
-        "rationale": "1 distinct qualified author; 40 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 12,
-        "votes30d": 12,
-        "score7d": 9.7,
-        "score30d": 9.7
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABUYXNNw",
-          "author": "phantomxx29474",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/555#issuecomment-5662690615",
-          "createdAt": "2026-09-14T10:41:18Z",
-          "body": "### What I want to do with this feature:\n\nThe most obvious use case for the border-shape property is for an element to still retain its shapes as well as its shadows and borders without the element masking or clipping them out. Developers have been relying on various hacks on psuedo elements, masks and box-shadows to achieve these effects that they desire when using the clip-path property. The clip-path property's only disadvantage is that as soon as the developer draws a certain shape of any kind, it also removes box shadows and borders from that element.  \n\nThe border-shape property is a very powerful and solves this problem, that way developers can be able to draw shapes of an element and still retain their box shadows and borders without relying on the previous hacks that we used in the past. I am certain for sure that developers will be very happy if this property is supported in alll major browsers, since the shape() for the clip-path property became officially baseline thanks to Interop 2026. \n\n## What I'm having to do in the meantime:\nI will have to rely on other elements to the element to draw the shape using the clip-path property and use the previous hacks that I previously mentioned. \n\nAlso here are some videos and sources that explain the disadvantages of the previous hacks that we used and the border-shape property's capabilities:\n\nhttps://youtu.be/1rC4tPgpusU?si=yVTUBQ6ANTaIHQCv\n\nhttps://youtu.be/Z2iPLBS1bSY?si=9e121DNunT5GTlnZ\n\nhttps://css-tricks.com/get-ready-for-the-powerful-css-border-shape-property/\n\nhttps://una.im/border-shape\n\nDevelopers are very happy that the property was first implemented from Chrome and are waiting for other browsers to implement this feature alongside with the corner-shape property. ",
-          "parsedGoal": "The most obvious use case for the border-shape property is for an element to still retain its shapes as well as its shadows and borders without the element masking or clipping them out. Developers have been relying on various hacks on psuedo elements, masks and box-shadows to achieve these effects that they desire when using the clip-path property. The clip-path property's only disadvantage is that as soon as the developer draws a certain shape of any kind, it also removes box shadows and borders from that element. The border-shape property is a very powerful and solves this problem, that way developers can be able to draw shapes of an element and still retain their box shadows and borders without relying on the previous hacks that we used in the past. I am certain for sure that developers will be very happy if this property is supported in alll major browsers, since the shape() for the clip-path property became officially baseline thanks to Interop 2026.",
-          "parsedWorkaround": "I will have to rely on other elements to the element to draw the shape using the clip-path property and use the previous hacks that I previously mentioned. Also here are some videos and sources that explain the disadvantages of the previous hacks that we used and the border-shape property's capabilities: https://youtu.be/1rC4tPgpusU?si=yVTUBQ6ANTaIHQCv https://youtu.be/Z2iPLBS1bSY?si=9e121DNunT5GTlnZ https://css-tricks.com/get-ready-for-the-powerful-css-border-shape-property/ https://una.im/border-shape Developers are very happy that the property was first implemented from Chrome and are waiting for other browsers to implement this feature alongside with the corner-shape property.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "The most obvious use case for the border-shape property is for an element to still retain its shapes as well as its shadows and borders without the element masking or clipping the…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 28,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 54.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 27.1
-          }
-        },
-        {
-          "date": "2026-09-14",
-          "votes": 40,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 59.7,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 36.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-14T11:59:20Z"
     },
     {
       "id": "text-box",
@@ -10085,20 +10084,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-29",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-10-30",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -10517,9 +10502,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-02T00:30:19Z"
+      "lastActivityAt": "2026-12-03T05:43:41Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -11471,6 +11470,103 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:20Z"
+    },
+    {
+      "id": "audio-video-tracks",
+      "slug": "audio-video-tracks",
+      "title": "Audio and video tracks",
+      "summary": "The audioTracks and videoTracks APIs for media elements switch audio and video tracks during playback.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 43,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/43"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/audio-video-tracks/",
+      "categories": [
+        "Media elements"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "votes": 7,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 33.4,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 23.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.38,
+        "rationale": "1 distinct qualified author; 7 issue votes; 100% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 2,
+        "votes30d": 2,
+        "score7d": 9.3,
+        "score30d": 9.3
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABm8g9dw",
+          "author": "Happyllama25",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/43#issuecomment-6908558711",
+          "createdAt": "2026-11-16T05:51:55Z",
+          "body": "## What I want to do with this feature\n\nI'd like to serve a single video resource containing multiple audio tracks, with each audio source encoded as an independent track within the media container.\n\nThis would allow the browser to expose the available audio tracks through the native API, so that users are able to independently select, enable, or disable audio sources during playback.\n\nA practical use case is playing back some video footage where multiple microphones or audio sources were recorded simultaneously, with each source stored in its own audio track inside the media container.\n\nIdeally, the browser would handle track selection and synchronisation natively, keeping all tracks aligned with the main video timeline and media buffer.\n\n\n## What I'm having to do in the meantime\n\nCurrently, I'm having to extract the audio tracks from the video server-side, and serve each one to the browser as a separate media resource.\n\nThen I have to mute the original video, and synchronise all the audio tracks to the video timeline, including each time it is paused, resumed, scrubbed, or buffered.\n\nThis also results in more server-side processing, more media requests, and more complex client-side playback logic, as well as more opportunities for audio and video to become desynchronised. \n\nNative multi audio track support via `HTMLMediaElement.audioTracks` would eliminate much of this complexity, allowing the browser to manage the additional tracks already received and transferred to client, but currently ignored.\n\n",
+          "parsedGoal": "I'd like to serve a single video resource containing multiple audio tracks, with each audio source encoded as an independent track within the media container. This would allow the browser to expose the available audio tracks through the native API, so that users are able to independently select, enable, or disable audio sources during playback. A practical use case is playing back some video footage where multiple microphones or audio sources were recorded simultaneously, with each source stored in its own audio track inside the media container. Ideally, the browser would handle track selection and synchronisation natively, keeping all tracks aligned with the main video timeline and media buffer.",
+          "parsedWorkaround": "Currently, I'm having to extract the audio tracks from the video server-side, and serve each one to the browser as a separate media resource. Then I have to mute the original video, and synchronise all the audio tracks to the video timeline, including each time it is paused, resumed, scrubbed, or buffered. This also results in more server-side processing, more media requests, and more complex client-side playback logic, as well as more opportunities for audio and video to become desynchronised. Native multi audio track support via HTMLMediaElement.audioTracks would eliminate much of this complexity, allowing the browser to manage the additional tracks already received and transferred to client, but currently ignored.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "date & time",
+            "media"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I'd like to serve a single video resource containing multiple audio tracks, with each audio source encoded as an independent track within the media container. This would allow the…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 7,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 33.4,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T05:51:55Z"
     },
     {
       "id": "closewatcher",
@@ -12427,103 +12523,6 @@
       "lastActivityAt": "2026-09-21T15:10:30Z"
     },
     {
-      "id": "audio-video-tracks",
-      "slug": "audio-video-tracks",
-      "title": "Audio and video tracks",
-      "summary": "The audioTracks and videoTracks APIs for media elements switch audio and video tracks during playback.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 43,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/43"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/audio-video-tracks/",
-      "categories": [
-        "Media elements"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 6,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 31.3,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 22.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.37,
-        "rationale": "1 distinct qualified author; 6 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
-        "score7d": 8.2,
-        "score30d": 8.2
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABm8g9dw",
-          "author": "Happyllama25",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/43#issuecomment-6908558711",
-          "createdAt": "2026-11-16T05:51:55Z",
-          "body": "## What I want to do with this feature\n\nI'd like to serve a single video resource containing multiple audio tracks, with each audio source encoded as an independent track within the media container.\n\nThis would allow the browser to expose the available audio tracks through the native API, so that users are able to independently select, enable, or disable audio sources during playback.\n\nA practical use case is playing back some video footage where multiple microphones or audio sources were recorded simultaneously, with each source stored in its own audio track inside the media container.\n\nIdeally, the browser would handle track selection and synchronisation natively, keeping all tracks aligned with the main video timeline and media buffer.\n\n\n## What I'm having to do in the meantime\n\nCurrently, I'm having to extract the audio tracks from the video server-side, and serve each one to the browser as a separate media resource.\n\nThen I have to mute the original video, and synchronise all the audio tracks to the video timeline, including each time it is paused, resumed, scrubbed, or buffered.\n\nThis also results in more server-side processing, more media requests, and more complex client-side playback logic, as well as more opportunities for audio and video to become desynchronised. \n\nNative multi audio track support via `HTMLMediaElement.audioTracks` would eliminate much of this complexity, allowing the browser to manage the additional tracks already received and transferred to client, but currently ignored.\n\n",
-          "parsedGoal": "I'd like to serve a single video resource containing multiple audio tracks, with each audio source encoded as an independent track within the media container. This would allow the browser to expose the available audio tracks through the native API, so that users are able to independently select, enable, or disable audio sources during playback. A practical use case is playing back some video footage where multiple microphones or audio sources were recorded simultaneously, with each source stored in its own audio track inside the media container. Ideally, the browser would handle track selection and synchronisation natively, keeping all tracks aligned with the main video timeline and media buffer.",
-          "parsedWorkaround": "Currently, I'm having to extract the audio tracks from the video server-side, and serve each one to the browser as a separate media resource. Then I have to mute the original video, and synchronise all the audio tracks to the video timeline, including each time it is paused, resumed, scrubbed, or buffered. This also results in more server-side processing, more media requests, and more complex client-side playback logic, as well as more opportunities for audio and video to become desynchronised. Native multi audio track support via HTMLMediaElement.audioTracks would eliminate much of this complexity, allowing the browser to manage the additional tracks already received and transferred to client, but currently ignored.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "date & time",
-            "media"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I'd like to serve a single video resource containing multiple audio tracks, with each audio source encoded as an independent track within the media container. This would allow the…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 5,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 28.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 14.4
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 6,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 22.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T05:51:55Z"
-    },
-    {
       "id": "gamut-mapping",
       "slug": "gamut-mapping",
       "title": "Gamut mapping",
@@ -12758,20 +12757,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-10-29",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
         {
           "date": "2026-10-30",
           "votes": 14,
@@ -13191,9 +13176,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-02T00:30:22Z"
+      "lastActivityAt": "2026-12-03T05:43:45Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15422,20 +15421,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-10-29",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
-        {
           "date": "2026-10-30",
           "votes": 9,
           "qualifiedAuthors": 0,
@@ -15854,9 +15839,23 @@
             "workaroundBurden": 0,
             "composite": 19.3
           }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-02T00:30:25Z"
+      "lastActivityAt": "2026-12-03T05:43:47Z"
     },
     {
       "id": "wasm-memory64",
@@ -27142,20 +27141,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-29",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-30",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -27574,9 +27559,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-02T00:30:24Z"
+      "lastActivityAt": "2026-12-03T05:43:46Z"
     },
     {
       "id": "iterator-join",
@@ -27621,20 +27620,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-29",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-10-30",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28053,9 +28038,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-02T00:30:23Z"
+      "lastActivityAt": "2026-12-03T05:43:46Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -30991,20 +30990,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-29",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
           "date": "2026-10-30",
           "votes": 0,
           "qualifiedAuthors": 0,
@@ -31423,9 +31408,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-03",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-02T00:30:21Z"
+      "lastActivityAt": "2026-12-03T05:43:43Z"
     },
     {
       "id": "navigation-source",

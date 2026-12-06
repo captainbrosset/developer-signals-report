@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-05T13:32:59.019Z",
-    "staleAfter": "2026-12-07T13:32:59.019Z",
+    "generatedAt": "2026-12-06T13:46:50.657Z",
+    "staleAfter": "2026-12-08T13:46:50.657Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,35 +10,20 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-05T13:32:59.019Z"
+        "retrievedAt": "2026-12-06T13:46:50.657Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-05T13:32:59.019Z"
+        "retrievedAt": "2026-12-06T13:46:50.657Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-05T13:32:59.019Z"
+        "retrievedAt": "2026-12-06T13:46:50.657Z"
       }
     ],
-    "warnings": [
-      "anchor-positioning-transforms: feed votes 12 differed from GitHub 13; GitHub value used.",
-      "canvas-html: feed votes 20 differed from GitHub 21; GitHub value used.",
-      "display-state: feed votes 0 differed from GitHub 1; GitHub value used.",
-      "flow-start-flow-end: feed votes 0 differed from GitHub 1; GitHub value used.",
-      "html-streaming-setters: feed votes 3 differed from GitHub 4; GitHub value used.",
-      "iterator-includes: feed votes 1 differed from GitHub 2; GitHub value used.",
-      "meta-text-scale: feed votes 11 differed from GitHub 12; GitHub value used.",
-      "navigation-source: feed votes 0 differed from GitHub 1; GitHub value used.",
-      "reporting-integrity-violations: feed votes 1 differed from GitHub 2; GitHub value used.",
-      "scroll-axis-lock: feed votes 0 differed from GitHub 1; GitHub value used.",
-      "scroll-markers: feed votes 28 differed from GitHub 29; GitHub value used.",
-      "system-color-accentcolor: feed votes 1 differed from GitHub 2; GitHub value used.",
-      "text-decoration-inset: feed votes 2 differed from GitHub 3; GitHub value used.",
-      "webgpu-subgroups: feed votes 5 differed from GitHub 6; GitHub value used."
-    ]
+    "warnings": []
   },
   "features": [
     {
@@ -1062,20 +1047,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-10-31",
-          "votes": 278,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.6,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.7
-          }
-        },
-        {
           "date": "2026-11-01",
           "votes": 278,
           "qualifiedAuthors": 3,
@@ -1494,9 +1465,23 @@
             "workaroundBurden": 23.5,
             "composite": 62.9
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 286,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91,
+            "useCaseEvidence": 39.6,
+            "workaroundBurden": 23.5,
+            "composite": 62.9
+          }
         }
       ],
-      "lastActivityAt": "2026-12-04T06:24:51Z"
+      "lastActivityAt": "2026-12-05T14:45:40Z"
     },
     {
       "id": "attr",
@@ -10095,20 +10080,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-31",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-01",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -10527,9 +10498,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-04T06:24:50Z"
+      "lastActivityAt": "2026-12-05T14:45:39Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -12769,20 +12754,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-31",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
-        {
           "date": "2026-11-01",
           "votes": 14,
           "qualifiedAuthors": 0,
@@ -13201,9 +13172,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-04T06:24:53Z"
+      "lastActivityAt": "2026-12-05T14:45:42Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15432,20 +15417,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-10-31",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
-        {
           "date": "2026-11-01",
           "votes": 9,
           "qualifiedAuthors": 0,
@@ -15864,9 +15835,23 @@
             "workaroundBurden": 0,
             "composite": 19.3
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-04T06:24:56Z"
+      "lastActivityAt": "2026-12-05T14:45:45Z"
     },
     {
       "id": "wasm-memory64",
@@ -24976,20 +24961,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-31",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-01",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -25408,9 +25379,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-04T06:24:55Z"
+      "lastActivityAt": "2026-12-05T14:45:44Z"
     },
     {
       "id": "link-rel-expect",
@@ -27904,20 +27889,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-31",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-01",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28336,9 +28307,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-04T06:24:54Z"
+      "lastActivityAt": "2026-12-05T14:45:43Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -31165,20 +31150,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-31",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
           "date": "2026-11-01",
           "votes": 0,
           "qualifiedAuthors": 0,
@@ -31597,9 +31568,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-04T06:24:52Z"
+      "lastActivityAt": "2026-12-05T14:45:41Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",
@@ -31743,9 +31728,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-11-24T10:10:07Z"
+      "lastActivityAt": "2026-12-05T14:45:46Z"
     },
     {
       "id": "resizable",
@@ -32243,9 +32242,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-11-24T10:10:13Z"
+      "lastActivityAt": "2026-12-05T14:45:47Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-06T13:46:50.657Z",
-    "staleAfter": "2026-12-08T13:46:50.657Z",
+    "generatedAt": "2026-12-07T15:52:35.285Z",
+    "staleAfter": "2026-12-09T15:52:35.285Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,20 +10,25 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-06T13:46:50.657Z"
+        "retrievedAt": "2026-12-07T15:52:35.285Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-06T13:46:50.657Z"
+        "retrievedAt": "2026-12-07T15:52:35.285Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-06T13:46:50.657Z"
+        "retrievedAt": "2026-12-07T15:52:35.285Z"
       }
     ],
-    "warnings": []
+    "warnings": [
+      "datalist: feed votes 54 differed from GitHub 55; GitHub value used.",
+      "html-setters: feed votes 7 differed from GitHub 8; GitHub value used.",
+      "text-fit: feed votes 20 differed from GitHub 21; GitHub value used.",
+      "window-controls-overlay: feed votes 8 differed from GitHub 9; GitHub value used."
+    ]
   },
   "features": [
     {
@@ -1047,20 +1052,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-01",
-          "votes": 278,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.6,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.7
-          }
-        },
-        {
           "date": "2026-11-02",
           "votes": 279,
           "qualifiedAuthors": 3,
@@ -1479,9 +1470,23 @@
             "workaroundBurden": 23.5,
             "composite": 62.9
           }
+        },
+        {
+          "date": "2026-12-06",
+          "votes": 286,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91,
+            "useCaseEvidence": 39.6,
+            "workaroundBurden": 23.5,
+            "composite": 62.9
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:40Z"
+      "lastActivityAt": "2026-12-06T14:44:39Z"
     },
     {
       "id": "attr",
@@ -1923,14 +1928,14 @@
       ],
       "votes": 135,
       "qualifiedAuthors": 2,
-      "reactionBoost": 0.16,
+      "reactionBoost": 0.2,
       "workaroundBurdenRaw": 1.25,
       "workaroundAuthors": 2,
       "score": {
         "voteDemand": 79,
-        "useCaseEvidence": 32.9,
+        "useCaseEvidence": 33.3,
         "workaroundBurden": 27.5,
-        "composite": 55.2
+        "composite": 55.3
       },
       "confidence": {
         "level": "medium",
@@ -1940,8 +1945,8 @@
       "trend": {
         "votes7d": 1,
         "votes30d": 5,
-        "score7d": 0.1,
-        "score30d": 0.3
+        "score7d": 0.2,
+        "score30d": 0.4
       },
       "comments": [
         {
@@ -2003,7 +2008,7 @@
           "body": "## What I want to do with this feature\n\nI want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed selectors but none with browserhacks, for example.\n\n| before | after |\n|--------|-------|\n|    <img width=\"1171\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 8 panels with data like tables and headings across two grid rows. Each panel has a different height. The first row has one column that is significantly shorter than the others, causing a big gap of unused space.\" src=\"https://github.com/user-attachments/assets/5962d21c-538b-42f0-8d48-196e38afbb83\" /> |   <img width=\"1170\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 10 panels with data like tables and headings. Each panel has a different height and all panels are packed densely together, leading to a staggered edge at the bottom of the end of the list of panels.ge\" src=\"https://github.com/user-attachments/assets/1a39978b-94ea-402b-995f-0d3b95167c62\" /> |\n\n## What I'm having to do in the meantime\n \nScroll. Look at whitespace. Weep. Oh, and blog. I wrote about this last week: https://www.projectwallace.com/blog/using-grid-lanes\n\nBut currently I also need to rely on older implementations which makes my CSS unnecessarily verbose and hopefully not broken:\n\n```css\n.report-section {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));\n\n\t/* Use legacy masonry rows if grid-lanes is explicitly not supported */\n\t@supports (grid-template-rows: masonry) and (not (display: grid-lanes)) {\n\t\tgrid-template-rows: masonry;\n\t}\n\n\t/* Use grid-lanes when supported */\n\t@supports (display: grid-lanes) {\n\t\tdisplay: grid-lanes;\n\t}\n}\n```",
           "parsedGoal": "I want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed selectors but none with browserhacks, for example. | before | after | |--------|-------| | <img width=\"1171\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 8 panels with data like tables and headings across two grid rows. Each panel has a different height. The first row has one column that is significantly shorter than the others, causing a big gap of unused space.\" src=\"https://github.com/user-attachments/assets/5962d21c-538b-42f0-8d48-196e38afbb83\" /> | <img width=\"1170\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 10 panels with data like tables and headings. Each panel has a different height and all panels are packed densely together, leading to a staggered edge at the bottom of the end of the list of panels.ge\" src=\"https://github.com/user-attachments/assets/1a39978b-94ea-402b-995f-0d3b95167c62\" /> |",
           "parsedWorkaround": "Scroll. Look at whitespace. Weep. Oh, and blog. I wrote about this last week: https://www.projectwallace.com/blog/using-grid-lanes But currently I also need to rely on older implementations which makes my CSS unnecessarily verbose and hopefully not broken: code sample",
-          "positiveReactions": 3,
+          "positiveReactions": 4,
           "classification": "qualified",
           "themes": [
             "layout & design"
@@ -2046,14 +2051,14 @@
           "date": "2026-11-16",
           "votes": 135,
           "qualifiedAuthors": 2,
-          "reactionBoost": 0.16,
+          "reactionBoost": 0.2,
           "workaroundBurdenRaw": 1.25,
           "formulaVersion": "1.0.0",
           "components": {
             "voteDemand": 79,
-            "useCaseEvidence": 32.9,
+            "useCaseEvidence": 33.3,
             "workaroundBurden": 27.5,
-            "composite": 55.2
+            "composite": 55.3
           }
         }
       ],
@@ -2512,21 +2517,21 @@
       ],
       "supportState": "limited",
       "missingBrowsers": [],
-      "votes": 54,
+      "votes": 55,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.4,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 64.5,
+        "voteDemand": 64.8,
         "useCaseEvidence": 42.4,
         "workaroundBurden": 0,
-        "composite": 47.1
+        "composite": 47.2
       },
       "confidence": {
         "level": "medium",
         "score": 0.59,
-        "rationale": "3 distinct qualified authors; 54 issue votes; 100% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 55 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -2593,16 +2598,16 @@
       "snapshots": [
         {
           "date": "2026-08-26",
-          "votes": 54,
+          "votes": 55,
           "qualifiedAuthors": 3,
           "reactionBoost": 0.4,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 64.5,
+            "voteDemand": 64.8,
             "useCaseEvidence": 42.4,
             "workaroundBurden": 0,
-            "composite": 47.1
+            "composite": 47.2
           }
         }
       ],
@@ -10080,20 +10085,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-01",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-02",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -10512,9 +10503,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-06",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:39Z"
+      "lastActivityAt": "2026-12-06T14:44:38Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -10940,6 +10945,82 @@
       "lastActivityAt": "2026-09-18T16:18:14Z"
     },
     {
+      "id": "text-fit",
+      "slug": "text-fit",
+      "title": "text-fit",
+      "summary": "The text-fit CSS property scales text to fill the inline size of its container. You can use this to grow or shrink headlines, captions, or pull quotes to fit a container.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 846,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/846"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/text-fit/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 21,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 49.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 24.9
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.2,
+        "rationale": "0 distinct qualified authors; 21 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 11,
+        "votes30d": 11,
+        "score7d": 5.6,
+        "score30d": 5.6
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 21,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 49.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 24.9
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T10:06:28Z"
+    },
+    {
       "id": "translator",
       "slug": "translator",
       "title": "Translator",
@@ -11096,82 +11177,6 @@
         }
       ],
       "lastActivityAt": "2026-09-05T09:30:22Z"
-    },
-    {
-      "id": "text-fit",
-      "slug": "text-fit",
-      "title": "text-fit",
-      "summary": "The text-fit CSS property scales text to fill the inline size of its container. You can use this to grow or shrink headlines, captions, or pull quotes to fit a container.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 846,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/846"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/text-fit/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 20,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 49,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 24.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.2,
-        "rationale": "0 distinct qualified authors; 20 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 10,
-        "votes30d": 10,
-        "score7d": 5.2,
-        "score30d": 5.2
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 20,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 49,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 24.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T10:06:28Z"
     },
     {
       "id": "initial-letter",
@@ -12754,20 +12759,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-01",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
-        {
           "date": "2026-11-02",
           "votes": 14,
           "qualifiedAuthors": 0,
@@ -13186,9 +13177,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-06",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:42Z"
+      "lastActivityAt": "2026-12-06T14:44:41Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15417,20 +15422,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-01",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
-        {
           "date": "2026-11-02",
           "votes": 9,
           "qualifiedAuthors": 0,
@@ -15849,9 +15840,23 @@
             "workaroundBurden": 0,
             "composite": 19.3
           }
+        },
+        {
+          "date": "2026-12-06",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:45Z"
+      "lastActivityAt": "2026-12-06T14:44:44Z"
     },
     {
       "id": "wasm-memory64",
@@ -16711,6 +16716,113 @@
       "lastActivityAt": "2026-08-14T14:44:54Z"
     },
     {
+      "id": "window-controls-overlay",
+      "slug": "window-controls-overlay",
+      "title": "Window Controls Overlay",
+      "summary": "The display_override: [\"window-controls-overlay\"] web application manifest member shows content in the title bar area of a progressive web app that is installed on a desktop device.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 182,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/182"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/window-controls-overlay/",
+      "categories": [
+        "Progressive web app"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 9,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 37,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 18.5
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.15,
+        "rationale": "0 distinct qualified authors; 9 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 4,
+        "votes30d": 0,
+        "score7d": 4.1,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABVqz6dw",
+          "author": "satydevrk62-creator",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/182#issuecomment-5749144183",
+          "createdAt": "2026-09-20T10:09:35Z",
+          "body": "## What I want to do with this feature\n\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "minimized",
+          "themes": [
+            "date & time"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABVq0I0A",
+          "author": "satydevrk62-creator",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/182#issuecomment-5749147856",
+          "createdAt": "2026-09-20T10:10:19Z",
+          "body": "## What I want to do with this feature\n\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "minimized",
+          "themes": [
+            "date & time"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        },
+        {
+          "date": "2026-09-21",
+          "votes": 9,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 37,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 18.5
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-21T05:18:25Z"
+    },
+    {
       "id": "transformstream-transformer-cancel",
       "slug": "transformstream-transformer-cancel",
       "title": "TransformStream transformer cancel() method",
@@ -17285,6 +17397,93 @@
       "lastActivityAt": "2026-08-14T14:45:02Z"
     },
     {
+      "id": "html-setters",
+      "slug": "html-setters",
+      "title": "HTML setter methods",
+      "summary": "Developer demand and implementation evidence for Html Setters.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 930,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/930"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-setters/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 8,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 35.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 17.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.14,
+        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 2,
+        "votes30d": 3,
+        "score7d": 2,
+        "score30d": 3.3
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-18",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "votes": 6,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 31.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 15.7
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 8,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 35.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 17.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:57Z"
+    },
+    {
       "id": "page-lifecycle",
       "slug": "page-lifecycle",
       "title": "Page lifecycle",
@@ -17604,113 +17803,6 @@
         }
       ],
       "lastActivityAt": "2026-09-18T16:17:20Z"
-    },
-    {
-      "id": "window-controls-overlay",
-      "slug": "window-controls-overlay",
-      "title": "Window Controls Overlay",
-      "summary": "The display_override: [\"window-controls-overlay\"] web application manifest member shows content in the title bar area of a progressive web app that is installed on a desktop device.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 182,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/182"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/window-controls-overlay/",
-      "categories": [
-        "Progressive web app"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 8,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 35.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 17.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 3,
-        "votes30d": 0,
-        "score7d": 3.3,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABVqz6dw",
-          "author": "satydevrk62-creator",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/182#issuecomment-5749144183",
-          "createdAt": "2026-09-20T10:09:35Z",
-          "body": "## What I want to do with this feature\n\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "minimized",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABVq0I0A",
-          "author": "satydevrk62-creator",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/182#issuecomment-5749147856",
-          "createdAt": "2026-09-20T10:10:19Z",
-          "body": "## What I want to do with this feature\n\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "minimized",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 5,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 28.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 14.4
-          }
-        },
-        {
-          "date": "2026-09-21",
-          "votes": 8,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 35.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 17.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-21T05:18:25Z"
     },
     {
       "id": "app-protocol-handlers",
@@ -18034,93 +18126,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:47:52Z"
-    },
-    {
-      "id": "html-setters",
-      "slug": "html-setters",
-      "title": "HTML setter methods",
-      "summary": "Developer demand and implementation evidence for Html Setters.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 930,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/930"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-setters/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 7,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 16.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 1,
-        "votes30d": 2,
-        "score7d": 1,
-        "score30d": 2.3
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-18",
-          "votes": 5,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 28.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 14.4
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "votes": 6,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 15.7
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:57Z"
     },
     {
       "id": "mask-border",
@@ -24961,20 +24966,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-01",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-02",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -25393,9 +25384,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-06",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:44Z"
+      "lastActivityAt": "2026-12-06T14:44:43Z"
     },
     {
       "id": "link-rel-expect",
@@ -27889,20 +27894,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-01",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-02",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28321,9 +28312,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-06",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:43Z"
+      "lastActivityAt": "2026-12-06T14:44:42Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -31150,20 +31155,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-01",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
           "date": "2026-11-02",
           "votes": 0,
           "qualifiedAuthors": 0,
@@ -31582,9 +31573,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-06",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:41Z"
+      "lastActivityAt": "2026-12-06T14:44:40Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",

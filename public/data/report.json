@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-12T19:54:36.416Z",
-    "staleAfter": "2026-12-14T19:54:36.416Z",
+    "generatedAt": "2026-12-13T19:18:56.775Z",
+    "staleAfter": "2026-12-15T19:18:56.775Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,49 +10,29 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-12T19:54:36.416Z"
+        "retrievedAt": "2026-12-13T19:18:56.775Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-12T19:54:36.416Z"
+        "retrievedAt": "2026-12-13T19:18:56.775Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-12T19:54:36.416Z"
+        "retrievedAt": "2026-12-13T19:18:56.775Z"
       }
     ],
     "warnings": [
-      "anchor-positioning-transforms: feed votes 19 differed from GitHub 22; GitHub value used.",
-      "border-shape: feed votes 90 differed from GitHub 95; GitHub value used.",
-      "canvas-html: feed votes 33 differed from GitHub 34; GitHub value used.",
-      "column-wrap: feed votes 5 differed from GitHub 6; GitHub value used.",
-      "container-scroll-state-queries: feed votes 101 differed from GitHub 104; GitHub value used.",
-      "css-object-model-csspseudoelement: feed votes 8 differed from GitHub 10; GitHub value used.",
-      "fetch-request-streams: feed votes 14 differed from GitHub 15; GitHub value used.",
-      "flexbox-flex-wrap-balance: feed votes 61 differed from GitHub 63; GitHub value used.",
-      "focusgroup: feed votes 63 differed from GitHub 65; GitHub value used.",
-      "font-family-ui: feed votes 14 differed from GitHub 15; GitHub value used.",
-      "frame-sizing: feed votes 44 differed from GitHub 46; GitHub value used.",
-      "function: feed votes 126 differed from GitHub 127; GitHub value used.",
-      "gap-decorations: feed votes 81 differed from GitHub 85; GitHub value used.",
-      "html-setters: feed votes 13 differed from GitHub 14; GitHub value used.",
-      "html-streaming-setters: feed votes 8 differed from GitHub 9; GitHub value used.",
-      "margin-trim: feed votes 69 differed from GitHub 71; GitHub value used.",
-      "meta-text-scale: feed votes 20 differed from GitHub 21; GitHub value used.",
-      "navigation-source: feed votes 8 differed from GitHub 9; GitHub value used.",
-      "overscroll-behavior: feed votes 24 differed from GitHub 28; GitHub value used.",
-      "sanitizer: feed votes 117 differed from GitHub 118; GitHub value used.",
-      "scroll-axis-lock: feed votes 4 differed from GitHub 5; GitHub value used.",
-      "scroll-initial-target: feed votes 8 differed from GitHub 9; GitHub value used.",
-      "scroll-markers: feed votes 39 differed from GitHub 41; GitHub value used.",
-      "scroll-triggered-animations: feed votes 26 differed from GitHub 28; GitHub value used.",
-      "supports-at-rule: feed votes 27 differed from GitHub 28; GitHub value used.",
-      "template-for: feed votes 29 differed from GitHub 31; GitHub value used.",
-      "temporal: feed votes 288 differed from GitHub 289; GitHub value used.",
-      "text-fit: feed votes 32 differed from GitHub 33; GitHub value used.",
-      "view-transitions-element-scoped: feed votes 22 differed from GitHub 23; GitHub value used."
+      "accent-color: feed votes 31 differed from GitHub 32; GitHub value used.",
+      "element-timing: feed votes 2 differed from GitHub 3; GitHub value used.",
+      "gap-decorations: feed votes 85 differed from GitHub 86; GitHub value used.",
+      "html-processing-instructions: feed votes 6 differed from GitHub 7; GitHub value used.",
+      "install: feed votes 22 differed from GitHub 23; GitHub value used.",
+      "manifest: feed votes 24 differed from GitHub 25; GitHub value used.",
+      "navigation-precommit-handlers: feed votes 3 differed from GitHub 4; GitHub value used.",
+      "navigation-source: feed votes 9 differed from GitHub 10; GitHub value used.",
+      "sanitizer: feed votes 118 differed from GitHub 119; GitHub value used."
     ]
   },
   "features": [
@@ -1077,20 +1057,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-07",
-          "votes": 281,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.8,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
-        {
           "date": "2026-11-08",
           "votes": 281,
           "qualifiedAuthors": 3,
@@ -1509,9 +1475,23 @@
             "workaroundBurden": 23.5,
             "composite": 63.1
           }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 289,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91.2,
+            "useCaseEvidence": 39.9,
+            "workaroundBurden": 23.5,
+            "composite": 63.1
+          }
         }
       ],
-      "lastActivityAt": "2026-12-11T22:29:44Z"
+      "lastActivityAt": "2026-12-12T21:06:44Z"
     },
     {
       "id": "attr",
@@ -3635,27 +3615,27 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 118,
+      "votes": 119,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 76.9,
+        "voteDemand": 77,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 38.4
+        "composite": 38.5
       },
       "confidence": {
         "level": "low",
         "score": 0.3,
-        "rationale": "0 distinct qualified authors; 118 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 119 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 30,
-        "votes30d": 39,
-        "score7d": 2.3,
-        "score30d": 3.2
+        "votes7d": 31,
+        "votes30d": 40,
+        "score7d": 2.4,
+        "score30d": 3.3
       },
       "comments": [
         {
@@ -3724,16 +3704,16 @@
         },
         {
           "date": "2026-09-18",
-          "votes": 118,
+          "votes": 119,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 76.9,
+            "voteDemand": 77,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 38.4
+            "composite": 38.5
           }
         }
       ],
@@ -5098,6 +5078,104 @@
       "lastActivityAt": "2026-12-01T08:11:27Z"
     },
     {
+      "id": "gap-decorations",
+      "slug": "gap-decorations",
+      "title": "Gap decorations",
+      "summary": "The column-rule and row-rule CSS properties display decorative lines between columns and rows of a flex, grid, or multi-column layout. The rule-break, rule-outset, and rule-paint-order properties control the appearance of these lines.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 362,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/362"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/gap-decorations/",
+      "categories": [
+        "Grid",
+        "Flexbox",
+        "Multi-column"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 86,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 71.8,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 35.9
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.29,
+        "rationale": "0 distinct qualified authors; 86 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 34,
+        "votes30d": 34,
+        "score7d": 4,
+        "score30d": 4
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABd1fqyw",
+          "author": "scardusty",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/362#issuecomment-6297217739",
+          "createdAt": "2026-10-20T17:39:50Z",
+          "body": "## What I want to do with this feature\n\nImmediately I think of `grid` and `table` inner borders.\n- Add inner borders to tables that have `border-radius` (since they cannot have `border-collapse: collapsed`). \n- And grids that look like border-collapsed tables, such as a calendar's borders.\n- Gap color! \n- The potential for attractive plaid CSS. \n\n## What I'm having to do in the meantime\n\nFor grids and tables, I have been using a background color on the parent, in combo with differently colored cells/child elements to simulate a gap-decoration kind of thing.\n\n**The problem:** If there's not a perfect number of child elements to fill the grid/table, the leftover space has the parent `background`. A blank area exposing the background workaround. The other thing I _could_ do (possibly? if the stars are aligned) is manually assign borders to sides of the child elements with lots of `:last-child` etc. and content-dependent conditions, or something with pseudo elements. I think everyone hates doing that, and it's not reasonable on a large scale.\n\nI read about `rule` on mdn docs and it's the most excited I've been about a new CSS feature in awhile. It would be a great solution.\nIdeally, the `rule` would not continue through the empty space. \n\nI think it's a great idea and I have no complaints about the syntax. I like the `repeat()` function involvement.\nBut yeah, when styling what is essentially a rule or gap, it would be great to be able to target it instead of using a background hack.",
+          "parsedGoal": "Immediately I think of grid and table inner borders. - Add inner borders to tables that have border-radius (since they cannot have border-collapse: collapsed). - And grids that look like border-collapsed tables, such as a calendar's borders. - Gap color! - The potential for attractive plaid CSS.",
+          "parsedWorkaround": "For grids and tables, I have been using a background color on the parent, in combo with differently colored cells/child elements to simulate a gap-decoration kind of thing. The problem: If there's not a perfect number of child elements to fill the grid/table, the leftover space has the parent background. A blank area exposing the background workaround. The other thing I could do (possibly? if the stars are aligned) is manually assign borders to sides of the child elements with lots of :last-child etc. and content-dependent conditions, or something with pseudo elements. I think everyone hates doing that, and it's not reasonable on a large scale. I read about rule on mdn docs and it's the most excited I've been about a new CSS feature in awhile. It would be a great solution. Ideally, the rule would not continue through the empty space. I think it's a great idea and I have no complaints about the syntax. I like the repeat() function involvement. But yeah, when styling what is essentially a rule or gap, it would be great to be able to target it instead of using a background hack.",
+          "positiveReactions": 2,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "layout & design",
+            "date & time",
+            "media"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 52,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 63.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 31.9
+          }
+        },
+        {
+          "date": "2026-10-20",
+          "votes": 86,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 71.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 35.9
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-20T17:39:50Z"
+    },
+    {
       "id": "dialog-closedby",
       "slug": "dialog-closedby",
       "title": "<dialog closedby>",
@@ -5157,104 +5235,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:07Z"
-    },
-    {
-      "id": "gap-decorations",
-      "slug": "gap-decorations",
-      "title": "Gap decorations",
-      "summary": "The column-rule and row-rule CSS properties display decorative lines between columns and rows of a flex, grid, or multi-column layout. The rule-break, rule-outset, and rule-paint-order properties control the appearance of these lines.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 362,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/362"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/gap-decorations/",
-      "categories": [
-        "Grid",
-        "Flexbox",
-        "Multi-column"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 85,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 71.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 35.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.29,
-        "rationale": "0 distinct qualified authors; 85 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 33,
-        "votes30d": 33,
-        "score7d": 3.9,
-        "score30d": 3.9
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABd1fqyw",
-          "author": "scardusty",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/362#issuecomment-6297217739",
-          "createdAt": "2026-10-20T17:39:50Z",
-          "body": "## What I want to do with this feature\n\nImmediately I think of `grid` and `table` inner borders.\n- Add inner borders to tables that have `border-radius` (since they cannot have `border-collapse: collapsed`). \n- And grids that look like border-collapsed tables, such as a calendar's borders.\n- Gap color! \n- The potential for attractive plaid CSS. \n\n## What I'm having to do in the meantime\n\nFor grids and tables, I have been using a background color on the parent, in combo with differently colored cells/child elements to simulate a gap-decoration kind of thing.\n\n**The problem:** If there's not a perfect number of child elements to fill the grid/table, the leftover space has the parent `background`. A blank area exposing the background workaround. The other thing I _could_ do (possibly? if the stars are aligned) is manually assign borders to sides of the child elements with lots of `:last-child` etc. and content-dependent conditions, or something with pseudo elements. I think everyone hates doing that, and it's not reasonable on a large scale.\n\nI read about `rule` on mdn docs and it's the most excited I've been about a new CSS feature in awhile. It would be a great solution.\nIdeally, the `rule` would not continue through the empty space. \n\nI think it's a great idea and I have no complaints about the syntax. I like the `repeat()` function involvement.\nBut yeah, when styling what is essentially a rule or gap, it would be great to be able to target it instead of using a background hack.",
-          "parsedGoal": "Immediately I think of grid and table inner borders. - Add inner borders to tables that have border-radius (since they cannot have border-collapse: collapsed). - And grids that look like border-collapsed tables, such as a calendar's borders. - Gap color! - The potential for attractive plaid CSS.",
-          "parsedWorkaround": "For grids and tables, I have been using a background color on the parent, in combo with differently colored cells/child elements to simulate a gap-decoration kind of thing. The problem: If there's not a perfect number of child elements to fill the grid/table, the leftover space has the parent background. A blank area exposing the background workaround. The other thing I could do (possibly? if the stars are aligned) is manually assign borders to sides of the child elements with lots of :last-child etc. and content-dependent conditions, or something with pseudo elements. I think everyone hates doing that, and it's not reasonable on a large scale. I read about rule on mdn docs and it's the most excited I've been about a new CSS feature in awhile. It would be a great solution. Ideally, the rule would not continue through the empty space. I think it's a great idea and I have no complaints about the syntax. I like the repeat() function involvement. But yeah, when styling what is essentially a rule or gap, it would be great to be able to target it instead of using a background hack.",
-          "positiveReactions": 2,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "layout & design",
-            "date & time",
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 52,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 63.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 31.9
-          }
-        },
-        {
-          "date": "2026-10-20",
-          "votes": 85,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 71.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 35.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-20T17:39:50Z"
     },
     {
       "id": "scroll-target-group",
@@ -9028,6 +9008,95 @@
       "lastActivityAt": "2026-09-18T10:06:28Z"
     },
     {
+      "id": "accent-color",
+      "slug": "accent-color",
+      "title": "accent-color",
+      "summary": "The accent-color CSS property sets a color for checkboxes, radio buttons, and other form controls.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 146,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/146"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/accent-color/",
+      "categories": [
+        "CSS"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [],
+      "votes": 32,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 56.2,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 28.1
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 32 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 0.2,
+        "score30d": 0.2
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABx72xuA",
+          "author": "phantomxx29474",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/146#issuecomment-7646065080",
+          "createdAt": "2026-12-12T06:10:30Z",
+          "body": "The results of Chrome for both PC and Android are the same.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 31,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 55.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.9
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 32,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 56.2,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 28.1
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-12T06:10:30Z"
+    },
+    {
       "id": "navigator-install",
       "slug": "navigator-install",
       "title": "navigator.install()",
@@ -9152,95 +9221,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:28Z"
-    },
-    {
-      "id": "accent-color",
-      "slug": "accent-color",
-      "title": "accent-color",
-      "summary": "The accent-color CSS property sets a color for checkboxes, radio buttons, and other form controls.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 146,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/146"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/accent-color/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [],
-      "votes": 31,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 55.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 27.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 31 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABx72xuA",
-          "author": "phantomxx29474",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/146#issuecomment-7646065080",
-          "createdAt": "2026-12-12T06:10:30Z",
-          "body": "The results of Chrome for both PC and Android are the same.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 31,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 55.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 27.9
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 31,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 55.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 27.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-12T06:10:30Z"
     },
     {
       "id": "template-for",
@@ -10444,29 +10424,45 @@
       "missingBrowsers": [
         "firefox"
       ],
-      "votes": 24,
+      "votes": 25,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 51.8,
+        "voteDemand": 52.4,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 25.9
+        "composite": 26.2
       },
       "confidence": {
         "level": "low",
         "score": 0.21,
-        "rationale": "0 distinct qualified authors; 24 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 25 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 0.3,
+        "score30d": 0.3
       },
-      "comments": [],
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAAByMghJw",
+          "author": "gs7900932-crypto",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/57#issuecomment-7663526183",
+          "createdAt": "2026-12-13T01:20:09Z",
+          "body": "https://ais-dev-7mlbhpv5rfib354alaonaw-748775638602.asia-southeast1.run.app",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
       "snapshots": [
         {
           "date": "2026-08-26",
@@ -10481,9 +10477,23 @@
             "workaroundBurden": 0,
             "composite": 25.9
           }
+        },
+        {
+          "date": "2026-12-13",
+          "votes": 25,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 52.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.2
+          }
         }
       ],
-      "lastActivityAt": "2026-08-26T12:09:06Z"
+      "lastActivityAt": "2026-12-13T01:20:09Z"
     },
     {
       "id": "user-select",
@@ -10545,6 +10555,129 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:09:08Z"
+    },
+    {
+      "id": "install",
+      "slug": "install",
+      "title": "<install>",
+      "summary": "The <install> HTML element represents a button that, upon activation, prompts the user to choose whether to install a progressive web app.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 522,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/522"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/install/",
+      "categories": [
+        "Progressive web app"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 23,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 51.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 25.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.21,
+        "rationale": "0 distinct qualified authors; 23 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 0.4,
+        "score30d": 0.4
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAAByS3UhQ",
+          "author": "natthakan20y-afk",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/522#issuecomment-7670191237",
+          "createdAt": "2026-12-13T10:01:18Z",
+          "body": "> _This GitHub issue is for collecting web developer signals for <install>._\n> \n> The `<install>` HTML element represents a button that, upon activation, prompts the user to choose whether to install a progressive web app.\n> \n> ## Browser support\n> ![chrome](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/chrome.svg)![available](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/available.svg) ![edge](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/edge.svg)![available](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/available.svg) ![firefox](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/firefox.svg)![unavailable](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/unavailable.svg) ![safari](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/safari.svg)![unavailable](https://raw.githubusercontent.com/web-platform-dx/developer-signals/refs/heads/main/img/unavailable.svg)\n> ## Give us feedback\n> If you're pressed for time, but you want this feature to be available in all browsers, please give this issue a thumbs up 👍 reaction.\n> \n> However, a much better guide for us is to know how you'd use this feature, and what you're having to do in the meantime. This helps us judge the priority versus other features.\n> \n> Copy the template below in a comment, and add the details that matter to _you_.\n> \n> ## What I want to do with this feature\n> \n> <!-- Add your specific use-cases, even if they seem obvious to you. -->\n> \n> ## What I'm having to do in the meantime\n> \n> <!--\n> Are you having to use another feature instead, a polyfill, or is it blocking you completely?\n> Why are the alternatives worse than using this feature?\n> -->\n> All comments are expected to adhere to the [Code of Conduct](https://github.com/web-platform-dx/developer-signals/blob/main/CODE_OF_CONDUCT.md).\n> \n> ## Learn more\n> You can learn more about this feature here:\n> \n> * [web features explorer](https://web-platform-dx.github.io/web-features-explorer/features/install)\n> * [webstatus.dev](https://webstatus.dev/features/install)\n> * [Specification](https://wicg.github.io/install-element/)\n\n",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "minimized",
+          "themes": [
+            "date & time",
+            "installed apps"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
+        },
+        {
+          "date": "2026-12-08",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
+        },
+        {
+          "date": "2026-12-13",
+          "votes": 23,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 51.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-13T13:02:28Z"
     },
     {
       "id": "view-transitions-element-scoped",
@@ -10859,98 +10992,6 @@
       "lastActivityAt": "2026-09-03T14:35:11Z"
     },
     {
-      "id": "install",
-      "slug": "install",
-      "title": "<install>",
-      "summary": "The <install> HTML element represents a button that, upon activation, prompts the user to choose whether to install a progressive web app.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 522,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/522"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/install/",
-      "categories": [
-        "Progressive web app"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 22,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 50.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 25.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.2,
-        "rationale": "0 distinct qualified authors; 22 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-08T17:19:10Z"
-    },
-    {
       "id": "is-error",
       "slug": "is-error",
       "title": "Error.isError()",
@@ -10994,20 +11035,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-07",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
         {
           "date": "2026-11-08",
           "votes": 22,
@@ -11427,9 +11454,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-11T22:29:43Z"
+      "lastActivityAt": "2026-12-12T21:06:43Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13532,20 +13573,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-07",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        },
-        {
           "date": "2026-11-08",
           "votes": 14,
           "qualifiedAuthors": 0,
@@ -13964,9 +13991,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-11T22:29:46Z"
+      "lastActivityAt": "2026-12-12T21:06:46Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15563,20 +15604,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-06",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
-        {
           "date": "2026-11-07",
           "votes": 9,
           "qualifiedAuthors": 0,
@@ -15995,9 +16022,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-11T22:29:49Z"
+      "lastActivityAt": "2026-12-12T21:06:49Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -16294,6 +16335,65 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:29Z"
+    },
+    {
+      "id": "navigation-source",
+      "slug": "navigation-source",
+      "title": ":navigation-source",
+      "summary": "Developer demand and implementation evidence for Navigation Source.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 973,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/973"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/navigation-source/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 10,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 38.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 19.3
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.16,
+        "rationale": "0 distinct qualified authors; 10 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-11-16",
+          "votes": 10,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 38.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 19.3
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:51Z"
     },
     {
       "id": "wasm-memory64",
@@ -17008,65 +17108,6 @@
         }
       ],
       "lastActivityAt": "2026-09-18T16:17:11Z"
-    },
-    {
-      "id": "navigation-source",
-      "slug": "navigation-source",
-      "title": ":navigation-source",
-      "summary": "Developer demand and implementation evidence for Navigation Source.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 973,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/973"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/navigation-source/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 9,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 37,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 18.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.15,
-        "rationale": "0 distinct qualified authors; 9 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-16",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:51Z"
     },
     {
       "id": "picture-in-picture",
@@ -18733,6 +18774,68 @@
       "lastActivityAt": "2026-08-14T14:47:52Z"
     },
     {
+      "id": "html-processing-instructions",
+      "slug": "html-processing-instructions",
+      "title": "HTML processing instructions",
+      "summary": "An HTML processing instruction is text enclosed by <? and >, which marks a target for further processing. They may appear anywhere in a document. They are ignored like comments when they're not recognized for a specific purpose.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 907,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/907"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-processing-instructions/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 7,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 33.4,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 16.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.14,
+        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 7,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 33.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 16.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:54Z"
+    },
+    {
       "id": "meta-application-title",
       "slug": "meta-application-title",
       "title": "<meta name=\"application-title\">",
@@ -19591,68 +19694,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:16Z"
-    },
-    {
-      "id": "html-processing-instructions",
-      "slug": "html-processing-instructions",
-      "title": "HTML processing instructions",
-      "summary": "An HTML processing instruction is text enclosed by <? and >, which marks a target for further processing. They may appear anywhere in a document. They are ignored like comments when they're not recognized for a specific purpose.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 907,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/907"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-processing-instructions/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 6,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 31.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 15.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.13,
-        "rationale": "0 distinct qualified authors; 6 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 6,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 15.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:54Z"
     },
     {
       "id": "pointer-lock",
@@ -22127,6 +22168,81 @@
       "lastActivityAt": "2026-12-08T17:18:52Z"
     },
     {
+      "id": "navigation-precommit-handlers",
+      "slug": "navigation-precommit-handlers",
+      "title": "Navigation precommit handlers",
+      "summary": "The precommitHandler callback option to NavigateEvent's intercept() method returns a promise that defers navigation until the promise resolves. You can use this to change the navigation's URL, state, and history before navigation occurs.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 523,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/523"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/navigation-precommit-handlers/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 4,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 25.9,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 12.9
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.1,
+        "rationale": "0 distinct qualified authors; 4 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 1.8,
+        "score30d": 1.8
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 4,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 25.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 12.9
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:44Z"
+    },
+    {
       "id": "page-visibility-state",
       "slug": "page-visibility-state",
       "title": "Page visibility state",
@@ -23377,6 +23493,82 @@
       "lastActivityAt": "2026-11-02T13:41:20Z"
     },
     {
+      "id": "element-timing",
+      "slug": "element-timing",
+      "title": "Element timing",
+      "summary": "The element performance entry and the PerformanceElementTiming API measures the time to render elements that have the elementtiming attribute.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 110,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/110"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/element-timing/",
+      "categories": [
+        "Performance"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 3,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 22.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 11.1
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.09,
+        "rationale": "0 distinct qualified authors; 3 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 2,
+        "votes30d": 0,
+        "score7d": 5.5,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T16:17:18Z"
+    },
+    {
       "id": "fast-seek",
       "slug": "fast-seek",
       "title": "fastSeek()",
@@ -23807,81 +23999,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:45:36Z"
-    },
-    {
-      "id": "navigation-precommit-handlers",
-      "slug": "navigation-precommit-handlers",
-      "title": "Navigation precommit handlers",
-      "summary": "The precommitHandler callback option to NavigateEvent's intercept() method returns a promise that defers navigation until the promise resolves. You can use this to change the navigation's URL, state, and history before navigation occurs.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 523,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/523"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/navigation-precommit-handlers/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 3,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 22.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 11.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.09,
-        "rationale": "0 distinct qualified authors; 3 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:44Z"
     },
     {
       "id": "page-orientation",
@@ -25189,82 +25306,6 @@
       "lastActivityAt": "2026-08-14T14:44:56Z"
     },
     {
-      "id": "element-timing",
-      "slug": "element-timing",
-      "title": "Element timing",
-      "summary": "The element performance entry and the PerformanceElementTiming API measures the time to render elements that have the elementtiming attribute.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 110,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/110"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/element-timing/",
-      "categories": [
-        "Performance"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 2,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 17.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 8.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.07,
-        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 1,
-        "votes30d": 0,
-        "score7d": 3.2,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T16:17:18Z"
-    },
-    {
       "id": "federated-credentials",
       "slug": "federated-credentials",
       "title": "Federated credentials",
@@ -25548,20 +25589,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-07",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
         {
           "date": "2026-11-08",
           "votes": 1,
@@ -25981,9 +26008,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-11T22:29:48Z"
+      "lastActivityAt": "2026-12-12T21:06:48Z"
     },
     {
       "id": "link-rel-expect",
@@ -28642,20 +28683,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-07",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-08",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -29074,9 +29101,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-11T22:29:47Z"
+      "lastActivityAt": "2026-12-12T21:06:47Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -31667,20 +31708,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-07",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
           "date": "2026-11-08",
           "votes": 0,
           "qualifiedAuthors": 0,
@@ -32099,9 +32126,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-11T22:29:45Z"
+      "lastActivityAt": "2026-12-12T21:06:45Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",

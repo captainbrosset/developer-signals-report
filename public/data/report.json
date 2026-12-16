@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-16T00:35:27.929Z",
-    "staleAfter": "2026-12-18T00:35:27.929Z",
+    "generatedAt": "2026-12-16T15:30:43.785Z",
+    "staleAfter": "2026-12-18T15:30:43.785Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,49 +10,30 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-16T00:35:27.929Z"
+        "retrievedAt": "2026-12-16T15:30:43.785Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-16T00:35:27.929Z"
+        "retrievedAt": "2026-12-16T15:30:43.785Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-16T00:35:27.929Z"
+        "retrievedAt": "2026-12-16T15:30:43.785Z"
       }
     ],
     "warnings": [
-      "anchor-positioning-transforms: feed votes 23 differed from GitHub 25; GitHub value used.",
-      "border-shape: feed votes 99 differed from GitHub 105; GitHub value used.",
-      "canvas-html: feed votes 35 differed from GitHub 36; GitHub value used.",
-      "column-wrap: feed votes 7 differed from GitHub 10; GitHub value used.",
-      "container-scroll-state-queries: feed votes 107 differed from GitHub 109; GitHub value used.",
-      "css-object-model-csspseudoelement: feed votes 10 differed from GitHub 12; GitHub value used.",
-      "dialog-closedby: feed votes 85 differed from GitHub 86; GitHub value used.",
-      "flexbox-flex-wrap-balance: feed votes 65 differed from GitHub 68; GitHub value used.",
-      "focusgroup: feed votes 67 differed from GitHub 71; GitHub value used.",
-      "frame-sizing: feed votes 49 differed from GitHub 51; GitHub value used.",
-      "gap-decorations: feed votes 89 differed from GitHub 92; GitHub value used.",
-      "margin-trim: feed votes 72 differed from GitHub 75; GitHub value used.",
-      "meta-text-scale: feed votes 21 differed from GitHub 24; GitHub value used.",
-      "navigation-source: feed votes 11 differed from GitHub 13; GitHub value used.",
-      "object-view-box: feed votes 13 differed from GitHub 14; GitHub value used.",
-      "overscroll-behavior: feed votes 30 differed from GitHub 33; GitHub value used.",
-      "random-function: feed votes 37 differed from GitHub 40; GitHub value used.",
-      "scroll-axis-lock: feed votes 5 differed from GitHub 7; GitHub value used.",
-      "scroll-markers: feed votes 41 differed from GitHub 44; GitHub value used.",
-      "scroll-target-group: feed votes 31 differed from GitHub 32; GitHub value used.",
-      "scroll-triggered-animations: feed votes 30 differed from GitHub 32; GitHub value used.",
-      "supports-at-rule: feed votes 28 differed from GitHub 29; GitHub value used.",
-      "supports-named-feature: feed votes 6 differed from GitHub 7; GitHub value used.",
-      "template-for: feed votes 31 differed from GitHub 32; GitHub value used.",
-      "temporal: feed votes 289 differed from GitHub 290; GitHub value used.",
-      "text-fit: feed votes 33 differed from GitHub 35; GitHub value used.",
-      "view-transitions-element-scoped: feed votes 23 differed from GitHub 25; GitHub value used.",
-      "white-space-trim: feed votes 1 differed from GitHub 2; GitHub value used.",
-      "wrap-inside: feed votes 0 differed from GitHub 1; GitHub value used."
+      "canvas-html: feed votes 36 differed from GitHub 37; GitHub value used.",
+      "container-scroll-state-queries: feed votes 109 differed from GitHub 110; GitHub value used.",
+      "flexbox-flex-wrap-balance: feed votes 68 differed from GitHub 69; GitHub value used.",
+      "gap-decorations: feed votes 92 differed from GitHub 93; GitHub value used.",
+      "local-network-access: feed votes 7 differed from GitHub 8; GitHub value used.",
+      "margin-trim: feed votes 75 differed from GitHub 76; GitHub value used.",
+      "scroll-buttons: feed votes 34 differed from GitHub 35; GitHub value used.",
+      "scroll-markers: feed votes 44 differed from GitHub 45; GitHub value used.",
+      "scroll-triggered-animations: feed votes 32 differed from GitHub 34; GitHub value used.",
+      "temporal: feed votes 290 differed from GitHub 292; GitHub value used."
     ]
   },
   "features": [
@@ -881,27 +862,27 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 290,
+      "votes": 292,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.04,
       "workaroundBurdenRaw": 1,
       "workaroundAuthors": 2,
       "score": {
-        "voteDemand": 91.3,
+        "voteDemand": 91.4,
         "useCaseEvidence": 39.9,
         "workaroundBurden": 23.5,
-        "composite": 63.1
+        "composite": 63.2
       },
       "confidence": {
         "level": "medium",
         "score": 0.48,
-        "rationale": "3 distinct qualified authors; 290 issue votes; 27% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 292 issue votes; 27% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 4,
-        "votes30d": 7,
+        "votes30d": 9,
         "score7d": 0.2,
-        "score30d": 0.3
+        "score30d": 0.4
       },
       "comments": [
         {
@@ -1091,20 +1072,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-11-10",
-          "votes": 282,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.8,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
         {
           "date": "2026-11-11",
           "votes": 282,
@@ -1524,9 +1491,23 @@
             "workaroundBurden": 23.5,
             "composite": 63.1
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 292,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91.4,
+            "useCaseEvidence": 39.9,
+            "workaroundBurden": 23.5,
+            "composite": 63.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:05:56Z"
+      "lastActivityAt": "2026-12-16T01:38:31Z"
     },
     {
       "id": "attr",
@@ -3970,27 +3951,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 109,
+      "votes": 110,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 75.6,
+        "voteDemand": 75.8,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 37.8
+        "composite": 37.9
       },
       "confidence": {
         "level": "low",
         "score": 0.3,
-        "rationale": "0 distinct qualified authors; 109 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 110 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 32,
-        "votes30d": 32,
-        "score7d": 2.8,
-        "score30d": 2.8
+        "votes7d": 33,
+        "votes30d": 33,
+        "score7d": 2.9,
+        "score30d": 2.9
       },
       "comments": [
         {
@@ -4045,16 +4026,16 @@
         },
         {
           "date": "2026-11-05",
-          "votes": 109,
+          "votes": 110,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 75.6,
+            "voteDemand": 75.8,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 37.8
+            "composite": 37.9
           }
         }
       ],
@@ -4616,25 +4597,25 @@
         "firefox",
         "safari"
       ],
-      "votes": 92,
+      "votes": 93,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 72.9,
+        "voteDemand": 73.1,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
         "composite": 36.5
       },
       "confidence": {
         "level": "low",
-        "score": 0.29,
-        "rationale": "0 distinct qualified authors; 92 issue votes; 0% of reviewed comments qualified."
+        "score": 0.3,
+        "rationale": "0 distinct qualified authors; 93 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 40,
-        "votes30d": 40,
+        "votes7d": 41,
+        "votes30d": 41,
         "score7d": 4.6,
         "score30d": 4.6
       },
@@ -4676,13 +4657,13 @@
         },
         {
           "date": "2026-10-20",
-          "votes": 92,
+          "votes": 93,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 72.9,
+            "voteDemand": 73.1,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
             "composite": 36.5
@@ -5392,27 +5373,27 @@
         "edge",
         "firefox"
       ],
-      "votes": 75,
+      "votes": 76,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 69.7,
+        "voteDemand": 69.9,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 34.8
+        "composite": 34.9
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 75 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 76 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 26,
-        "votes30d": 26,
-        "score7d": 3.3,
-        "score30d": 3.3
+        "votes7d": 27,
+        "votes30d": 27,
+        "score7d": 3.4,
+        "score30d": 3.4
       },
       "comments": [
         {
@@ -5450,16 +5431,16 @@
         },
         {
           "date": "2026-12-08",
-          "votes": 75,
+          "votes": 76,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 69.7,
+            "voteDemand": 69.9,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 34.8
+            "composite": 34.9
           }
         }
       ],
@@ -5565,21 +5546,21 @@
         "firefox",
         "safari"
       ],
-      "votes": 68,
+      "votes": 69,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 68.1,
+        "voteDemand": 68.3,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 34.1
+        "composite": 34.2
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 68 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 69 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -5591,16 +5572,16 @@
       "snapshots": [
         {
           "date": "2026-09-03",
-          "votes": 68,
+          "votes": 69,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 68.1,
+            "voteDemand": 68.3,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 34.1
+            "composite": 34.2
           }
         }
       ],
@@ -6795,6 +6776,96 @@
       "lastActivityAt": "2026-08-26T12:10:04Z"
     },
     {
+      "id": "scroll-markers",
+      "slug": "scroll-markers",
+      "title": "Scroll markers",
+      "summary": "A scroll marker scrolls a container to a scroll target. The ::scroll-marker CSS pseudo-element selects a scroll marker in a ::scroll-marker-group pseudo-element, generated before or after the scroll container. You can use them to navigate and style tables of contents, tab panels, and carousels.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 289,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/289"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-markers/",
+      "categories": [
+        "Scroll markers"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 45,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 61.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 30.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.25,
+        "rationale": "0 distinct qualified authors; 45 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 6,
+        "votes30d": 6,
+        "score7d": 1.1,
+        "score30d": 1.1
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 39,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 59.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.7
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 41,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 60.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 30.1
+          }
+        },
+        {
+          "date": "2026-12-14",
+          "votes": 45,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 61.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 30.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-14T10:04:49Z"
+    },
+    {
       "id": "beforeinstallprompt",
       "slug": "beforeinstallprompt",
       "title": "beforeinstallprompt",
@@ -6967,96 +7038,6 @@
         }
       ],
       "lastActivityAt": "2026-09-19T15:49:25Z"
-    },
-    {
-      "id": "scroll-markers",
-      "slug": "scroll-markers",
-      "title": "Scroll markers",
-      "summary": "A scroll marker scrolls a container to a scroll target. The ::scroll-marker CSS pseudo-element selects a scroll marker in a ::scroll-marker-group pseudo-element, generated before or after the scroll container. You can use them to navigate and style tables of contents, tab panels, and carousels.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 289,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/289"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-markers/",
-      "categories": [
-        "Scroll markers"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 44,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 61.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 30.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.25,
-        "rationale": "0 distinct qualified authors; 44 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 5,
-        "votes30d": 5,
-        "score7d": 0.9,
-        "score30d": 0.9
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 39,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 59.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29.7
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 41,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 60.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 30.1
-          }
-        },
-        {
-          "date": "2026-12-14",
-          "votes": 44,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 61.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 30.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-14T10:04:49Z"
     },
     {
       "id": "heading-selectors",
@@ -7877,6 +7858,101 @@
       "lastActivityAt": "2026-11-01T05:22:39Z"
     },
     {
+      "id": "canvas-html",
+      "slug": "canvas-html",
+      "title": "HTML in canvas",
+      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 569,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
+      "categories": [
+        "HTML elements",
+        "Canvas",
+        "WebGL",
+        "WebGPU"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 37,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.5,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29.3
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.24,
+        "rationale": "0 distinct qualified authors; 37 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 19,
+        "votes30d": 19,
+        "score7d": 5.6,
+        "score30d": 5.6
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 37,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.5,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.3
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:56Z"
+    },
+    {
       "id": "link-parameters",
       "slug": "link-parameters",
       "title": "Link parameters",
@@ -8238,101 +8314,6 @@
       "lastActivityAt": "2026-08-14T14:49:54Z"
     },
     {
-      "id": "canvas-html",
-      "slug": "canvas-html",
-      "title": "HTML in canvas",
-      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 569,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
-      "categories": [
-        "HTML elements",
-        "Canvas",
-        "WebGL",
-        "WebGPU"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 36,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 58.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 29
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 36 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 18,
-        "votes30d": 18,
-        "score7d": 5.3,
-        "score30d": 5.3
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-05",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 36,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 58.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:56Z"
-    },
-    {
       "id": "container-anchor-position-queries",
       "slug": "container-anchor-position-queries",
       "title": "Anchor position container queries",
@@ -8560,6 +8541,84 @@
       "lastActivityAt": "2026-11-24T10:09:49Z"
     },
     {
+      "id": "scroll-buttons",
+      "slug": "scroll-buttons",
+      "title": "::scroll-button",
+      "summary": "The ::scroll-button(<dir>) CSS pseudo-element is a focusable button which scrolls its originating scroll container element in the specified direction.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 316,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/316"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-buttons/",
+      "categories": [
+        "Scrolling"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 35,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 57.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 28.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 35 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 9,
+        "votes30d": 0,
+        "score7d": 2.3,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 26,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.5
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 35,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 57.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 28.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T16:17:43Z"
+    },
+    {
       "id": "text-fit",
       "slug": "text-fit",
       "title": "text-fit",
@@ -8636,28 +8695,23 @@
       "lastActivityAt": "2026-09-18T10:06:28Z"
     },
     {
-      "id": "scroll-buttons",
-      "slug": "scroll-buttons",
-      "title": "::scroll-button",
-      "summary": "The ::scroll-button(<dir>) CSS pseudo-element is a focusable button which scrolls its originating scroll container element in the specified direction.",
-      "summaryKind": "source",
+      "id": "scroll-triggered-animations",
+      "slug": "scroll-triggered-animations",
+      "title": "Scroll-triggered animations",
+      "summary": "Developer demand and implementation evidence for Scroll Triggered Animations.",
+      "summaryKind": "editorial",
       "issue": {
         "owner": "web-platform-dx",
         "repo": "developer-signals",
-        "number": 316,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/316"
+        "number": 961,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/961"
       },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-buttons/",
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-triggered-animations/",
       "categories": [
-        "Scrolling"
+        "Other"
       ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
       "votes": 34,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
@@ -8675,29 +8729,15 @@
         "rationale": "0 distinct qualified authors; 34 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 8,
+        "votes7d": 0,
         "votes30d": 0,
-        "score7d": 2.1,
+        "score7d": 0,
         "score30d": 0
       },
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-09-03",
-          "votes": 26,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.5
-          }
-        },
-        {
-          "date": "2026-09-18",
+          "date": "2026-11-02",
           "votes": 34,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -8711,7 +8751,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-09-18T16:17:43Z"
+      "lastActivityAt": "2026-11-02T13:41:31Z"
     },
     {
       "id": "overscroll-behavior",
@@ -8988,65 +9028,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:28Z"
-    },
-    {
-      "id": "scroll-triggered-animations",
-      "slug": "scroll-triggered-animations",
-      "title": "Scroll-triggered animations",
-      "summary": "Developer demand and implementation evidence for Scroll Triggered Animations.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 961,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/961"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-triggered-animations/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 32,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 56.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 32 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-02",
-          "votes": 32,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 56.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-02T13:41:31Z"
     },
     {
       "id": "template-for",
@@ -10802,20 +10783,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-10",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-11",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -11234,9 +11201,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:05:55Z"
+      "lastActivityAt": "2026-12-16T01:38:30Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -11519,6 +11500,115 @@
         }
       ],
       "lastActivityAt": "2026-09-04T15:52:09Z"
+    },
+    {
+      "id": "local-network-access",
+      "slug": "local-network-access",
+      "title": "Local network access",
+      "summary": "The \"local-network-access\" user permission (and certain actions that imply this permission, such as a fetch() request with { targetAddressSpace: \"local\" }) allows a site to send requests to servers on a user's local network.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 367,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/367"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/local-network-access/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 8,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 35.3,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 24.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.38,
+        "rationale": "1 distinct qualified author; 8 issue votes; 100% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 2,
+        "votes30d": 2,
+        "score7d": 8.9,
+        "score30d": 8.9
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABkWO4oA",
+          "author": "oasis9",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/367#issuecomment-6734198944",
+          "createdAt": "2026-11-09T06:57:29Z",
+          "body": "## What I want to do with this feature\nI'd like to be able to continue to use my GitLab self-hosted Web IDE which seems to be broken after having changed its DNS record to point to an internal IP. The message I receive is `Permissions Policy: Skipping unsupported feature name “local-network-access”.`, which led me to discussions on the topic that revealed that this is due to Firefox blocking communications from an iframe back to my origin. Would appreciate this feature being added. \n\n## What I'm having to do in the meantime\nI'm not a contributor to GitLab so I'm either awaiting a change of architecture or a fix from Firefox. I am unable to use the Web IDE in the meantime, which means I have to clone a repo to my device just to edit files and I don't benefit from the isolation the Web IDE provides. Considering not using Firefox when I'm interacting with my GitLab instance. Seems this happened after I moved my instance to internal DNS.",
+          "parsedGoal": "I'd like to be able to continue to use my GitLab self-hosted Web IDE which seems to be broken after having changed its DNS record to point to an internal IP. The message I receive is Permissions Policy: Skipping unsupported feature name “local-network-access”., which led me to discussions on the topic that revealed that this is due to Firefox blocking communications from an iframe back to my origin. Would appreciate this feature being added.",
+          "parsedWorkaround": "I'm not a contributor to GitLab so I'm either awaiting a change of architecture or a fix from Firefox. I am unable to use the Web IDE in the meantime, which means I have to clone a repo to my device just to edit files and I don't benefit from the isolation the Web IDE provides. Considering not using Firefox when I'm interacting with my GitLab instance. Seems this happened after I moved my instance to internal DNS.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I'd like to be able to continue to use my GitLab self-hosted Web IDE which seems to be broken after having changed its DNS record to point to an internal IP. The message I receive…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 6,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 31.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 15.7
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "votes": 6,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 31.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 15.7
+          }
+        },
+        {
+          "date": "2026-11-09",
+          "votes": 8,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 35.3,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 24.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-09T07:08:50Z"
     },
     {
       "id": "initial-letter",
@@ -12113,115 +12203,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:08:45Z"
-    },
-    {
-      "id": "local-network-access",
-      "slug": "local-network-access",
-      "title": "Local network access",
-      "summary": "The \"local-network-access\" user permission (and certain actions that imply this permission, such as a fetch() request with { targetAddressSpace: \"local\" }) allows a site to send requests to servers on a user's local network.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 367,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/367"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/local-network-access/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 7,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 23.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.38,
-        "rationale": "1 distinct qualified author; 7 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
-        "score7d": 8,
-        "score30d": 8
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABkWO4oA",
-          "author": "oasis9",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/367#issuecomment-6734198944",
-          "createdAt": "2026-11-09T06:57:29Z",
-          "body": "## What I want to do with this feature\nI'd like to be able to continue to use my GitLab self-hosted Web IDE which seems to be broken after having changed its DNS record to point to an internal IP. The message I receive is `Permissions Policy: Skipping unsupported feature name “local-network-access”.`, which led me to discussions on the topic that revealed that this is due to Firefox blocking communications from an iframe back to my origin. Would appreciate this feature being added. \n\n## What I'm having to do in the meantime\nI'm not a contributor to GitLab so I'm either awaiting a change of architecture or a fix from Firefox. I am unable to use the Web IDE in the meantime, which means I have to clone a repo to my device just to edit files and I don't benefit from the isolation the Web IDE provides. Considering not using Firefox when I'm interacting with my GitLab instance. Seems this happened after I moved my instance to internal DNS.",
-          "parsedGoal": "I'd like to be able to continue to use my GitLab self-hosted Web IDE which seems to be broken after having changed its DNS record to point to an internal IP. The message I receive is Permissions Policy: Skipping unsupported feature name “local-network-access”., which led me to discussions on the topic that revealed that this is due to Firefox blocking communications from an iframe back to my origin. Would appreciate this feature being added.",
-          "parsedWorkaround": "I'm not a contributor to GitLab so I'm either awaiting a change of architecture or a fix from Firefox. I am unable to use the Web IDE in the meantime, which means I have to clone a repo to my device just to edit files and I don't benefit from the isolation the Web IDE provides. Considering not using Firefox when I'm interacting with my GitLab instance. Seems this happened after I moved my instance to internal DNS.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I'd like to be able to continue to use my GitLab self-hosted Web IDE which seems to be broken after having changed its DNS record to point to an internal IP. The message I receive…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 6,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 15.7
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "votes": 6,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 15.7
-          }
-        },
-        {
-          "date": "2026-11-09",
-          "votes": 7,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-09T07:08:50Z"
     },
     {
       "id": "app-share-targets",
@@ -13230,20 +13211,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-10",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
           "date": "2026-11-11",
           "votes": 15,
           "qualifiedAuthors": 0,
@@ -13662,9 +13629,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:05:58Z"
+      "lastActivityAt": "2026-12-16T01:38:33Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15366,9 +15347,9 @@
         "rationale": "0 distinct qualified authors; 11 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
+        "votes7d": 0,
         "votes30d": 1,
-        "score7d": 0.7,
+        "score7d": 0,
         "score30d": 0.7
       },
       "comments": [
@@ -15406,20 +15387,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-11-09",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        },
         {
           "date": "2026-11-10",
           "votes": 10,
@@ -15839,9 +15806,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:06:02Z"
+      "lastActivityAt": "2026-12-16T01:38:37Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -25253,20 +25234,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-10",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-11",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -25685,9 +25652,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:06:00Z"
+      "lastActivityAt": "2026-12-16T01:38:35Z"
     },
     {
       "id": "magnetometer",
@@ -28357,20 +28338,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-10",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-11",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28789,9 +28756,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:05:59Z"
+      "lastActivityAt": "2026-12-16T01:38:34Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -31200,9 +31181,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:06:01Z"
+      "lastActivityAt": "2026-12-16T01:38:36Z"
     },
     {
       "id": "document-isolation-policy",
@@ -31510,20 +31505,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-10",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
         {
           "date": "2026-11-11",
           "votes": 0,
@@ -31943,9 +31924,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-16",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:05:57Z"
+      "lastActivityAt": "2026-12-16T01:38:32Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-16T15:30:43.785Z",
-    "staleAfter": "2026-12-18T15:30:43.785Z",
+    "generatedAt": "2026-12-17T11:07:18.581Z",
+    "staleAfter": "2026-12-19T11:07:18.581Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,30 +10,31 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-16T15:30:43.785Z"
+        "retrievedAt": "2026-12-17T11:07:18.581Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-16T15:30:43.785Z"
+        "retrievedAt": "2026-12-17T11:07:18.581Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-16T15:30:43.785Z"
+        "retrievedAt": "2026-12-17T11:07:18.581Z"
       }
     ],
     "warnings": [
-      "canvas-html: feed votes 36 differed from GitHub 37; GitHub value used.",
-      "container-scroll-state-queries: feed votes 109 differed from GitHub 110; GitHub value used.",
-      "flexbox-flex-wrap-balance: feed votes 68 differed from GitHub 69; GitHub value used.",
-      "gap-decorations: feed votes 92 differed from GitHub 93; GitHub value used.",
-      "local-network-access: feed votes 7 differed from GitHub 8; GitHub value used.",
-      "margin-trim: feed votes 75 differed from GitHub 76; GitHub value used.",
-      "scroll-buttons: feed votes 34 differed from GitHub 35; GitHub value used.",
-      "scroll-markers: feed votes 44 differed from GitHub 45; GitHub value used.",
-      "scroll-triggered-animations: feed votes 32 differed from GitHub 34; GitHub value used.",
-      "temporal: feed votes 290 differed from GitHub 292; GitHub value used."
+      "attr: feed votes 134 differed from GitHub 135; GitHub value used.",
+      "border-shape: feed votes 105 differed from GitHub 107; GitHub value used.",
+      "customizable-select: feed votes 274 differed from GitHub 275; GitHub value used.",
+      "function: feed votes 127 differed from GitHub 128; GitHub value used.",
+      "gap-decorations: feed votes 93 differed from GitHub 94; GitHub value used.",
+      "margin-trim: feed votes 76 differed from GitHub 77; GitHub value used.",
+      "mixin: feed votes 22 differed from GitHub 23; GitHub value used.",
+      "random-item: feed votes 0 differed from GitHub 1; GitHub value used.",
+      "scroll-triggered-animations: feed votes 34 differed from GitHub 35; GitHub value used.",
+      "template-for: feed votes 32 differed from GitHub 33; GitHub value used.",
+      "temporal: feed votes 292 differed from GitHub 293; GitHub value used."
     ]
   },
   "features": [
@@ -862,7 +863,7 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 292,
+      "votes": 293,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.04,
       "workaroundBurdenRaw": 1,
@@ -876,11 +877,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.48,
-        "rationale": "3 distinct qualified authors; 292 issue votes; 27% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 293 issue votes; 27% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 4,
-        "votes30d": 9,
+        "votes7d": 5,
+        "votes30d": 10,
         "score7d": 0.2,
         "score30d": 0.4
       },
@@ -1494,7 +1495,7 @@
         },
         {
           "date": "2026-12-16",
-          "votes": 292,
+          "votes": 293,
           "qualifiedAuthors": 3,
           "reactionBoost": 0.04,
           "workaroundBurdenRaw": 1,
@@ -1507,7 +1508,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:31Z"
+      "lastActivityAt": "2026-12-16T16:21:13Z"
     },
     {
       "id": "attr",
@@ -1532,26 +1533,26 @@
         "firefox",
         "safari"
       ],
-      "votes": 134,
+      "votes": 135,
       "qualifiedAuthors": 4,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0.5,
       "workaroundAuthors": 1,
       "score": {
-        "voteDemand": 78.9,
+        "voteDemand": 79,
         "useCaseEvidence": 46,
         "workaroundBurden": 13.8,
-        "composite": 57.6
+        "composite": 57.7
       },
       "confidence": {
         "level": "medium",
         "score": 0.63,
-        "rationale": "4 distinct qualified authors; 134 issue votes; 80% of reviewed comments qualified."
+        "rationale": "4 distinct qualified authors; 135 issue votes; 80% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 20,
+        "votes7d": 21,
         "votes30d": 0,
-        "score7d": 1.3,
+        "score7d": 1.4,
         "score30d": 0
       },
       "comments": [
@@ -1658,16 +1659,16 @@
         },
         {
           "date": "2026-09-15",
-          "votes": 134,
+          "votes": 135,
           "qualifiedAuthors": 4,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0.5,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 78.9,
+            "voteDemand": 79,
             "useCaseEvidence": 46,
             "workaroundBurden": 13.8,
-            "composite": 57.6
+            "composite": 57.7
           }
         }
       ],
@@ -1695,7 +1696,7 @@
         "firefox",
         "safari"
       ],
-      "votes": 274,
+      "votes": 275,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.16,
       "workaroundBurdenRaw": 0,
@@ -1709,11 +1710,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.58,
-        "rationale": "2 distinct qualified authors; 274 issue votes; 100% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 275 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
+        "votes7d": 2,
+        "votes30d": 2,
         "score7d": 4.4,
         "score30d": 4.4
       },
@@ -1800,7 +1801,7 @@
         },
         {
           "date": "2026-11-19",
-          "votes": 274,
+          "votes": 275,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.16,
           "workaroundBurdenRaw": 0,
@@ -2214,13 +2215,13 @@
         "firefox",
         "safari"
       ],
-      "votes": 127,
+      "votes": 128,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.08,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 78,
+        "voteDemand": 78.2,
         "useCaseEvidence": 32.2,
         "workaroundBurden": 0,
         "composite": 50.3
@@ -2228,7 +2229,7 @@
       "confidence": {
         "level": "medium",
         "score": 0.43,
-        "rationale": "2 distinct qualified authors; 127 issue votes; 22% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 128 issue votes; 22% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -2410,13 +2411,13 @@
         },
         {
           "date": "2026-09-09",
-          "votes": 127,
+          "votes": 128,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.08,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 78,
+            "voteDemand": 78.2,
             "useCaseEvidence": 32.2,
             "workaroundBurden": 0,
             "composite": 50.3
@@ -2805,27 +2806,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 105,
+      "votes": 107,
       "qualifiedAuthors": 1,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 75,
+        "voteDemand": 75.3,
         "useCaseEvidence": 19.8,
         "workaroundBurden": 0,
-        "composite": 44.4
+        "composite": 44.6
       },
       "confidence": {
         "level": "medium",
         "score": 0.54,
-        "rationale": "1 distinct qualified author; 105 issue votes; 100% of reviewed comments qualified."
+        "rationale": "1 distinct qualified author; 107 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 77,
-        "votes30d": 77,
-        "score7d": 17.3,
-        "score30d": 17.3
+        "votes7d": 79,
+        "votes30d": 79,
+        "score7d": 17.5,
+        "score30d": 17.5
       },
       "comments": [
         {
@@ -2864,16 +2865,16 @@
         },
         {
           "date": "2026-09-14",
-          "votes": 105,
+          "votes": 107,
           "qualifiedAuthors": 1,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 75,
+            "voteDemand": 75.3,
             "useCaseEvidence": 19.8,
             "workaroundBurden": 0,
-            "composite": 44.4
+            "composite": 44.6
           }
         }
       ],
@@ -4597,27 +4598,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 93,
+      "votes": 94,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 73.1,
+        "voteDemand": 73.3,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 36.5
+        "composite": 36.6
       },
       "confidence": {
         "level": "low",
         "score": 0.3,
-        "rationale": "0 distinct qualified authors; 93 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 94 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 41,
-        "votes30d": 41,
-        "score7d": 4.6,
-        "score30d": 4.6
+        "votes7d": 42,
+        "votes30d": 42,
+        "score7d": 4.7,
+        "score30d": 4.7
       },
       "comments": [
         {
@@ -4657,16 +4658,16 @@
         },
         {
           "date": "2026-10-20",
-          "votes": 93,
+          "votes": 94,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 73.1,
+            "voteDemand": 73.3,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 36.5
+            "composite": 36.6
           }
         }
       ],
@@ -5146,6 +5147,101 @@
       "lastActivityAt": "2026-11-05T11:04:17Z"
     },
     {
+      "id": "margin-trim",
+      "slug": "margin-trim",
+      "title": "margin-trim",
+      "summary": "The margin-trim CSS property removes the margins of child elements when they meet the edges of the container.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 201,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/201"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/margin-trim/",
+      "categories": [
+        "CSS"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "votes": 77,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 70.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 35
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.28,
+        "rationale": "0 distinct qualified authors; 77 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 28,
+        "votes30d": 28,
+        "score7d": 3.5,
+        "score30d": 3.5
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABIWbS-w",
+          "author": "Psychpsyo",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/201#issuecomment-4855354107",
+          "createdAt": "2026-07-01T13:18:34Z",
+          "body": "## What I want to do with this feature\n\nThere is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both `margin-trim`, as well as some workaround. Really hope `margin-trim` gets here soon, so I can remove those workarounds from my code.\nI'm also more than mildly annoyed by the fact that the [margin collapsing quirk](https://github.com/whatwg/html/issues/10296) has to exist, which could've been fixed, had `margin-trim` been a thing 25 years ago. So this property has a special place in my heart :)\n\n## What I'm having to do in the meantime\n```css\n::first-child { margin-block-start: 0; }\n::last-child { margin-block-end: 0; }\n```",
+          "parsedGoal": "There is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both margin-trim, as well as some workaround. Really hope margin-trim gets here soon, so I can remove those workarounds from my code. I'm also more than mildly annoyed by the fact that the margin collapsing quirk has to exist, which could've been fixed, had margin-trim been a thing 25 years ago. So this property has a special place in my heart :)",
+          "parsedWorkaround": "code sample",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "date & time"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 49,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 62.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 31.5
+          }
+        },
+        {
+          "date": "2026-12-08",
+          "votes": 77,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 70.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 35
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-08T17:18:56Z"
+    },
+    {
       "id": "window-management",
       "slug": "window-management",
       "title": "Window management",
@@ -5350,101 +5446,6 @@
         }
       ],
       "lastActivityAt": "2026-11-24T01:25:15Z"
-    },
-    {
-      "id": "margin-trim",
-      "slug": "margin-trim",
-      "title": "margin-trim",
-      "summary": "The margin-trim CSS property removes the margins of child elements when they meet the edges of the container.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 201,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/201"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/margin-trim/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 76,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 69.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 34.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.28,
-        "rationale": "0 distinct qualified authors; 76 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 27,
-        "votes30d": 27,
-        "score7d": 3.4,
-        "score30d": 3.4
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABIWbS-w",
-          "author": "Psychpsyo",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/201#issuecomment-4855354107",
-          "createdAt": "2026-07-01T13:18:34Z",
-          "body": "## What I want to do with this feature\n\nThere is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both `margin-trim`, as well as some workaround. Really hope `margin-trim` gets here soon, so I can remove those workarounds from my code.\nI'm also more than mildly annoyed by the fact that the [margin collapsing quirk](https://github.com/whatwg/html/issues/10296) has to exist, which could've been fixed, had `margin-trim` been a thing 25 years ago. So this property has a special place in my heart :)\n\n## What I'm having to do in the meantime\n```css\n::first-child { margin-block-start: 0; }\n::last-child { margin-block-end: 0; }\n```",
-          "parsedGoal": "There is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both margin-trim, as well as some workaround. Really hope margin-trim gets here soon, so I can remove those workarounds from my code. I'm also more than mildly annoyed by the fact that the margin collapsing quirk has to exist, which could've been fixed, had margin-trim been a thing 25 years ago. So this property has a special place in my heart :)",
-          "parsedWorkaround": "code sample",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 49,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 62.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 31.5
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 76,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 69.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 34.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-08T17:18:56Z"
     },
     {
       "id": "focusgroup",
@@ -8619,6 +8620,65 @@
       "lastActivityAt": "2026-09-18T16:17:43Z"
     },
     {
+      "id": "scroll-triggered-animations",
+      "slug": "scroll-triggered-animations",
+      "title": "Scroll-triggered animations",
+      "summary": "Developer demand and implementation evidence for Scroll Triggered Animations.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 961,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/961"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-triggered-animations/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 35,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 57.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 28.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 35 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-11-02",
+          "votes": 35,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 57.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 28.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-02T13:41:31Z"
+    },
+    {
       "id": "text-fit",
       "slug": "text-fit",
       "title": "text-fit",
@@ -8695,65 +8755,6 @@
       "lastActivityAt": "2026-09-18T10:06:28Z"
     },
     {
-      "id": "scroll-triggered-animations",
-      "slug": "scroll-triggered-animations",
-      "title": "Scroll-triggered animations",
-      "summary": "Developer demand and implementation evidence for Scroll Triggered Animations.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 961,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/961"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-triggered-animations/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 34,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 57.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 34 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-02",
-          "votes": 34,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 57.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-02T13:41:31Z"
-    },
-    {
       "id": "overscroll-behavior",
       "slug": "overscroll-behavior",
       "title": "overscroll-behavior",
@@ -8813,6 +8814,68 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:37Z"
+    },
+    {
+      "id": "template-for",
+      "slug": "template-for",
+      "title": "<template for>",
+      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 908,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 33,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 56.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 28.4
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 33 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-05",
+          "votes": 33,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 56.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 28.4
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-05T09:30:22Z"
     },
     {
       "id": "accent-color",
@@ -9028,68 +9091,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:28Z"
-    },
-    {
-      "id": "template-for",
-      "slug": "template-for",
-      "title": "<template for>",
-      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 908,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 32,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 56.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 32 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-05",
-          "votes": 32,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 56.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-05T09:30:22Z"
     },
     {
       "id": "document-picture-in-picture",
@@ -10579,6 +10580,70 @@
       "lastActivityAt": "2026-08-26T12:09:08Z"
     },
     {
+      "id": "mixin",
+      "slug": "mixin",
+      "title": "@mixin",
+      "summary": "The @mixin and @apply CSS at-rules define reusable style declaration fragments and apply them inside rules, optionally passing arguments.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 877,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/877"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/mixin/",
+      "categories": [
+        "CSS"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 23,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 51.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 25.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.21,
+        "rationale": "0 distinct qualified authors; 23 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 23,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 51.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:36:33Z"
+    },
+    {
       "id": "explicit-resource-management",
       "slug": "explicit-resource-management",
       "title": "Explicit resource management",
@@ -11217,7 +11282,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:30Z"
+      "lastActivityAt": "2026-12-16T16:21:12Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -11279,70 +11344,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:08:39Z"
-    },
-    {
-      "id": "mixin",
-      "slug": "mixin",
-      "title": "@mixin",
-      "summary": "The @mixin and @apply CSS at-rules define reusable style declaration fragments and apply them inside rules, optionally passing arguments.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 877,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/877"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/mixin/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 22,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 50.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 25.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.2,
-        "rationale": "0 distinct qualified authors; 22 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:36:33Z"
     },
     {
       "id": "display-animation",
@@ -13645,7 +13646,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:33Z"
+      "lastActivityAt": "2026-12-16T16:21:15Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15822,7 +15823,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:37Z"
+      "lastActivityAt": "2026-12-16T16:21:19Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -25668,7 +25669,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:35Z"
+      "lastActivityAt": "2026-12-16T16:21:17Z"
     },
     {
       "id": "magnetometer",
@@ -28772,7 +28773,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:34Z"
+      "lastActivityAt": "2026-12-16T16:21:16Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -29385,6 +29386,79 @@
         }
       ],
       "lastActivityAt": "2026-09-22T14:22:33Z"
+    },
+    {
+      "id": "random-item",
+      "slug": "random-item",
+      "title": "random-item()",
+      "summary": "Developer demand and implementation evidence for Random Item.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 981,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/981"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/random-item/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 1,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 11.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 5.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.05,
+        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 0,
+        "score7d": 5.6,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-11-24",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
+        },
+        {
+          "date": "2026-12-05",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-05T14:45:46Z"
     },
     {
       "id": "reporting-coep-violations",
@@ -31197,7 +31271,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:36Z"
+      "lastActivityAt": "2026-12-16T16:21:18Z"
     },
     {
       "id": "document-isolation-policy",
@@ -31940,7 +32014,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-16T01:38:32Z"
+      "lastActivityAt": "2026-12-16T16:21:14Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",
@@ -32028,79 +32102,6 @@
         }
       ],
       "lastActivityAt": "2026-12-01T08:11:29Z"
-    },
-    {
-      "id": "random-item",
-      "slug": "random-item",
-      "title": "random-item()",
-      "summary": "Developer demand and implementation evidence for Random Item.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 981,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/981"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/random-item/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 0,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 0,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 0
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0,
-        "rationale": "0 distinct qualified authors; 0 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-24",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-05",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-05T14:45:46Z"
     },
     {
       "id": "resizable",

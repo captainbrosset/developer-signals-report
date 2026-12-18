@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-17T11:07:18.581Z",
-    "staleAfter": "2026-12-19T11:07:18.581Z",
+    "generatedAt": "2026-12-18T10:41:06.379Z",
+    "staleAfter": "2026-12-20T10:41:06.379Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,31 +10,52 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-17T11:07:18.581Z"
+        "retrievedAt": "2026-12-18T10:41:06.379Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-17T11:07:18.581Z"
+        "retrievedAt": "2026-12-18T10:41:06.379Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-17T11:07:18.581Z"
+        "retrievedAt": "2026-12-18T10:41:06.379Z"
       }
     ],
     "warnings": [
-      "attr: feed votes 134 differed from GitHub 135; GitHub value used.",
-      "border-shape: feed votes 105 differed from GitHub 107; GitHub value used.",
-      "customizable-select: feed votes 274 differed from GitHub 275; GitHub value used.",
-      "function: feed votes 127 differed from GitHub 128; GitHub value used.",
-      "gap-decorations: feed votes 93 differed from GitHub 94; GitHub value used.",
-      "margin-trim: feed votes 76 differed from GitHub 77; GitHub value used.",
-      "mixin: feed votes 22 differed from GitHub 23; GitHub value used.",
-      "random-item: feed votes 0 differed from GitHub 1; GitHub value used.",
-      "scroll-triggered-animations: feed votes 34 differed from GitHub 35; GitHub value used.",
-      "template-for: feed votes 32 differed from GitHub 33; GitHub value used.",
-      "temporal: feed votes 292 differed from GitHub 293; GitHub value used."
+      "anchor-positioning-transforms: feed votes 25 differed from GitHub 28; GitHub value used.",
+      "border-shape: feed votes 107 differed from GitHub 110; GitHub value used.",
+      "canvas-html: feed votes 37 differed from GitHub 38; GitHub value used.",
+      "column-wrap: feed votes 10 differed from GitHub 12; GitHub value used.",
+      "container-scroll-state-queries: feed votes 110 differed from GitHub 112; GitHub value used.",
+      "corner-shape: feed votes 159 differed from GitHub 161; GitHub value used.",
+      "css-object-model-csspseudoelement: feed votes 12 differed from GitHub 14; GitHub value used.",
+      "custom-media-queries: feed votes 41 differed from GitHub 42; GitHub value used.",
+      "explicit-resource-management: feed votes 22 differed from GitHub 23; GitHub value used.",
+      "flexbox-flex-wrap-balance: feed votes 69 differed from GitHub 72; GitHub value used.",
+      "focusgroup: feed votes 71 differed from GitHub 74; GitHub value used.",
+      "frame-sizing: feed votes 51 differed from GitHub 53; GitHub value used.",
+      "function: feed votes 128 differed from GitHub 130; GitHub value used.",
+      "gap-decorations: feed votes 94 differed from GitHub 97; GitHub value used.",
+      "grid-lanes: feed votes 138 differed from GitHub 139; GitHub value used.",
+      "html-setters: feed votes 14 differed from GitHub 16; GitHub value used.",
+      "html-streaming-setters: feed votes 9 differed from GitHub 10; GitHub value used.",
+      "jpegxl: feed votes 539 differed from GitHub 540; GitHub value used.",
+      "line-clamp: feed votes 64 differed from GitHub 65; GitHub value used.",
+      "margin-trim: feed votes 77 differed from GitHub 80; GitHub value used.",
+      "meta-text-scale: feed votes 24 differed from GitHub 26; GitHub value used.",
+      "navigation-source: feed votes 13 differed from GitHub 15; GitHub value used.",
+      "overscroll-behavior: feed votes 33 differed from GitHub 35; GitHub value used.",
+      "random-function: feed votes 40 differed from GitHub 41; GitHub value used.",
+      "scroll-axis-lock: feed votes 7 differed from GitHub 8; GitHub value used.",
+      "scroll-markers: feed votes 45 differed from GitHub 47; GitHub value used.",
+      "scroll-triggered-animations: feed votes 35 differed from GitHub 37; GitHub value used.",
+      "supports-at-rule: feed votes 29 differed from GitHub 30; GitHub value used.",
+      "supports-named-feature: feed votes 7 differed from GitHub 8; GitHub value used.",
+      "template-for: feed votes 33 differed from GitHub 35; GitHub value used.",
+      "temporal: feed votes 293 differed from GitHub 294; GitHub value used.",
+      "view-transitions-element-scoped: feed votes 25 differed from GitHub 27; GitHub value used."
     ]
   },
   "features": [
@@ -60,25 +81,25 @@
         "edge",
         "firefox"
       ],
-      "votes": 539,
+      "votes": 540,
       "qualifiedAuthors": 8,
-      "reactionBoost": 0.96,
+      "reactionBoost": 1,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
         "voteDemand": 100,
-        "useCaseEvidence": 65.7,
+        "useCaseEvidence": 65.9,
         "workaroundBurden": 0,
         "composite": 73
       },
       "confidence": {
         "level": "medium",
         "score": 0.67,
-        "rationale": "8 distinct qualified authors; 539 issue votes; 19% of reviewed comments qualified."
+        "rationale": "8 distinct qualified authors; 540 issue votes; 19% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 2,
-        "votes30d": 5,
+        "votes7d": 3,
+        "votes30d": 6,
         "score7d": 1.1,
         "score30d": 2.2
       },
@@ -137,7 +158,7 @@
           "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-3627489347",
           "createdAt": "2025-12-08T15:28:01Z",
           "body": "There are plenty of reasons to choose lossless formats. I found the following comparisons, and they reflect what I’ve seen in my own tests.\n\nhttps://arxiv.org/pdf/2108.02557\n\nhttps://github.com/WangXuan95/Image-Compression-Benchmark\n\nhttps://docs.google.com/spreadsheets/d/1ju4q1WkaXT7WoxZINmQpf4ElgMD2VMlqeDN2DuZ6yJ8/\n\nhttps://siipo.la/blog/whats-the-best-lossless-image-format-comparing-png-webp-avif-and-jpeg-xl/\n\n(When I was developing WebP lossless in 2011, I noticed that it did worse than BMF for photographs. Back then I concluded that BMF was ~10 % more dense due to modeling somewhat hidden correlations originating from demosaicing algorithm interpolates. If I subsampled the benchmark images for example 4x4 before testing, then its performance edge disappeared. I considered that most lossless images in the internet would not be coming straight from the camera, but be some kind of renderings and then I wasn't so worried about the demosaicking decorrelations not modeled so well.)",
-          "positiveReactions": 4,
+          "positiveReactions": 5,
           "classification": "qualified",
           "themes": [
             "performance",
@@ -828,14 +849,14 @@
         },
         {
           "date": "2026-11-22",
-          "votes": 539,
+          "votes": 540,
           "qualifiedAuthors": 8,
-          "reactionBoost": 0.96,
+          "reactionBoost": 1,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
             "voteDemand": 100,
-            "useCaseEvidence": 65.7,
+            "useCaseEvidence": 65.9,
             "workaroundBurden": 0,
             "composite": 73
           }
@@ -863,27 +884,27 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 293,
+      "votes": 294,
       "qualifiedAuthors": 3,
-      "reactionBoost": 0.04,
+      "reactionBoost": 0.08,
       "workaroundBurdenRaw": 1,
       "workaroundAuthors": 2,
       "score": {
-        "voteDemand": 91.4,
-        "useCaseEvidence": 39.9,
+        "voteDemand": 91.5,
+        "useCaseEvidence": 40.2,
         "workaroundBurden": 23.5,
-        "composite": 63.2
+        "composite": 63.3
       },
       "confidence": {
         "level": "medium",
         "score": 0.48,
-        "rationale": "3 distinct qualified authors; 293 issue votes; 27% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 294 issue votes; 27% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 5,
-        "votes30d": 10,
-        "score7d": 0.2,
-        "score30d": 0.4
+        "votes7d": 6,
+        "votes30d": 11,
+        "score7d": 0.3,
+        "score30d": 0.5
       },
       "comments": [
         {
@@ -912,7 +933,7 @@
           "body": "## What I want to do with this feature\n\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n- show datetimes in different timezones in my app.\n- make a library that makes Temporal.ZonedDateTime feel like Date.\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->\n\nim using a polyfill and some overflow code to achive what i want.",
           "parsedGoal": "- show datetimes in different timezones in my app. - make a library that makes Temporal.ZonedDateTime feel like Date.",
           "parsedWorkaround": "im using a polyfill and some overflow code to achive what i want.",
-          "positiveReactions": 0,
+          "positiveReactions": 1,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -929,7 +950,7 @@
           "body": "## What I want to do with this feature\nEasily handle dates, times, months (with years but not dates) in a straightforward manner, without writing string parsers and normaliser functions. The localisation support and timezone handling is an added bonus.\n\n## What I'm having to do in the meantime\nI have to use a polyfill if there's any chance my users use iOS or Safari.",
           "parsedGoal": "Easily handle dates, times, months (with years but not dates) in a straightforward manner, without writing string parsers and normaliser functions. The localisation support and timezone handling is an added bonus.",
           "parsedWorkaround": "I have to use a polyfill if there's any chance my users use iOS or Safari.",
-          "positiveReactions": 0,
+          "positiveReactions": 1,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -946,7 +967,7 @@
           "body": "## What I want to do with this feature\n\nLet's see I am using temporal for zdt (ZonedDateTime) and IANA time zone names and time zone support in ways that Date() never could\nI'm using temporal inside an astronomical/celestial app with topographic observer corrections, so strong local time zone support is very much a hard requirement.\n\n## What I'm having to do in the meantime\n\nBTW, this just doesn't work on iOS right now, and I have no intention of backfilling or polyfilling or anything else.",
           "parsedGoal": "Let's see I am using temporal for zdt (ZonedDateTime) and IANA time zone names and time zone support in ways that Date() never could I'm using temporal inside an astronomical/celestial app with topographic observer corrections, so strong local time zone support is very much a hard requirement.",
           "parsedWorkaround": "BTW, this just doesn't work on iOS right now, and I have no intention of backfilling or polyfilling or anything else.",
-          "positiveReactions": 0,
+          "positiveReactions": 1,
           "classification": "qualified",
           "themes": [
             "date & time"
@@ -1063,7 +1084,7 @@
           "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-7724040601",
           "createdAt": "2026-12-15T04:56:34Z",
           "body": "Releasing Safari 27.3 today for support of the Temporal API.\n\nhttps://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-          "positiveReactions": 0,
+          "positiveReactions": 1,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -1073,20 +1094,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-11-11",
-          "votes": 282,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.8,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
         {
           "date": "2026-11-12",
           "votes": 282,
@@ -1506,9 +1513,215 @@
             "workaroundBurden": 23.5,
             "composite": 63.2
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 294,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91.5,
+            "useCaseEvidence": 40.2,
+            "workaroundBurden": 23.5,
+            "composite": 63.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:13Z"
+      "lastActivityAt": "2026-12-17T11:57:47Z"
+    },
+    {
+      "id": "grid-lanes",
+      "slug": "grid-lanes",
+      "title": "Masonry",
+      "summary": "The display: grid-lanes or display: inline-grid-lanes CSS declaration creates a layout where items are tightly packed, like brickwork, in parallel lanes. Items are placed one by one in the lane that has the most available space.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 308,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/308"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/grid-lanes/",
+      "categories": [
+        "Layout"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 139,
+      "qualifiedAuthors": 3,
+      "reactionBoost": 0.2,
+      "workaroundBurdenRaw": 1.25,
+      "workaroundAuthors": 2,
+      "score": {
+        "voteDemand": 79.5,
+        "useCaseEvidence": 41,
+        "workaroundBurden": 27.5,
+        "composite": 58.2
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.54,
+        "rationale": "3 distinct qualified authors; 139 issue votes; 60% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 2.7,
+        "score30d": 2.7
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM7dkDf9",
+          "author": "moonjellydigital",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-3717216253",
+          "createdAt": "2026-01-07T03:51:00Z",
+          "body": "## What I want to do with this feature\n\nI want to have a way to do masonry layout — with many layout possibilities — without having to use JavaScript.\n\n## What I'm having to do in the meantime\n\n### Use a JavaScript package\n\nEven though there are packages to make masonry layouts, they come with some problems:\n\n- Many of the packages require adding specific CSS classes to the items and/or to the masonry container, which makes them impossible to use in cases where the markup can't be altered. This is common with content management systems. A masonry CSS grid layout, like [Grid Lanes](https://webkit.org/blog/17660/introducing-css-grid-lanes/), would eliminate this problem.\n- The code runs on the main thread.\n- They increase bundle size.\n- More packages make project dependency graphs larger and more complicated.\n\t\n### Use CSS columns\n\nThere are also problems and limitations with this approach:\n\n- The focus order for items runs vertically instead of horizontally. Most of the time when a masonry layout is chosen it's for a large number of items that extend below the bottom of the viewport, thus forcing users to go all the way to the bottom of the page and then back to the top for each column. That's not a good user experience.\n- The layout possibilities with CSS columns are limited compared to existing packages and grid-based CSS layout.",
+          "parsedGoal": "I want to have a way to do masonry layout — with many layout possibilities — without having to use JavaScript.",
+          "parsedWorkaround": "Use a JavaScript package Even though there are packages to make masonry layouts, they come with some problems: - Many of the packages require adding specific CSS classes to the items and/or to the masonry container, which makes them impossible to use in cases where the markup can't be altered. This is common with content management systems. A masonry CSS grid layout, like Grid Lanes, would eliminate this problem. - The code runs on the main thread. - They increase bundle size. - More packages make project dependency graphs larger and more complicated. Use CSS columns There are also problems and limitations with this approach: - The focus order for items runs vertically instead of horizontally. Most of the time when a masonry layout is chosen it's for a large number of items that extend below the bottom of the viewport, thus forcing users to go all the way to the bottom of the page and then back to the top for each column. That's not a good user experience. - The layout possibilities with CSS columns are limited compared to existing packages and grid-based CSS layout.",
+          "positiveReactions": 1,
+          "classification": "qualified",
+          "themes": [
+            "layout & design"
+          ],
+          "workaroundSeverity": "high",
+          "generatedSummary": "I want to have a way to do masonry layout — with many layout possibilities — without having to use JavaScript.",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM771OUM",
+          "author": "jensimmons",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-4225033484",
+          "createdAt": "2026-04-10T15:56:04Z",
+          "body": "There is no feature called Masonry in web standards. \nMasonry is a popular JavaScript library. \nGrid Lanes is the feature in CSS that makes it possible to create the same kind of layouts in web platform code.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "layout & design"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM772Mzg",
+          "author": "moonjellydigital",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-4225289440",
+          "createdAt": "2026-04-10T16:37:39Z",
+          "body": "I'm aware of that. When I say \"masonry layout\", I'm referring generically to that arrangement of items, regardless of whether the layout was created using JavaScript, CSS, Figma, Photoshop, or arranging sheets of paper on the floor.",
+          "positiveReactions": 2,
+          "classification": "excluded",
+          "exclusionReason": "duplicate-author",
+          "themes": [
+            "layout & design"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I'm aware of that. When I say \"masonry layout\", I'm referring generically to that arrangement of items, regardless of whether the layout was created using JavaScript, CSS, Figma, …",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABGqa2Fw",
+          "author": "bartveneman",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-4742100503",
+          "createdAt": "2026-06-18T12:51:06Z",
+          "body": "## What I want to do with this feature\n\nI want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed selectors but none with browserhacks, for example.\n\n| before | after |\n|--------|-------|\n|    <img width=\"1171\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 8 panels with data like tables and headings across two grid rows. Each panel has a different height. The first row has one column that is significantly shorter than the others, causing a big gap of unused space.\" src=\"https://github.com/user-attachments/assets/5962d21c-538b-42f0-8d48-196e38afbb83\" /> |   <img width=\"1170\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 10 panels with data like tables and headings. Each panel has a different height and all panels are packed densely together, leading to a staggered edge at the bottom of the end of the list of panels.ge\" src=\"https://github.com/user-attachments/assets/1a39978b-94ea-402b-995f-0d3b95167c62\" /> |\n\n## What I'm having to do in the meantime\n \nScroll. Look at whitespace. Weep. Oh, and blog. I wrote about this last week: https://www.projectwallace.com/blog/using-grid-lanes\n\nBut currently I also need to rely on older implementations which makes my CSS unnecessarily verbose and hopefully not broken:\n\n```css\n.report-section {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));\n\n\t/* Use legacy masonry rows if grid-lanes is explicitly not supported */\n\t@supports (grid-template-rows: masonry) and (not (display: grid-lanes)) {\n\t\tgrid-template-rows: masonry;\n\t}\n\n\t/* Use grid-lanes when supported */\n\t@supports (display: grid-lanes) {\n\t\tdisplay: grid-lanes;\n\t}\n}\n```",
+          "parsedGoal": "I want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed selectors but none with browserhacks, for example. | before | after | |--------|-------| | <img width=\"1171\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 8 panels with data like tables and headings across two grid rows. Each panel has a different height. The first row has one column that is significantly shorter than the others, causing a big gap of unused space.\" src=\"https://github.com/user-attachments/assets/5962d21c-538b-42f0-8d48-196e38afbb83\" /> | <img width=\"1170\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 10 panels with data like tables and headings. Each panel has a different height and all panels are packed densely together, leading to a staggered edge at the bottom of the end of the list of panels.ge\" src=\"https://github.com/user-attachments/assets/1a39978b-94ea-402b-995f-0d3b95167c62\" /> |",
+          "parsedWorkaround": "Scroll. Look at whitespace. Weep. Oh, and blog. I wrote about this last week: https://www.projectwallace.com/blog/using-grid-lanes But currently I also need to rely on older implementations which makes my CSS unnecessarily verbose and hopefully not broken: code sample",
+          "positiveReactions": 4,
+          "classification": "qualified",
+          "themes": [
+            "layout & design"
+          ],
+          "workaroundSeverity": "moderate",
+          "generatedSummary": "I want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed se…",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAAB0d-BlQ",
+          "author": "dontwanttothink",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-7816053141",
+          "createdAt": "2026-12-17T18:14:39Z",
+          "body": "I want to create a pinboard-like layout for images and other content on my blog.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "layout & design",
+            "media"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I want to create a pinboard-like layout for images and other content on my blog.",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-18",
+          "votes": 130,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0.16,
+          "workaroundBurdenRaw": 1.25,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 78.4,
+            "useCaseEvidence": 32.9,
+            "workaroundBurden": 27.5,
+            "composite": 54.9
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "votes": 134,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0.16,
+          "workaroundBurdenRaw": 1.25,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 78.9,
+            "useCaseEvidence": 32.9,
+            "workaroundBurden": 27.5,
+            "composite": 55.1
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 138,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0.2,
+          "workaroundBurdenRaw": 1.25,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 79.4,
+            "useCaseEvidence": 33.3,
+            "workaroundBurden": 27.5,
+            "composite": 55.5
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 139,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.2,
+          "workaroundBurdenRaw": 1.25,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 79.5,
+            "useCaseEvidence": 41,
+            "workaroundBurden": 27.5,
+            "composite": 58.2
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-17T18:14:39Z"
     },
     {
       "id": "attr",
@@ -1817,167 +2030,6 @@
       "lastActivityAt": "2026-11-19T00:27:40Z"
     },
     {
-      "id": "grid-lanes",
-      "slug": "grid-lanes",
-      "title": "Masonry",
-      "summary": "The display: grid-lanes or display: inline-grid-lanes CSS declaration creates a layout where items are tightly packed, like brickwork, in parallel lanes. Items are placed one by one in the lane that has the most available space.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 308,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/308"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/grid-lanes/",
-      "categories": [
-        "Layout"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 138,
-      "qualifiedAuthors": 2,
-      "reactionBoost": 0.2,
-      "workaroundBurdenRaw": 1.25,
-      "workaroundAuthors": 2,
-      "score": {
-        "voteDemand": 79.4,
-        "useCaseEvidence": 33.3,
-        "workaroundBurden": 27.5,
-        "composite": 55.5
-      },
-      "confidence": {
-        "level": "medium",
-        "score": 0.48,
-        "rationale": "2 distinct qualified authors; 138 issue votes; 50% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 4,
-        "votes30d": 8,
-        "score7d": 0.4,
-        "score30d": 0.6
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7dkDf9",
-          "author": "moonjellydigital",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-3717216253",
-          "createdAt": "2026-01-07T03:51:00Z",
-          "body": "## What I want to do with this feature\n\nI want to have a way to do masonry layout — with many layout possibilities — without having to use JavaScript.\n\n## What I'm having to do in the meantime\n\n### Use a JavaScript package\n\nEven though there are packages to make masonry layouts, they come with some problems:\n\n- Many of the packages require adding specific CSS classes to the items and/or to the masonry container, which makes them impossible to use in cases where the markup can't be altered. This is common with content management systems. A masonry CSS grid layout, like [Grid Lanes](https://webkit.org/blog/17660/introducing-css-grid-lanes/), would eliminate this problem.\n- The code runs on the main thread.\n- They increase bundle size.\n- More packages make project dependency graphs larger and more complicated.\n\t\n### Use CSS columns\n\nThere are also problems and limitations with this approach:\n\n- The focus order for items runs vertically instead of horizontally. Most of the time when a masonry layout is chosen it's for a large number of items that extend below the bottom of the viewport, thus forcing users to go all the way to the bottom of the page and then back to the top for each column. That's not a good user experience.\n- The layout possibilities with CSS columns are limited compared to existing packages and grid-based CSS layout.",
-          "parsedGoal": "I want to have a way to do masonry layout — with many layout possibilities — without having to use JavaScript.",
-          "parsedWorkaround": "Use a JavaScript package Even though there are packages to make masonry layouts, they come with some problems: - Many of the packages require adding specific CSS classes to the items and/or to the masonry container, which makes them impossible to use in cases where the markup can't be altered. This is common with content management systems. A masonry CSS grid layout, like Grid Lanes, would eliminate this problem. - The code runs on the main thread. - They increase bundle size. - More packages make project dependency graphs larger and more complicated. Use CSS columns There are also problems and limitations with this approach: - The focus order for items runs vertically instead of horizontally. Most of the time when a masonry layout is chosen it's for a large number of items that extend below the bottom of the viewport, thus forcing users to go all the way to the bottom of the page and then back to the top for each column. That's not a good user experience. - The layout possibilities with CSS columns are limited compared to existing packages and grid-based CSS layout.",
-          "positiveReactions": 1,
-          "classification": "qualified",
-          "themes": [
-            "layout & design"
-          ],
-          "workaroundSeverity": "high",
-          "generatedSummary": "I want to have a way to do masonry layout — with many layout possibilities — without having to use JavaScript.",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM771OUM",
-          "author": "jensimmons",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-4225033484",
-          "createdAt": "2026-04-10T15:56:04Z",
-          "body": "There is no feature called Masonry in web standards. \nMasonry is a popular JavaScript library. \nGrid Lanes is the feature in CSS that makes it possible to create the same kind of layouts in web platform code.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "layout & design"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM772Mzg",
-          "author": "moonjellydigital",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-4225289440",
-          "createdAt": "2026-04-10T16:37:39Z",
-          "body": "I'm aware of that. When I say \"masonry layout\", I'm referring generically to that arrangement of items, regardless of whether the layout was created using JavaScript, CSS, Figma, Photoshop, or arranging sheets of paper on the floor.",
-          "positiveReactions": 2,
-          "classification": "excluded",
-          "exclusionReason": "duplicate-author",
-          "themes": [
-            "layout & design"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I'm aware of that. When I say \"masonry layout\", I'm referring generically to that arrangement of items, regardless of whether the layout was created using JavaScript, CSS, Figma, …",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABGqa2Fw",
-          "author": "bartveneman",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/308#issuecomment-4742100503",
-          "createdAt": "2026-06-18T12:51:06Z",
-          "body": "## What I want to do with this feature\n\nI want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed selectors but none with browserhacks, for example.\n\n| before | after |\n|--------|-------|\n|    <img width=\"1171\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 8 panels with data like tables and headings across two grid rows. Each panel has a different height. The first row has one column that is significantly shorter than the others, causing a big gap of unused space.\" src=\"https://github.com/user-attachments/assets/5962d21c-538b-42f0-8d48-196e38afbb83\" /> |   <img width=\"1170\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 10 panels with data like tables and headings. Each panel has a different height and all panels are packed densely together, leading to a staggered edge at the bottom of the end of the list of panels.ge\" src=\"https://github.com/user-attachments/assets/1a39978b-94ea-402b-995f-0d3b95167c62\" /> |\n\n## What I'm having to do in the meantime\n \nScroll. Look at whitespace. Weep. Oh, and blog. I wrote about this last week: https://www.projectwallace.com/blog/using-grid-lanes\n\nBut currently I also need to rely on older implementations which makes my CSS unnecessarily verbose and hopefully not broken:\n\n```css\n.report-section {\n\tdisplay: grid;\n\tgrid-template-columns: repeat(auto-fit, minmax(24rem, 1fr));\n\n\t/* Use legacy masonry rows if grid-lanes is explicitly not supported */\n\t@supports (grid-template-rows: masonry) and (not (display: grid-lanes)) {\n\t\tgrid-template-rows: masonry;\n\t}\n\n\t/* Use grid-lanes when supported */\n\t@supports (display: grid-lanes) {\n\t\tdisplay: grid-lanes;\n\t}\n}\n```",
-          "parsedGoal": "I want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed selectors but none with browserhacks, for example. | before | after | |--------|-------| | <img width=\"1171\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 8 panels with data like tables and headings across two grid rows. Each panel has a different height. The first row has one column that is significantly shorter than the others, causing a big gap of unused space.\" src=\"https://github.com/user-attachments/assets/5962d21c-538b-42f0-8d48-196e38afbb83\" /> | <img width=\"1170\" height=\"762\" alt=\"Project Wallace CSS analysis page. It shows 10 panels with data like tables and headings. Each panel has a different height and all panels are packed densely together, leading to a staggered edge at the bottom of the end of the list of panels.ge\" src=\"https://github.com/user-attachments/assets/1a39978b-94ea-402b-995f-0d3b95167c62\" /> |",
-          "parsedWorkaround": "Scroll. Look at whitespace. Weep. Oh, and blog. I wrote about this last week: https://www.projectwallace.com/blog/using-grid-lanes But currently I also need to rely on older implementations which makes my CSS unnecessarily verbose and hopefully not broken: code sample",
-          "positiveReactions": 4,
-          "classification": "qualified",
-          "themes": [
-            "layout & design"
-          ],
-          "workaroundSeverity": "moderate",
-          "generatedSummary": "I want a denser view of projectwallace.com's CSS analysis panels. The lengths of the panels depends on the website analyzed, so there can be big gaps if there are many prefixed se…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-18",
-          "votes": 130,
-          "qualifiedAuthors": 2,
-          "reactionBoost": 0.16,
-          "workaroundBurdenRaw": 1.25,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 78.4,
-            "useCaseEvidence": 32.9,
-            "workaroundBurden": 27.5,
-            "composite": 54.9
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "votes": 134,
-          "qualifiedAuthors": 2,
-          "reactionBoost": 0.16,
-          "workaroundBurdenRaw": 1.25,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 78.9,
-            "useCaseEvidence": 32.9,
-            "workaroundBurden": 27.5,
-            "composite": 55.1
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 138,
-          "qualifiedAuthors": 2,
-          "reactionBoost": 0.2,
-          "workaroundBurdenRaw": 1.25,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 79.4,
-            "useCaseEvidence": 33.3,
-            "workaroundBurden": 27.5,
-            "composite": 55.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:55Z"
-    },
-    {
       "id": "corner-shape",
       "slug": "corner-shape",
       "title": "corner-shape",
@@ -1998,27 +2050,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 159,
+      "votes": 161,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.16,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 81.6,
+        "voteDemand": 81.8,
         "useCaseEvidence": 40.8,
         "workaroundBurden": 0,
-        "composite": 55.1
+        "composite": 55.2
       },
       "confidence": {
         "level": "medium",
         "score": 0.53,
-        "rationale": "3 distinct qualified authors; 159 issue votes; 50% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 161 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 7,
-        "votes30d": 7,
-        "score7d": 0.4,
-        "score30d": 0.4
+        "votes7d": 9,
+        "votes30d": 9,
+        "score7d": 0.5,
+        "score30d": 0.5
       },
       "comments": [
         {
@@ -2179,16 +2231,16 @@
         },
         {
           "date": "2026-12-08",
-          "votes": 159,
+          "votes": 161,
           "qualifiedAuthors": 3,
           "reactionBoost": 0.16,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 81.6,
+            "voteDemand": 81.8,
             "useCaseEvidence": 40.8,
             "workaroundBurden": 0,
-            "composite": 55.1
+            "composite": 55.2
           }
         }
       ],
@@ -2215,21 +2267,21 @@
         "firefox",
         "safari"
       ],
-      "votes": 128,
+      "votes": 130,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.08,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 78.2,
+        "voteDemand": 78.4,
         "useCaseEvidence": 32.2,
         "workaroundBurden": 0,
-        "composite": 50.3
+        "composite": 50.5
       },
       "confidence": {
         "level": "medium",
         "score": 0.43,
-        "rationale": "2 distinct qualified authors; 128 issue votes; 22% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 130 issue votes; 22% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -2411,16 +2463,16 @@
         },
         {
           "date": "2026-09-09",
-          "votes": 128,
+          "votes": 130,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.08,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 78.2,
+            "voteDemand": 78.4,
             "useCaseEvidence": 32.2,
             "workaroundBurden": 0,
-            "composite": 50.3
+            "composite": 50.5
           }
         }
       ],
@@ -2806,27 +2858,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 107,
+      "votes": 110,
       "qualifiedAuthors": 1,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 75.3,
+        "voteDemand": 75.8,
         "useCaseEvidence": 19.8,
         "workaroundBurden": 0,
-        "composite": 44.6
+        "composite": 44.8
       },
       "confidence": {
         "level": "medium",
         "score": 0.54,
-        "rationale": "1 distinct qualified author; 107 issue votes; 100% of reviewed comments qualified."
+        "rationale": "1 distinct qualified author; 110 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 79,
-        "votes30d": 79,
-        "score7d": 17.5,
-        "score30d": 17.5
+        "votes7d": 82,
+        "votes30d": 82,
+        "score7d": 17.7,
+        "score30d": 17.7
       },
       "comments": [
         {
@@ -2865,16 +2917,16 @@
         },
         {
           "date": "2026-09-14",
-          "votes": 107,
+          "votes": 110,
           "qualifiedAuthors": 1,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 75.3,
+            "voteDemand": 75.8,
             "useCaseEvidence": 19.8,
             "workaroundBurden": 0,
-            "composite": 44.6
+            "composite": 44.8
           }
         }
       ],
@@ -3001,6 +3053,166 @@
         }
       ],
       "lastActivityAt": "2026-11-19T04:37:36Z"
+    },
+    {
+      "id": "custom-media-queries",
+      "slug": "custom-media-queries",
+      "title": "Custom media queries",
+      "summary": "The @custom-media CSS at-rule names a media query, which you can reuse in multiple @media rules.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 445,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/445"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/custom-media-queries/",
+      "categories": [
+        "Media queries"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 42,
+      "qualifiedAuthors": 2,
+      "reactionBoost": 0.08,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 60.5,
+        "useCaseEvidence": 32.2,
+        "workaroundBurden": 0,
+        "composite": 41.5
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.43,
+        "rationale": "2 distinct qualified authors; 42 issue votes; 50% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 4.1,
+        "score30d": 4.1
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABFrw1og",
+          "author": "jklue",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/445#issuecomment-4676400546",
+          "createdAt": "2026-06-11T01:40:15Z",
+          "body": "## What I want to do with this feature\n\nWrite simpler media queries saving time, bandwidth, energy, and complexity.\n\n## What I'm having to do in the meantime\n\nWrite out media queries the old fashioned way, possibly searching-replacing hundreds of values if the team wants to move the break.",
+          "parsedGoal": "Write simpler media queries saving time, bandwidth, energy, and complexity.",
+          "parsedWorkaround": "Write out media queries the old fashioned way, possibly searching-replacing hundreds of values if the team wants to move the break.",
+          "positiveReactions": 3,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "date & time",
+            "media"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABLYWBKg",
+          "author": "TheJaredWilcurt",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/445#issuecomment-5058691370",
+          "createdAt": "2026-07-23T13:02:30Z",
+          "body": "In Firefox 148+ you can enable support for this feature to start testing it out.\n\n* Go to `about:config`\n* Search for `layout.css.custom-media.enabled`\n* Set to `true`\n\nSuch a great feature, excited for wide adoption.",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "layout & design",
+            "media"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABUtG6Aw",
+          "author": "ramiy",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/445#issuecomment-5684443651",
+          "createdAt": "2026-09-15T16:57:04Z",
+          "body": "**[Open Props](https://open-props.style/)** v1.6.0 (by Adam Argyle) [implemented this feature](https://github.com/argyleink/open-props/blob/main/src/props.media.css) in September 2023, supporting custom-media over 3 years.\n\nAt Elementor, we [implemented this feature](https://github.com/elementor/hello-theme/pull/659) (May 2026) on our \"Hello Theme\" which is used by **over 3 million websites**. Currently, we only expose all the available `@custom-media`, not using them in `@media` as this feature is not yet supported by browsers.\n\nI'm hoping browsers will adopt this feature soon. This will help us control all the breakpoint using a few simple variables.",
+          "positiveReactions": 2,
+          "classification": "qualified",
+          "themes": [
+            "media"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "Open Props v1.6.0 (by Adam Argyle) implemented this feature in September 2023, supporting custom-media over 3 years. At Elementor, we implemented this feature (May 2026) on our \"H…",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAAB0nZ3JQ",
+          "author": "silvenon",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/445#issuecomment-7825946405",
+          "createdAt": "2026-12-18T00:38:06Z",
+          "body": "I see this as the first ever way to share breakpoints between CSS and JS, which is useful for APIs like `window.matchMedia`. Now I have to duplicate numbers between CSS and JS when defining breakpoints, but being able to do `window.matchMedia('--lg')` would be incredibly powerful. I could update `--lg` later on in CSS and I wouldn't have to worry about JS.\n\nIt wouldn't be a way to solve all CSS vs. JS breakpoint interoperability, for example if I need the number rather than a breakpoint for whatever reason, but if JS offered a way to obtain the string value that we could parse, that would sure be golden.\n\nThe way I used to do this in Tailwind v3 was that I resolved the config in Vite, and I used `define` to create `SCREEN_SM`, `SCREEN_MD` etc. variables from Tailwind config, there was no duplication this way. But since v4 I've been cut off from this API.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "date & time",
+            "media"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I see this as the first ever way to share breakpoints between CSS and JS, which is useful for APIs like window.matchMedia. Now I have to duplicate numbers between CSS and JS when …",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 31,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 55.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.9
+          }
+        },
+        {
+          "date": "2026-09-15",
+          "votes": 41,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 60.1,
+            "useCaseEvidence": 20.9,
+            "workaroundBurden": 0,
+            "composite": 37.4
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "votes": 42,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 60.5,
+            "useCaseEvidence": 32.2,
+            "workaroundBurden": 0,
+            "composite": 41.5
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-18T00:39:25Z"
     },
     {
       "id": "calc-size",
@@ -3292,6 +3504,177 @@
       "lastActivityAt": "2026-10-14T13:26:33Z"
     },
     {
+      "id": "frame-sizing",
+      "slug": "frame-sizing",
+      "title": "Responsive iframes",
+      "summary": "The frame-sizing CSS property sets the size of an <iframe> element to that of it contents, to avoid scrolling in the iframe. Embedded documents allow this with the <meta name=\"responsive-embedded-sizing\"> element and request resizing in the embedding page by calling window.requestResize().",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 914,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/914"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/frame-sizing/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 53,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 64.2,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 39
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.37,
+        "rationale": "1 distinct qualified author; 53 issue votes; 33% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 41,
+        "votes30d": 50,
+        "score7d": 18.4,
+        "score30d": 27.9
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABVhv4Hg",
+          "author": "crutchcorn",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/914#issuecomment-5739640862",
+          "createdAt": "2026-09-19T05:24:54Z",
+          "body": "## What I want to do with this feature\n\nI help maintain a project called \"Playful Programming\", a dev-ed non-profit. We have a blog / CMS platform that we want to enable people to leave embeddable interactive examples to. Think \"A button that demos A11Y differences, encouraging users to try things with their screen-reader\" inside of an article that should look/feel like it's embedded in an article naturally.\n\n## What I'm having to do in the meantime\n\nHaving to use some JS hackery to resize the iframe after-the-fact. This works for now since it's same-domain:\n\n```html\n<iframe id=\"myIframe\" src=\"your-content.html\" onload=\"resizeIframe(this)\" style=\"width: 100%; border: none;\"></iframe>\n\n<script>\nfunction resizeIframe(iframe) {\n  // Reset height first to handle content shrinking\n  iframe.style.height = \"\"; \n  // Set new height based on the internal content's height\n  iframe.style.height = iframe.contentWindow.document.body.scrollHeight + 'px';\n}\n</script>\n```\n\nBut won't work once we move the iframe `src`'s to an `assets` domain later.",
+          "parsedGoal": "I help maintain a project called \"Playful Programming\", a dev-ed non-profit. We have a blog / CMS platform that we want to enable people to leave embeddable interactive examples to. Think \"A button that demos A11Y differences, encouraging users to try things with their screen-reader\" inside of an article that should look/feel like it's embedded in an article naturally.",
+          "parsedWorkaround": "Having to use some JS hackery to resize the iframe after-the-fact. This works for now since it's same-domain: code sample But won't work once we move the iframe src's to an assets domain later.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABarqSQg",
+          "author": "ahmadalfy",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/914#issuecomment-6085579330",
+          "createdAt": "2026-10-09T17:07:09Z",
+          "body": "@hatemhosny I think [Livecodes](https://github.com/live-codes/livecodes) would benefit from this feature.",
+          "positiveReactions": 2,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABbUsG6Q",
+          "author": "botic",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/914#issuecomment-6128600809",
+          "createdAt": "2026-10-12T16:45:03Z",
+          "body": "## What I want to do with this feature\n\nEmbedding an external player for e.g. podcasts requires an iFrame-based rendering with all the known workaround downsides. Or if you have user-generated content and you want to isolate it into an iFrame, e.g. for chart rendering with Apache ECharts. The iFrame is the only easy way, since ECharts is too powerful and relies on sane user-generated content.\n\n## What I'm having to do in the meantime\n\nAs explained earlier:\n\n> Having to use some JS hackery to resize the iframe after-the-fact.\n\nSince isolation of third party content inside an iFrame is the current state of the art (and will be for the foreseeable future), I really want to see the `postMessage()` workaround disappear.",
+          "parsedGoal": "Embedding an external player for e.g. podcasts requires an iFrame-based rendering with all the known workaround downsides. Or if you have user-generated content and you want to isolate it into an iFrame, e.g. for chart rendering with Apache ECharts. The iFrame is the only easy way, since ECharts is too powerful and relies on sane user-generated content.",
+          "parsedWorkaround": "As explained earlier: Having to use some JS hackery to resize the iframe after-the-fact. Since isolation of third party content inside an iFrame is the current state of the art (and will be for the foreseeable future), I really want to see the postMessage() workaround disappear.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "Embedding an external player for e.g. podcasts requires an iFrame-based rendering with all the known workaround downsides. Or if you have user-generated content and you want to is…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
+        },
+        {
+          "date": "2026-09-19",
+          "votes": 12,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 41.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20.6
+          }
+        },
+        {
+          "date": "2026-10-06",
+          "votes": 21,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 49.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 24.9
+          }
+        },
+        {
+          "date": "2026-10-09",
+          "votes": 26,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.5
+          }
+        },
+        {
+          "date": "2026-10-12",
+          "votes": 53,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 64.2,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 39
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-12T16:45:03Z"
+    },
+    {
       "id": "filter-function",
       "slug": "filter-function",
       "title": "filter()",
@@ -3502,177 +3885,6 @@
         }
       ],
       "lastActivityAt": "2026-09-08T16:07:56Z"
-    },
-    {
-      "id": "frame-sizing",
-      "slug": "frame-sizing",
-      "title": "Responsive iframes",
-      "summary": "The frame-sizing CSS property sets the size of an <iframe> element to that of it contents, to avoid scrolling in the iframe. Embedded documents allow this with the <meta name=\"responsive-embedded-sizing\"> element and request resizing in the embedding page by calling window.requestResize().",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 914,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/914"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/frame-sizing/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 51,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 63.6,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 38.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.37,
-        "rationale": "1 distinct qualified author; 51 issue votes; 33% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 39,
-        "votes30d": 48,
-        "score7d": 18.1,
-        "score30d": 27.6
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABVhv4Hg",
-          "author": "crutchcorn",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/914#issuecomment-5739640862",
-          "createdAt": "2026-09-19T05:24:54Z",
-          "body": "## What I want to do with this feature\n\nI help maintain a project called \"Playful Programming\", a dev-ed non-profit. We have a blog / CMS platform that we want to enable people to leave embeddable interactive examples to. Think \"A button that demos A11Y differences, encouraging users to try things with their screen-reader\" inside of an article that should look/feel like it's embedded in an article naturally.\n\n## What I'm having to do in the meantime\n\nHaving to use some JS hackery to resize the iframe after-the-fact. This works for now since it's same-domain:\n\n```html\n<iframe id=\"myIframe\" src=\"your-content.html\" onload=\"resizeIframe(this)\" style=\"width: 100%; border: none;\"></iframe>\n\n<script>\nfunction resizeIframe(iframe) {\n  // Reset height first to handle content shrinking\n  iframe.style.height = \"\"; \n  // Set new height based on the internal content's height\n  iframe.style.height = iframe.contentWindow.document.body.scrollHeight + 'px';\n}\n</script>\n```\n\nBut won't work once we move the iframe `src`'s to an `assets` domain later.",
-          "parsedGoal": "I help maintain a project called \"Playful Programming\", a dev-ed non-profit. We have a blog / CMS platform that we want to enable people to leave embeddable interactive examples to. Think \"A button that demos A11Y differences, encouraging users to try things with their screen-reader\" inside of an article that should look/feel like it's embedded in an article naturally.",
-          "parsedWorkaround": "Having to use some JS hackery to resize the iframe after-the-fact. This works for now since it's same-domain: code sample But won't work once we move the iframe src's to an assets domain later.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABarqSQg",
-          "author": "ahmadalfy",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/914#issuecomment-6085579330",
-          "createdAt": "2026-10-09T17:07:09Z",
-          "body": "@hatemhosny I think [Livecodes](https://github.com/live-codes/livecodes) would benefit from this feature.",
-          "positiveReactions": 2,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABbUsG6Q",
-          "author": "botic",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/914#issuecomment-6128600809",
-          "createdAt": "2026-10-12T16:45:03Z",
-          "body": "## What I want to do with this feature\n\nEmbedding an external player for e.g. podcasts requires an iFrame-based rendering with all the known workaround downsides. Or if you have user-generated content and you want to isolate it into an iFrame, e.g. for chart rendering with Apache ECharts. The iFrame is the only easy way, since ECharts is too powerful and relies on sane user-generated content.\n\n## What I'm having to do in the meantime\n\nAs explained earlier:\n\n> Having to use some JS hackery to resize the iframe after-the-fact.\n\nSince isolation of third party content inside an iFrame is the current state of the art (and will be for the foreseeable future), I really want to see the `postMessage()` workaround disappear.",
-          "parsedGoal": "Embedding an external player for e.g. podcasts requires an iFrame-based rendering with all the known workaround downsides. Or if you have user-generated content and you want to isolate it into an iFrame, e.g. for chart rendering with Apache ECharts. The iFrame is the only easy way, since ECharts is too powerful and relies on sane user-generated content.",
-          "parsedWorkaround": "As explained earlier: Having to use some JS hackery to resize the iframe after-the-fact. Since isolation of third party content inside an iFrame is the current state of the art (and will be for the foreseeable future), I really want to see the postMessage() workaround disappear.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "Embedding an external player for e.g. podcasts requires an iFrame-based rendering with all the known workaround downsides. Or if you have user-generated content and you want to is…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        },
-        {
-          "date": "2026-09-19",
-          "votes": 12,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 41.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 20.6
-          }
-        },
-        {
-          "date": "2026-10-06",
-          "votes": 21,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 49.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 24.9
-          }
-        },
-        {
-          "date": "2026-10-09",
-          "votes": 26,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.5
-          }
-        },
-        {
-          "date": "2026-10-12",
-          "votes": 51,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 63.6,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 38.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-12T16:45:03Z"
     },
     {
       "id": "sanitizer",
@@ -3952,27 +4164,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 110,
+      "votes": 112,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 75.8,
+        "voteDemand": 76,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 37.9
+        "composite": 38
       },
       "confidence": {
         "level": "low",
         "score": 0.3,
-        "rationale": "0 distinct qualified authors; 110 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 112 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 33,
-        "votes30d": 33,
-        "score7d": 2.9,
-        "score30d": 2.9
+        "votes7d": 35,
+        "votes30d": 35,
+        "score7d": 3,
+        "score30d": 3
       },
       "comments": [
         {
@@ -4027,149 +4239,20 @@
         },
         {
           "date": "2026-11-05",
-          "votes": 110,
+          "votes": 112,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 75.8,
+            "voteDemand": 76,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 37.9
+            "composite": 38
           }
         }
       ],
       "lastActivityAt": "2026-11-05T21:41:28Z"
-    },
-    {
-      "id": "custom-media-queries",
-      "slug": "custom-media-queries",
-      "title": "Custom media queries",
-      "summary": "The @custom-media CSS at-rule names a media query, which you can reuse in multiple @media rules.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 445,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/445"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/custom-media-queries/",
-      "categories": [
-        "Media queries"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 41,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0.08,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 60.1,
-        "useCaseEvidence": 20.9,
-        "workaroundBurden": 0,
-        "composite": 37.4
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.35,
-        "rationale": "1 distinct qualified author; 41 issue votes; 33% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 10,
-        "votes30d": 0,
-        "score7d": 9.5,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABFrw1og",
-          "author": "jklue",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/445#issuecomment-4676400546",
-          "createdAt": "2026-06-11T01:40:15Z",
-          "body": "## What I want to do with this feature\n\nWrite simpler media queries saving time, bandwidth, energy, and complexity.\n\n## What I'm having to do in the meantime\n\nWrite out media queries the old fashioned way, possibly searching-replacing hundreds of values if the team wants to move the break.",
-          "parsedGoal": "Write simpler media queries saving time, bandwidth, energy, and complexity.",
-          "parsedWorkaround": "Write out media queries the old fashioned way, possibly searching-replacing hundreds of values if the team wants to move the break.",
-          "positiveReactions": 3,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time",
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABLYWBKg",
-          "author": "TheJaredWilcurt",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/445#issuecomment-5058691370",
-          "createdAt": "2026-07-23T13:02:30Z",
-          "body": "In Firefox 148+ you can enable support for this feature to start testing it out.\n\n* Go to `about:config`\n* Search for `layout.css.custom-media.enabled`\n* Set to `true`\n\nSuch a great feature, excited for wide adoption.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "layout & design",
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABUtG6Aw",
-          "author": "ramiy",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/445#issuecomment-5684443651",
-          "createdAt": "2026-09-15T16:57:04Z",
-          "body": "**[Open Props](https://open-props.style/)** v1.6.0 (by Adam Argyle) [implemented this feature](https://github.com/argyleink/open-props/blob/main/src/props.media.css) in September 2023, supporting custom-media over 3 years.\n\nAt Elementor, we [implemented this feature](https://github.com/elementor/hello-theme/pull/659) (May 2026) on our \"Hello Theme\" which is used by **over 3 million websites**. Currently, we only expose all the available `@custom-media`, not using them in `@media` as this feature is not yet supported by browsers.\n\nI'm hoping browsers will adopt this feature soon. This will help us control all the breakpoint using a few simple variables.",
-          "positiveReactions": 2,
-          "classification": "qualified",
-          "themes": [
-            "media"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "Open Props v1.6.0 (by Adam Argyle) implemented this feature in September 2023, supporting custom-media over 3 years. At Elementor, we implemented this feature (May 2026) on our \"H…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 31,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 55.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 27.9
-          }
-        },
-        {
-          "date": "2026-09-15",
-          "votes": 41,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 60.1,
-            "useCaseEvidence": 20.9,
-            "workaroundBurden": 0,
-            "composite": 37.4
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-15T16:57:05Z"
     },
     {
       "id": "fullscreen",
@@ -4300,67 +4383,6 @@
       "lastActivityAt": "2026-08-14T14:46:01Z"
     },
     {
-      "id": "popover-hint",
-      "slug": "popover-hint",
-      "title": "popover=\"hint\"",
-      "summary": "The popover=\"hint\" global HTML attribute creates a popover that is subordinate to popovers with a popover=\"auto\" attribute. You can use this to create tooltips that don't dismiss auto popovers.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 274,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/274"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/popover-hint/",
-      "categories": [
-        "HTML"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 97,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 73.8,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 36.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.3,
-        "rationale": "0 distinct qualified authors; 97 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 97,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 73.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 36.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:58Z"
-    },
-    {
       "id": "random-function",
       "slug": "random-function",
       "title": "random()",
@@ -4382,27 +4404,27 @@
         "edge",
         "firefox"
       ],
-      "votes": 40,
+      "votes": 41,
       "qualifiedAuthors": 1,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 59.7,
+        "voteDemand": 60.1,
         "useCaseEvidence": 19.8,
         "workaroundBurden": 0,
-        "composite": 36.8
+        "composite": 37
       },
       "confidence": {
         "level": "low",
         "score": 0.33,
-        "rationale": "1 distinct qualified author; 40 issue votes; 25% of reviewed comments qualified."
+        "rationale": "1 distinct qualified author; 41 issue votes; 25% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 13,
-        "votes30d": 14,
-        "score7d": 3.1,
-        "score30d": 10.3
+        "votes7d": 14,
+        "votes30d": 15,
+        "score7d": 3.3,
+        "score30d": 10.5
       },
       "comments": [
         {
@@ -4560,16 +4582,16 @@
         },
         {
           "date": "2026-12-01",
-          "votes": 40,
+          "votes": 41,
           "qualifiedAuthors": 1,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 59.7,
+            "voteDemand": 60.1,
             "useCaseEvidence": 19.8,
             "workaroundBurden": 0,
-            "composite": 36.8
+            "composite": 37
           }
         }
       ],
@@ -4598,27 +4620,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 94,
+      "votes": 97,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 73.3,
+        "voteDemand": 73.8,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 36.6
+        "composite": 36.9
       },
       "confidence": {
         "level": "low",
         "score": 0.3,
-        "rationale": "0 distinct qualified authors; 94 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 97 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 42,
-        "votes30d": 42,
-        "score7d": 4.7,
-        "score30d": 4.7
+        "votes7d": 45,
+        "votes30d": 45,
+        "score7d": 5,
+        "score30d": 5
       },
       "comments": [
         {
@@ -4658,20 +4680,81 @@
         },
         {
           "date": "2026-10-20",
-          "votes": 94,
+          "votes": 97,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 73.3,
+            "voteDemand": 73.8,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 36.6
+            "composite": 36.9
           }
         }
       ],
       "lastActivityAt": "2026-10-20T17:39:50Z"
+    },
+    {
+      "id": "popover-hint",
+      "slug": "popover-hint",
+      "title": "popover=\"hint\"",
+      "summary": "The popover=\"hint\" global HTML attribute creates a popover that is subordinate to popovers with a popover=\"auto\" attribute. You can use this to create tooltips that don't dismiss auto popovers.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 274,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/274"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/popover-hint/",
+      "categories": [
+        "HTML"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 97,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 73.8,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 36.9
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.3,
+        "rationale": "0 distinct qualified authors; 97 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 97,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 73.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 36.9
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:58Z"
     },
     {
       "id": "layout-instability",
@@ -5052,6 +5135,101 @@
       "lastActivityAt": "2026-09-03T14:35:07Z"
     },
     {
+      "id": "margin-trim",
+      "slug": "margin-trim",
+      "title": "margin-trim",
+      "summary": "The margin-trim CSS property removes the margins of child elements when they meet the edges of the container.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 201,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/201"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/margin-trim/",
+      "categories": [
+        "CSS"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "votes": 80,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 70.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 35.3
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.29,
+        "rationale": "0 distinct qualified authors; 80 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 31,
+        "votes30d": 31,
+        "score7d": 3.8,
+        "score30d": 3.8
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABIWbS-w",
+          "author": "Psychpsyo",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/201#issuecomment-4855354107",
+          "createdAt": "2026-07-01T13:18:34Z",
+          "body": "## What I want to do with this feature\n\nThere is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both `margin-trim`, as well as some workaround. Really hope `margin-trim` gets here soon, so I can remove those workarounds from my code.\nI'm also more than mildly annoyed by the fact that the [margin collapsing quirk](https://github.com/whatwg/html/issues/10296) has to exist, which could've been fixed, had `margin-trim` been a thing 25 years ago. So this property has a special place in my heart :)\n\n## What I'm having to do in the meantime\n```css\n::first-child { margin-block-start: 0; }\n::last-child { margin-block-end: 0; }\n```",
+          "parsedGoal": "There is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both margin-trim, as well as some workaround. Really hope margin-trim gets here soon, so I can remove those workarounds from my code. I'm also more than mildly annoyed by the fact that the margin collapsing quirk has to exist, which could've been fixed, had margin-trim been a thing 25 years ago. So this property has a special place in my heart :)",
+          "parsedWorkaround": "code sample",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "date & time"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 49,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 62.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 31.5
+          }
+        },
+        {
+          "date": "2026-12-08",
+          "votes": 80,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 70.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 35.3
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-08T17:18:56Z"
+    },
+    {
       "id": "scroll-target-group",
       "slug": "scroll-target-group",
       "title": "scroll-target-group",
@@ -5145,101 +5323,6 @@
         }
       ],
       "lastActivityAt": "2026-11-05T11:04:17Z"
-    },
-    {
-      "id": "margin-trim",
-      "slug": "margin-trim",
-      "title": "margin-trim",
-      "summary": "The margin-trim CSS property removes the margins of child elements when they meet the edges of the container.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 201,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/201"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/margin-trim/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 77,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 70.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 35
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.28,
-        "rationale": "0 distinct qualified authors; 77 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 28,
-        "votes30d": 28,
-        "score7d": 3.5,
-        "score30d": 3.5
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABIWbS-w",
-          "author": "Psychpsyo",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/201#issuecomment-4855354107",
-          "createdAt": "2026-07-01T13:18:34Z",
-          "body": "## What I want to do with this feature\n\nThere is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both `margin-trim`, as well as some workaround. Really hope `margin-trim` gets here soon, so I can remove those workarounds from my code.\nI'm also more than mildly annoyed by the fact that the [margin collapsing quirk](https://github.com/whatwg/html/issues/10296) has to exist, which could've been fixed, had `margin-trim` been a thing 25 years ago. So this property has a special place in my heart :)\n\n## What I'm having to do in the meantime\n```css\n::first-child { margin-block-start: 0; }\n::last-child { margin-block-end: 0; }\n```",
-          "parsedGoal": "There is many times where the margins at the top and bottom of the first and last element in some box are annoying and I find myself adding both margin-trim, as well as some workaround. Really hope margin-trim gets here soon, so I can remove those workarounds from my code. I'm also more than mildly annoyed by the fact that the margin collapsing quirk has to exist, which could've been fixed, had margin-trim been a thing 25 years ago. So this property has a special place in my heart :)",
-          "parsedWorkaround": "code sample",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 49,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 62.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 31.5
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 77,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 70.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 35
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-08T17:18:56Z"
     },
     {
       "id": "window-management",
@@ -5471,27 +5554,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 71,
+      "votes": 74,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 68.8,
+        "voteDemand": 69.5,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 34.4
+        "composite": 34.7
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 71 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 74 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 47,
-        "votes30d": 47,
-        "score7d": 8.5,
-        "score30d": 8.5
+        "votes7d": 50,
+        "votes30d": 50,
+        "score7d": 8.8,
+        "score30d": 8.8
       },
       "comments": [],
       "snapshots": [
@@ -5511,16 +5594,16 @@
         },
         {
           "date": "2026-11-05",
-          "votes": 71,
+          "votes": 74,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 68.8,
+            "voteDemand": 69.5,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 34.4
+            "composite": 34.7
           }
         }
       ],
@@ -5547,21 +5630,21 @@
         "firefox",
         "safari"
       ],
-      "votes": 69,
+      "votes": 72,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 68.3,
+        "voteDemand": 69,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 34.2
+        "composite": 34.5
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 69 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 72 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -5573,16 +5656,16 @@
       "snapshots": [
         {
           "date": "2026-09-03",
-          "votes": 69,
+          "votes": 72,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 68.3,
+            "voteDemand": 69,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 34.2
+            "composite": 34.5
           }
         }
       ],
@@ -5670,102 +5753,6 @@
       "lastActivityAt": "2026-08-26T12:10:31Z"
     },
     {
-      "id": "overlay",
-      "slug": "overlay",
-      "title": "overlay",
-      "summary": "The overlay CSS property, used as an allow-discrete CSS transition, prevents a top layer element, such as a popover or a <dialog>, from being removed from the top layer before it has finished animating. You can't set the value of the overlay property; only use it as transition property.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 211,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/211"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overlay/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 27,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 53.6,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 33.7
-      },
-      "confidence": {
-        "level": "medium",
-        "score": 0.46,
-        "rationale": "1 distinct qualified author; 27 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 6,
-        "votes30d": 6,
-        "score7d": 8.8,
-        "score30d": 8.8
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABYZ89tg",
-          "author": "phantomxx29474",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/211#issuecomment-5932793270",
-          "createdAt": "2026-10-01T13:48:27Z",
-          "body": "## What I want to do with this feature\n\nWhile the overlay property is almost useless because developers can't change the open state for dialogs and popovers from their code editors. The property itself combined with animating display none and content-visibility hidden for popovers, dialogs and other popup elements with the @starting-style rule will be useful to developers can use to have a smooth transition within the top layer from the ::backdrop pseudo element.  Thus animating display animating display none and content-visibility hidden for popovers, dialogs and other popup elements will feel incomplete without the overlay property that developers use in transitions.\n\nAll of the browsers have support for the transition-behavior property for discrete animations and the @starting-style rule to apply styles before rendering the page.\n\nChromium Browsers with Safari have full support animating display none and content-visibility hidden for popovers, dialogs and other popup elements, but Firefox does not (though their developers have been working on it and are prototyping it which it can be enable by this flag layout.css.display-animations.enabled \n\nChromium Browsers are the only browsers that support the full set of animating display none and content-visibility hidden with the overlay property for dialogs. As of the moment developers are happy that we can animate display and discrete animations on the web. It would be nice if we can animate the backdrop and top layer over the content of the web. \n\n## What I'm having to do in the meantime\nI will wait for all the browsers, mostly Firefox to finally implement these modern features on the web in the mean time.",
-          "parsedGoal": "While the overlay property is almost useless because developers can't change the open state for dialogs and popovers from their code editors. The property itself combined with animating display none and content-visibility hidden for popovers, dialogs and other popup elements with the @starting-style rule will be useful to developers can use to have a smooth transition within the top layer from the ::backdrop pseudo element. Thus animating display animating display none and content-visibility hidden for popovers, dialogs and other popup elements will feel incomplete without the overlay property that developers use in transitions. All of the browsers have support for the transition-behavior property for discrete animations and the @starting-style rule to apply styles before rendering the page. Chromium Browsers with Safari have full support animating display none and content-visibility hidden for popovers, dialogs and other popup elements, but Firefox does not (though their developers have been working on it and are prototyping it which it can be enable by this flag layout.css.display-animations.enabled Chromium Browsers are the only browsers that support the full set of animating display none and content-visibility hidden with the overlay property for dialogs. As of the moment developers are happy that we can animate display and discrete animations on the web. It would be nice if we can animate the backdrop and top layer over the content of the web.",
-          "parsedWorkaround": "I will wait for all the browsers, mostly Firefox to finally implement these modern features on the web in the mean time.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "performance",
-            "layout & design"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "While the overlay property is almost useless because developers can't change the open state for dialogs and popovers from their code editors. The property itself combined with ani…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 21,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 49.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 24.9
-          }
-        },
-        {
-          "date": "2026-10-01",
-          "votes": 27,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53.6,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 33.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-01T13:48:27Z"
-    },
-    {
       "id": "line-clamp",
       "slug": "line-clamp",
       "title": "line-clamp",
@@ -5788,27 +5775,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 64,
+      "votes": 65,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 67.1,
+        "voteDemand": 67.4,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 33.6
+        "composite": 33.7
       },
       "confidence": {
         "level": "low",
         "score": 0.27,
-        "rationale": "0 distinct qualified authors; 64 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 65 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 2,
-        "score7d": 0,
-        "score30d": 0.3
+        "votes7d": 1,
+        "votes30d": 3,
+        "score7d": 0.1,
+        "score30d": 0.4
       },
       "comments": [
         {
@@ -5937,20 +5924,116 @@
         },
         {
           "date": "2026-12-07",
-          "votes": 64,
+          "votes": 65,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 67.1,
+            "voteDemand": 67.4,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 33.6
+            "composite": 33.7
           }
         }
       ],
       "lastActivityAt": "2026-12-07T22:21:31Z"
+    },
+    {
+      "id": "overlay",
+      "slug": "overlay",
+      "title": "overlay",
+      "summary": "The overlay CSS property, used as an allow-discrete CSS transition, prevents a top layer element, such as a popover or a <dialog>, from being removed from the top layer before it has finished animating. You can't set the value of the overlay property; only use it as transition property.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 211,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/211"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overlay/",
+      "categories": [
+        "CSS"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 27,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 53.6,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 33.7
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.46,
+        "rationale": "1 distinct qualified author; 27 issue votes; 100% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 6,
+        "votes30d": 6,
+        "score7d": 8.8,
+        "score30d": 8.8
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABYZ89tg",
+          "author": "phantomxx29474",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/211#issuecomment-5932793270",
+          "createdAt": "2026-10-01T13:48:27Z",
+          "body": "## What I want to do with this feature\n\nWhile the overlay property is almost useless because developers can't change the open state for dialogs and popovers from their code editors. The property itself combined with animating display none and content-visibility hidden for popovers, dialogs and other popup elements with the @starting-style rule will be useful to developers can use to have a smooth transition within the top layer from the ::backdrop pseudo element.  Thus animating display animating display none and content-visibility hidden for popovers, dialogs and other popup elements will feel incomplete without the overlay property that developers use in transitions.\n\nAll of the browsers have support for the transition-behavior property for discrete animations and the @starting-style rule to apply styles before rendering the page.\n\nChromium Browsers with Safari have full support animating display none and content-visibility hidden for popovers, dialogs and other popup elements, but Firefox does not (though their developers have been working on it and are prototyping it which it can be enable by this flag layout.css.display-animations.enabled \n\nChromium Browsers are the only browsers that support the full set of animating display none and content-visibility hidden with the overlay property for dialogs. As of the moment developers are happy that we can animate display and discrete animations on the web. It would be nice if we can animate the backdrop and top layer over the content of the web. \n\n## What I'm having to do in the meantime\nI will wait for all the browsers, mostly Firefox to finally implement these modern features on the web in the mean time.",
+          "parsedGoal": "While the overlay property is almost useless because developers can't change the open state for dialogs and popovers from their code editors. The property itself combined with animating display none and content-visibility hidden for popovers, dialogs and other popup elements with the @starting-style rule will be useful to developers can use to have a smooth transition within the top layer from the ::backdrop pseudo element. Thus animating display animating display none and content-visibility hidden for popovers, dialogs and other popup elements will feel incomplete without the overlay property that developers use in transitions. All of the browsers have support for the transition-behavior property for discrete animations and the @starting-style rule to apply styles before rendering the page. Chromium Browsers with Safari have full support animating display none and content-visibility hidden for popovers, dialogs and other popup elements, but Firefox does not (though their developers have been working on it and are prototyping it which it can be enable by this flag layout.css.display-animations.enabled Chromium Browsers are the only browsers that support the full set of animating display none and content-visibility hidden with the overlay property for dialogs. As of the moment developers are happy that we can animate display and discrete animations on the web. It would be nice if we can animate the backdrop and top layer over the content of the web.",
+          "parsedWorkaround": "I will wait for all the browsers, mostly Firefox to finally implement these modern features on the web in the mean time.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "performance",
+            "layout & design"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "While the overlay property is almost useless because developers can't change the open state for dialogs and popovers from their code editors. The property itself combined with ani…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 21,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 49.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 24.9
+          }
+        },
+        {
+          "date": "2026-10-01",
+          "votes": 27,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53.6,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 33.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-01T13:48:27Z"
     },
     {
       "id": "interest-invokers",
@@ -6619,6 +6702,96 @@
       "lastActivityAt": "2026-08-14T14:47:17Z"
     },
     {
+      "id": "scroll-markers",
+      "slug": "scroll-markers",
+      "title": "Scroll markers",
+      "summary": "A scroll marker scrolls a container to a scroll target. The ::scroll-marker CSS pseudo-element selects a scroll marker in a ::scroll-marker-group pseudo-element, generated before or after the scroll container. You can use them to navigate and style tables of contents, tab panels, and carousels.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 289,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/289"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-markers/",
+      "categories": [
+        "Scroll markers"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 47,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 62.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 31.1
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.25,
+        "rationale": "0 distinct qualified authors; 47 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 8,
+        "votes30d": 8,
+        "score7d": 1.4,
+        "score30d": 1.4
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 39,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 59.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.7
+          }
+        },
+        {
+          "date": "2026-12-12",
+          "votes": 41,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 60.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 30.1
+          }
+        },
+        {
+          "date": "2026-12-14",
+          "votes": 47,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 62.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 31.1
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-14T10:04:49Z"
+    },
+    {
       "id": "css-modules",
       "slug": "css-modules",
       "title": "CSS import attributes",
@@ -6775,96 +6948,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:04Z"
-    },
-    {
-      "id": "scroll-markers",
-      "slug": "scroll-markers",
-      "title": "Scroll markers",
-      "summary": "A scroll marker scrolls a container to a scroll target. The ::scroll-marker CSS pseudo-element selects a scroll marker in a ::scroll-marker-group pseudo-element, generated before or after the scroll container. You can use them to navigate and style tables of contents, tab panels, and carousels.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 289,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/289"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-markers/",
-      "categories": [
-        "Scroll markers"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 45,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 61.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 30.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.25,
-        "rationale": "0 distinct qualified authors; 45 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 6,
-        "votes30d": 6,
-        "score7d": 1.1,
-        "score30d": 1.1
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 39,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 59.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29.7
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 41,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 60.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 30.1
-          }
-        },
-        {
-          "date": "2026-12-14",
-          "votes": 45,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 61.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 30.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-14T10:04:49Z"
     },
     {
       "id": "beforeinstallprompt",
@@ -7627,6 +7710,101 @@
       "lastActivityAt": "2026-12-03T01:10:34Z"
     },
     {
+      "id": "canvas-html",
+      "slug": "canvas-html",
+      "title": "HTML in canvas",
+      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 569,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
+      "categories": [
+        "HTML elements",
+        "Canvas",
+        "WebGL",
+        "WebGPU"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 38,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.9,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29.5
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.24,
+        "rationale": "0 distinct qualified authors; 38 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 20,
+        "votes30d": 20,
+        "score7d": 5.8,
+        "score30d": 5.8
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 38,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.5
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:56Z"
+    },
+    {
       "id": "share",
       "slug": "share",
       "title": "navigator.share()",
@@ -7859,101 +8037,6 @@
       "lastActivityAt": "2026-11-01T05:22:39Z"
     },
     {
-      "id": "canvas-html",
-      "slug": "canvas-html",
-      "title": "HTML in canvas",
-      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 569,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
-      "categories": [
-        "HTML elements",
-        "Canvas",
-        "WebGL",
-        "WebGPU"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 37,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 58.5,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 29.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.24,
-        "rationale": "0 distinct qualified authors; 37 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 19,
-        "votes30d": 19,
-        "score7d": 5.6,
-        "score30d": 5.6
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-05",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 37,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 58.5,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:56Z"
-    },
-    {
       "id": "link-parameters",
       "slug": "link-parameters",
       "title": "Link parameters",
@@ -8091,6 +8174,65 @@
         }
       ],
       "lastActivityAt": "2026-10-06T18:52:29Z"
+    },
+    {
+      "id": "scroll-triggered-animations",
+      "slug": "scroll-triggered-animations",
+      "title": "Scroll-triggered animations",
+      "summary": "Developer demand and implementation evidence for Scroll Triggered Animations.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 961,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/961"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-triggered-animations/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 37,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.5,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29.3
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.24,
+        "rationale": "0 distinct qualified authors; 37 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-11-02",
+          "votes": 37,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.5,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.3
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-02T13:41:31Z"
     },
     {
       "id": "show-picker-input",
@@ -8542,6 +8684,67 @@
       "lastActivityAt": "2026-11-24T10:09:49Z"
     },
     {
+      "id": "overscroll-behavior",
+      "slug": "overscroll-behavior",
+      "title": "overscroll-behavior",
+      "summary": "The overscroll-behavior CSS property disables default scrolling behaviors when the edges of a scrolling area are reached.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 567,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/567"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overscroll-behavior/",
+      "categories": [
+        "Scrolling"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 35,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 57.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 28.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 35 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 35,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 57.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 28.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:37Z"
+    },
+    {
       "id": "scroll-buttons",
       "slug": "scroll-buttons",
       "title": "::scroll-button",
@@ -8620,23 +8823,26 @@
       "lastActivityAt": "2026-09-18T16:17:43Z"
     },
     {
-      "id": "scroll-triggered-animations",
-      "slug": "scroll-triggered-animations",
-      "title": "Scroll-triggered animations",
-      "summary": "Developer demand and implementation evidence for Scroll Triggered Animations.",
-      "summaryKind": "editorial",
+      "id": "template-for",
+      "slug": "template-for",
+      "title": "<template for>",
+      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
+      "summaryKind": "source",
       "issue": {
         "owner": "web-platform-dx",
         "repo": "developer-signals",
-        "number": 961,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/961"
+        "number": 908,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
       },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-triggered-animations/",
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
       "categories": [
         "Other"
       ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
       "votes": 35,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
@@ -8662,7 +8868,7 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-02",
+          "date": "2026-09-05",
           "votes": 35,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -8676,7 +8882,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-11-02T13:41:31Z"
+      "lastActivityAt": "2026-09-05T09:30:22Z"
     },
     {
       "id": "text-fit",
@@ -8753,129 +8959,6 @@
         }
       ],
       "lastActivityAt": "2026-09-18T10:06:28Z"
-    },
-    {
-      "id": "overscroll-behavior",
-      "slug": "overscroll-behavior",
-      "title": "overscroll-behavior",
-      "summary": "The overscroll-behavior CSS property disables default scrolling behaviors when the edges of a scrolling area are reached.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 567,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/567"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overscroll-behavior/",
-      "categories": [
-        "Scrolling"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 33,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 56.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.4
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 33 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 33,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 56.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.4
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:37Z"
-    },
-    {
-      "id": "template-for",
-      "slug": "template-for",
-      "title": "<template for>",
-      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 908,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 33,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 56.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.4
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 33 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-05",
-          "votes": 33,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 56.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.4
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-05T09:30:22Z"
     },
     {
       "id": "accent-color",
@@ -9209,27 +9292,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 29,
+      "votes": 30,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 54.7,
+        "voteDemand": 55.2,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 27.4
+        "composite": 27.6
       },
       "confidence": {
         "level": "low",
         "score": 0.22,
-        "rationale": "0 distinct qualified authors; 29 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 30 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 12,
-        "votes30d": 12,
-        "score7d": 4.2,
-        "score30d": 4.2
+        "votes7d": 13,
+        "votes30d": 13,
+        "score7d": 4.4,
+        "score30d": 4.4
       },
       "comments": [],
       "snapshots": [
@@ -9249,16 +9332,16 @@
         },
         {
           "date": "2026-10-06",
-          "votes": 29,
+          "votes": 30,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 54.7,
+            "voteDemand": 55.2,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 27.4
+            "composite": 27.6
           }
         }
       ],
@@ -9376,6 +9459,96 @@
         }
       ],
       "lastActivityAt": "2026-09-30T21:01:27Z"
+    },
+    {
+      "id": "anchor-positioning-transforms",
+      "slug": "anchor-positioning-transforms",
+      "title": "Anchor positioning transforms",
+      "summary": "Anchor positioned elements take CSS transforms on their anchor elements into account.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 860,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/860"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/anchor-positioning-transforms/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 28,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 54.2,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 27.1
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.22,
+        "rationale": "0 distinct qualified authors; 28 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 23,
+        "votes30d": 24,
+        "score7d": 12.7,
+        "score30d": 14.2
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 4,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 25.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 12.9
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        },
+        {
+          "date": "2026-10-06",
+          "votes": 28,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 54.2,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.1
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-06T08:19:58Z"
     },
     {
       "id": "marker",
@@ -9716,6 +9889,68 @@
       "lastActivityAt": "2026-08-14T14:45:23Z"
     },
     {
+      "id": "view-transitions-element-scoped",
+      "slug": "view-transitions-element-scoped",
+      "title": "Element-scoped view transitions",
+      "summary": "The startViewTransition() method of an Element object starts a view transition that affects only that element's DOM tree. You can use this to run separate elements' transitions concurrently.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 496,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/496"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/view-transitions-element-scoped/",
+      "categories": [
+        "View transitions"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 27,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 53.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 26.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.22,
+        "rationale": "0 distinct qualified authors; 27 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 27,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:46Z"
+    },
+    {
       "id": "hanging-punctuation",
       "slug": "hanging-punctuation",
       "title": "Hanging punctuation",
@@ -9866,6 +10101,68 @@
         }
       ],
       "lastActivityAt": "2026-12-14T08:48:39Z"
+    },
+    {
+      "id": "meta-text-scale",
+      "slug": "meta-text-scale",
+      "title": "<meta name=\"text-scale\">",
+      "summary": "The <meta name=\"text-scale\" content=\"scale\" /> HTML element allows the browser's initial font size to be affected by the operating system text scale settings. The <meta name=\"text-scale\" content=\"legacy\" /> element is the default behavior that respects only browser font-size settings.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 517,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/517"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/meta-text-scale/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 26,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 53,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 26.5
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.21,
+        "rationale": "0 distinct qualified authors; 26 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 26,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.5
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:49:32Z"
     },
     {
       "id": "scheduler",
@@ -10104,96 +10401,6 @@
       "lastActivityAt": "2026-09-03T14:34:32Z"
     },
     {
-      "id": "anchor-positioning-transforms",
-      "slug": "anchor-positioning-transforms",
-      "title": "Anchor positioning transforms",
-      "summary": "Anchor positioned elements take CSS transforms on their anchor elements into account.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 860,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/860"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/anchor-positioning-transforms/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 25,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 52.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 26.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 25 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 20,
-        "votes30d": 21,
-        "score7d": 11.8,
-        "score30d": 13.3
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 4,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 25.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 12.9
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 5,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 28.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 14.4
-          }
-        },
-        {
-          "date": "2026-10-06",
-          "votes": 25,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 52.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-06T08:19:58Z"
-    },
-    {
       "id": "badging",
       "slug": "badging",
       "title": "Badging",
@@ -10270,68 +10477,6 @@
         }
       ],
       "lastActivityAt": "2026-08-25T16:53:32Z"
-    },
-    {
-      "id": "view-transitions-element-scoped",
-      "slug": "view-transitions-element-scoped",
-      "title": "Element-scoped view transitions",
-      "summary": "The startViewTransition() method of an Element object starts a view transition that affects only that element's DOM tree. You can use this to run separate elements' transitions concurrently.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 496,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/496"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/view-transitions-element-scoped/",
-      "categories": [
-        "View transitions"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 25,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 52.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 26.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 25 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 25,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 52.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:46Z"
     },
     {
       "id": "install",
@@ -10457,68 +10602,6 @@
       "lastActivityAt": "2026-12-13T13:02:28Z"
     },
     {
-      "id": "meta-text-scale",
-      "slug": "meta-text-scale",
-      "title": "<meta name=\"text-scale\">",
-      "summary": "The <meta name=\"text-scale\" content=\"scale\" /> HTML element allows the browser's initial font size to be affected by the operating system text scale settings. The <meta name=\"text-scale\" content=\"legacy\" /> element is the default behavior that respects only browser font-size settings.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 517,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/517"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/meta-text-scale/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 24,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 51.8,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 25.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 24 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 24,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 51.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:49:32Z"
-    },
-    {
       "id": "user-select",
       "slug": "user-select",
       "title": "user-select",
@@ -10578,6 +10661,102 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:09:08Z"
+    },
+    {
+      "id": "explicit-resource-management",
+      "slug": "explicit-resource-management",
+      "title": "Explicit resource management",
+      "summary": "The using and await using declarations and the dispose and asyncDispose symbols manage the lifecycle of resources such as file handles and streams. The DisposableStack and AsyncDisposableStack objects can group, dispose, and coordinate dependencies between multiple disposable resources.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 366,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/366"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/explicit-resource-management/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 23,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 51.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 25.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.21,
+        "rationale": "0 distinct qualified authors; 23 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM7Zgypq",
+          "author": "akaltar",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/366#issuecomment-3649251946",
+          "createdAt": "2025-12-13T11:51:09Z",
+          "body": "## What I want to do with this feature\n\nLots of resources on the web end up being stateful, from the DOM itself, to WebAudio components and WebGL components. It'd make managing them much more developer-friendly\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->\nI'm manually managing this in different ways depending on the context, but it's more error-prone, and more diverse across different frameworks and systems. It's hard to always make sure to clean things up, it's very difficult to know what even is stateful. I think this proposal could pave the way to a much more robust web",
+          "parsedGoal": "Lots of resources on the web end up being stateful, from the DOM itself, to WebAudio components and WebGL components. It'd make managing them much more developer-friendly",
+          "parsedWorkaround": "I'm manually managing this in different ways depending on the context, but it's more error-prone, and more diverse across different frameworks and systems. It's hard to always make sure to clean things up, it's very difficult to know what even is stateful. I think this proposal could pave the way to a much more robust web",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "media"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM7g4yIo",
+          "author": "1valdis",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/366#issuecomment-3772981800",
+          "createdAt": "2026-01-20T13:49:13Z",
+          "body": "## What I want to do with this feature\n\nAs part of development for the Satellite.js library, I'm creating a WebAssembly option to propagate orbits of satellites, instead of just pure JS one. For this I make use of unmanaged memory in C++. I expose the results of propagation as views into WASM memory. To use orbit propagation in WASM, user needs to instantiate a class; in its constructor the class allocates unmanaged memory to work with it on hot path later. This memory needs to be `free`d when the user is done. In the future major version of the library, as part of the WASM API, the objects that work with unmanaged memory will use Explicit Resource Management to clean up the unmanaged memory after themselves when they leave the scope, and users will be encouraged to declare such objects with `using`.\n\n## What I'm having to do in the meantime\n\nAs an alternative, I expose the explicit `.dispose()` method that the users will have to call in `try...finally`.",
+          "parsedGoal": "As part of development for the Satellite.js library, I'm creating a WebAssembly option to propagate orbits of satellites, instead of just pure JS one. For this I make use of unmanaged memory in C++. I expose the results of propagation as views into WASM memory. To use orbit propagation in WASM, user needs to instantiate a class; in its constructor the class allocates unmanaged memory to work with it on hot path later. This memory needs to be freed when the user is done. In the future major version of the library, as part of the WASM API, the objects that work with unmanaged memory will use Explicit Resource Management to clean up the unmanaged memory after themselves when they leave the scope, and users will be encouraged to declare such objects with using.",
+          "parsedWorkaround": "As an alternative, I expose the explicit .dispose() method that the users will have to call in try...finally.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 23,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 51.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:48:40Z"
     },
     {
       "id": "mixin",
@@ -10642,102 +10821,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:36:33Z"
-    },
-    {
-      "id": "explicit-resource-management",
-      "slug": "explicit-resource-management",
-      "title": "Explicit resource management",
-      "summary": "The using and await using declarations and the dispose and asyncDispose symbols manage the lifecycle of resources such as file handles and streams. The DisposableStack and AsyncDisposableStack objects can group, dispose, and coordinate dependencies between multiple disposable resources.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 366,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/366"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/explicit-resource-management/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 22,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 50.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 25.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.2,
-        "rationale": "0 distinct qualified authors; 22 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7Zgypq",
-          "author": "akaltar",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/366#issuecomment-3649251946",
-          "createdAt": "2025-12-13T11:51:09Z",
-          "body": "## What I want to do with this feature\n\nLots of resources on the web end up being stateful, from the DOM itself, to WebAudio components and WebGL components. It'd make managing them much more developer-friendly\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->\nI'm manually managing this in different ways depending on the context, but it's more error-prone, and more diverse across different frameworks and systems. It's hard to always make sure to clean things up, it's very difficult to know what even is stateful. I think this proposal could pave the way to a much more robust web",
-          "parsedGoal": "Lots of resources on the web end up being stateful, from the DOM itself, to WebAudio components and WebGL components. It'd make managing them much more developer-friendly",
-          "parsedWorkaround": "I'm manually managing this in different ways depending on the context, but it's more error-prone, and more diverse across different frameworks and systems. It's hard to always make sure to clean things up, it's very difficult to know what even is stateful. I think this proposal could pave the way to a much more robust web",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM7g4yIo",
-          "author": "1valdis",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/366#issuecomment-3772981800",
-          "createdAt": "2026-01-20T13:49:13Z",
-          "body": "## What I want to do with this feature\n\nAs part of development for the Satellite.js library, I'm creating a WebAssembly option to propagate orbits of satellites, instead of just pure JS one. For this I make use of unmanaged memory in C++. I expose the results of propagation as views into WASM memory. To use orbit propagation in WASM, user needs to instantiate a class; in its constructor the class allocates unmanaged memory to work with it on hot path later. This memory needs to be `free`d when the user is done. In the future major version of the library, as part of the WASM API, the objects that work with unmanaged memory will use Explicit Resource Management to clean up the unmanaged memory after themselves when they leave the scope, and users will be encouraged to declare such objects with `using`.\n\n## What I'm having to do in the meantime\n\nAs an alternative, I expose the explicit `.dispose()` method that the users will have to call in `try...finally`.",
-          "parsedGoal": "As part of development for the Satellite.js library, I'm creating a WebAssembly option to propagate orbits of satellites, instead of just pure JS one. For this I make use of unmanaged memory in C++. I expose the results of propagation as views into WASM memory. To use orbit propagation in WASM, user needs to instantiate a class; in its constructor the class allocates unmanaged memory to work with it on hot path later. This memory needs to be freed when the user is done. In the future major version of the library, as part of the WASM API, the objects that work with unmanaged memory will use Explicit Resource Management to clean up the unmanaged memory after themselves when they leave the scope, and users will be encouraged to declare such objects with using.",
-          "parsedWorkaround": "As an alternative, I expose the explicit .dispose() method that the users will have to call in try...finally.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:48:40Z"
     },
     {
       "id": "input-color-alpha",
@@ -10847,20 +10930,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-11",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
         {
           "date": "2026-11-12",
           "votes": 22,
@@ -11280,9 +11349,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:12Z"
+      "lastActivityAt": "2026-12-17T11:57:46Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -12679,6 +12762,93 @@
       "lastActivityAt": "2026-08-14T14:47:03Z"
     },
     {
+      "id": "html-setters",
+      "slug": "html-setters",
+      "title": "HTML setter methods",
+      "summary": "Developer demand and implementation evidence for Html Setters.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 930,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/930"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-setters/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 16,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 45.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 22.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.18,
+        "rationale": "0 distinct qualified authors; 16 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 10,
+        "votes30d": 11,
+        "score7d": 7.1,
+        "score30d": 8.4
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-18",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "votes": 6,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 31.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 15.7
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 16,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 45.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:57Z"
+    },
+    {
       "id": "image-function",
       "slug": "image-function",
       "title": "image()",
@@ -13166,6 +13336,65 @@
       "lastActivityAt": "2026-12-15T13:46:19Z"
     },
     {
+      "id": "navigation-source",
+      "slug": "navigation-source",
+      "title": ":navigation-source",
+      "summary": "Developer demand and implementation evidence for Navigation Source.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 973,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/973"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/navigation-source/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 15,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 44.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 22.3
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.18,
+        "rationale": "0 distinct qualified authors; 15 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-11-16",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:51Z"
+    },
+    {
       "id": "text-modules",
       "slug": "text-modules",
       "title": "Text import attributes",
@@ -13211,20 +13440,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-11",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
         {
           "date": "2026-11-12",
           "votes": 15,
@@ -13644,9 +13859,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:15Z"
+      "lastActivityAt": "2026-12-17T11:57:49Z"
     },
     {
       "id": "virtual-keyboard",
@@ -13772,18 +14001,18 @@
       "lastActivityAt": "2026-08-26T12:09:50Z"
     },
     {
-      "id": "html-setters",
-      "slug": "html-setters",
-      "title": "HTML setter methods",
-      "summary": "Developer demand and implementation evidence for Html Setters.",
+      "id": "css-object-model-csspseudoelement",
+      "slug": "css-object-model-csspseudoelement",
+      "title": "CSSPseudoElement",
+      "summary": "Developer demand and implementation evidence for Css Object Model Csspseudoelement.",
       "summaryKind": "editorial",
       "issue": {
         "owner": "web-platform-dx",
         "repo": "developer-signals",
-        "number": 930,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/930"
+        "number": 951,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/951"
       },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-setters/",
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/css-object-model-csspseudoelement/",
       "categories": [
         "Other"
       ],
@@ -13806,43 +14035,29 @@
         "rationale": "0 distinct qualified authors; 14 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 8,
-        "votes30d": 9,
-        "score7d": 6.1,
-        "score30d": 7.4
+        "votes7d": 4,
+        "votes30d": 4,
+        "score7d": 2.5,
+        "score30d": 2.5
       },
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-09-18",
-          "votes": 5,
+          "date": "2026-10-14",
+          "votes": 10,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 28.8,
+            "voteDemand": 38.6,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 14.4
+            "composite": 19.3
           }
         },
         {
-          "date": "2026-11-02",
-          "votes": 6,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 15.7
-          }
-        },
-        {
-          "date": "2026-11-16",
+          "date": "2026-12-15",
           "votes": 14,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -13856,7 +14071,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-11-16T22:03:57Z"
+      "lastActivityAt": "2026-12-15T09:05:25Z"
     },
     {
       "id": "interactivity",
@@ -14238,65 +14453,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:45:12Z"
-    },
-    {
-      "id": "navigation-source",
-      "slug": "navigation-source",
-      "title": ":navigation-source",
-      "summary": "Developer demand and implementation evidence for Navigation Source.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 973,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/973"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/navigation-source/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 13,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 42.5,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 21.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.17,
-        "rationale": "0 distinct qualified authors; 13 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-16",
-          "votes": 13,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 42.5,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:51Z"
     },
     {
       "id": "scroll-marker-targets",
@@ -14682,18 +14838,18 @@
       "lastActivityAt": "2026-08-26T12:10:07Z"
     },
     {
-      "id": "css-object-model-csspseudoelement",
-      "slug": "css-object-model-csspseudoelement",
-      "title": "CSSPseudoElement",
-      "summary": "Developer demand and implementation evidence for Css Object Model Csspseudoelement.",
+      "id": "column-wrap",
+      "slug": "column-wrap",
+      "title": "column-wrap",
+      "summary": "Developer demand and implementation evidence for Column Wrap.",
       "summaryKind": "editorial",
       "issue": {
         "owner": "web-platform-dx",
         "repo": "developer-signals",
-        "number": 951,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/951"
+        "number": 960,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/960"
       },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/css-object-model-csspseudoelement/",
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/column-wrap/",
       "categories": [
         "Other"
       ],
@@ -14716,29 +14872,15 @@
         "rationale": "0 distinct qualified authors; 12 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 2,
-        "votes30d": 2,
-        "score7d": 1.3,
-        "score30d": 1.3
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
       },
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-10-14",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
-          "date": "2026-12-15",
+          "date": "2026-11-02",
           "votes": 12,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -14752,7 +14894,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:05:25Z"
+      "lastActivityAt": "2026-11-02T13:41:28Z"
     },
     {
       "id": "heading-offset",
@@ -15389,20 +15531,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-10",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-11",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -15821,9 +15949,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:19Z"
+      "lastActivityAt": "2026-12-17T11:57:53Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -16015,18 +16157,18 @@
       "lastActivityAt": "2026-12-15T09:04:37Z"
     },
     {
-      "id": "column-wrap",
-      "slug": "column-wrap",
-      "title": "column-wrap",
-      "summary": "Developer demand and implementation evidence for Column Wrap.",
+      "id": "html-streaming-setters",
+      "slug": "html-streaming-setters",
+      "title": "HTML streaming setters",
+      "summary": "Developer demand and implementation evidence for Html Streaming Setters.",
       "summaryKind": "editorial",
       "issue": {
         "owner": "web-platform-dx",
         "repo": "developer-signals",
-        "number": 960,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/960"
+        "number": 931,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/931"
       },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/column-wrap/",
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-streaming-setters/",
       "categories": [
         "Other"
       ],
@@ -16049,15 +16191,57 @@
         "rationale": "0 distinct qualified authors; 10 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
+        "votes7d": 7,
+        "votes30d": 8,
+        "score7d": 8.2,
+        "score30d": 10.5
       },
       "comments": [],
       "snapshots": [
         {
+          "date": "2026-09-18",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
+        },
+        {
+          "date": "2026-09-26",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
+        },
+        {
           "date": "2026-11-02",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
+        },
+        {
+          "date": "2026-11-24",
           "votes": 10,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -16071,7 +16255,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-11-02T13:41:28Z"
+      "lastActivityAt": "2026-11-24T10:10:03Z"
     },
     {
       "id": "iframe-credentialless",
@@ -16702,107 +16886,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:18Z"
-    },
-    {
-      "id": "html-streaming-setters",
-      "slug": "html-streaming-setters",
-      "title": "HTML streaming setters",
-      "summary": "Developer demand and implementation evidence for Html Streaming Setters.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 931,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/931"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-streaming-setters/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 9,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 37,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 18.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.15,
-        "rationale": "0 distinct qualified authors; 9 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 6,
-        "votes30d": 7,
-        "score7d": 7.4,
-        "score30d": 9.7
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-18",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-09-26",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-24T10:10:03Z"
     },
     {
       "id": "input-date-time-week",
@@ -18115,6 +18198,138 @@
       "lastActivityAt": "2026-08-14T14:45:51Z"
     },
     {
+      "id": "scroll-axis-lock",
+      "slug": "scroll-axis-lock",
+      "title": "scroll-axis-lock",
+      "summary": "Developer demand and implementation evidence for Scroll Axis Lock.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 955,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/955"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-axis-lock/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 8,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 35.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 17.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.14,
+        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 8,
+        "votes30d": 8,
+        "score7d": 17.7,
+        "score30d": 17.7
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-10-14",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "votes": 8,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 35.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 17.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-01T08:11:26Z"
+    },
+    {
+      "id": "supports-named-feature",
+      "slug": "supports-named-feature",
+      "title": "named-feature()",
+      "summary": "Developer demand and implementation evidence for Supports Named Feature.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 943,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/943"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/supports-named-feature/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 8,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 35.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 17.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.14,
+        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-10-06",
+          "votes": 8,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 35.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 17.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-06T08:20:01Z"
+    },
+    {
       "id": "web-otp",
       "slug": "web-otp",
       "title": "WebOTP",
@@ -18727,138 +18942,6 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:09:19Z"
-    },
-    {
-      "id": "scroll-axis-lock",
-      "slug": "scroll-axis-lock",
-      "title": "scroll-axis-lock",
-      "summary": "Developer demand and implementation evidence for Scroll Axis Lock.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 955,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/955"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-axis-lock/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 7,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 16.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 7,
-        "votes30d": 7,
-        "score7d": 16.7,
-        "score30d": 16.7
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-10-14",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-01",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-01T08:11:26Z"
-    },
-    {
-      "id": "supports-named-feature",
-      "slug": "supports-named-feature",
-      "title": "named-feature()",
-      "summary": "Developer demand and implementation evidence for Supports Named Feature.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 943,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/943"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/supports-named-feature/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 7,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 16.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-10-06",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-06T08:20:01Z"
     },
     {
       "id": "text-spacing-trim",
@@ -25235,20 +25318,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-11",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-12",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -25667,9 +25736,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:17Z"
+      "lastActivityAt": "2026-12-17T11:57:51Z"
     },
     {
       "id": "magnetometer",
@@ -28339,20 +28422,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-11",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-12",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28771,9 +28840,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:16Z"
+      "lastActivityAt": "2026-12-17T11:57:50Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -31269,9 +31352,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:18Z"
+      "lastActivityAt": "2026-12-17T11:57:52Z"
     },
     {
       "id": "document-isolation-policy",
@@ -31579,20 +31676,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-11",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
         {
           "date": "2026-11-12",
           "votes": 0,
@@ -32012,9 +32095,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-17",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-16T16:21:14Z"
+      "lastActivityAt": "2026-12-17T11:57:48Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T10:12:26.058Z",
-    "staleAfter": "2026-12-21T10:12:26.058Z",
+    "generatedAt": "2026-12-20T10:16:26.272Z",
+    "staleAfter": "2026-12-22T10:16:26.272Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,28 +10,21 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-19T10:12:26.058Z"
+        "retrievedAt": "2026-12-20T10:16:26.272Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-19T10:12:26.058Z"
+        "retrievedAt": "2026-12-20T10:16:26.272Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-19T10:12:26.058Z"
+        "retrievedAt": "2026-12-20T10:16:26.272Z"
       }
     ],
     "warnings": [
-      "border-shape: feed votes 110 differed from GitHub 111; GitHub value used.",
-      "customizable-select: feed votes 275 differed from GitHub 276; GitHub value used.",
-      "jpegxl: feed votes 540 differed from GitHub 541; GitHub value used.",
-      "path-shape: feed votes 5 differed from GitHub 6; GitHub value used.",
-      "pointer-lock: feed votes 6 differed from GitHub 7; GitHub value used.",
-      "random-function: feed votes 41 differed from GitHub 42; GitHub value used.",
-      "supports-named-feature: feed votes 8 differed from GitHub 9; GitHub value used.",
-      "webcodecs: feed votes 13 differed from GitHub 14; GitHub value used."
+      "khr-parallel-shader-compile: feed votes 1 differed from GitHub 2; GitHub value used."
     ]
   },
   "features": [
@@ -1071,20 +1064,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-13",
-          "votes": 283,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
-        {
           "date": "2026-11-14",
           "votes": 283,
           "qualifiedAuthors": 3,
@@ -1503,9 +1482,23 @@
             "workaroundBurden": 23.5,
             "composite": 63.3
           }
+        },
+        {
+          "date": "2026-12-19",
+          "votes": 294,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91.5,
+            "useCaseEvidence": 40.2,
+            "workaroundBurden": 23.5,
+            "composite": 63.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-18T14:20:57Z"
+      "lastActivityAt": "2026-12-19T11:05:37Z"
     },
     {
       "id": "grid-lanes",
@@ -10907,20 +10900,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-13",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-14",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -11339,9 +11318,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-19",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-18T14:20:56Z"
+      "lastActivityAt": "2026-12-19T11:05:36Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13417,20 +13410,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-13",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
           "date": "2026-11-14",
           "votes": 15,
           "qualifiedAuthors": 0,
@@ -13849,9 +13828,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-19",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-18T14:20:59Z"
+      "lastActivityAt": "2026-12-19T11:05:39Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15507,20 +15500,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-12",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-13",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -15939,9 +15918,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-19",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-18T14:21:03Z"
+      "lastActivityAt": "2026-12-19T11:05:43Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -25294,20 +25287,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-13",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-14",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -25726,9 +25705,84 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-19",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-18T14:21:01Z"
+      "lastActivityAt": "2026-12-19T11:05:41Z"
+    },
+    {
+      "id": "khr-parallel-shader-compile",
+      "slug": "khr-parallel-shader-compile",
+      "title": "KHR_parallel_shader_compile WebGL extension",
+      "summary": "The KHR_parallel_shader_compile extension for WebGL 1.0 and 2.0 contexts checks the status of shader compilation without blocking the runtime.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 104,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/104"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/khr-parallel-shader-compile/",
+      "categories": [
+        "WebGL extensions"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox"
+      ],
+      "votes": 2,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 17.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 8.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.07,
+        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-26T12:09:33Z"
     },
     {
       "id": "magnetometer",
@@ -28398,20 +28452,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-13",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-14",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28830,56 +28870,9 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
-        }
-      ],
-      "lastActivityAt": "2026-12-18T14:21:00Z"
-    },
-    {
-      "id": "khr-parallel-shader-compile",
-      "slug": "khr-parallel-shader-compile",
-      "title": "KHR_parallel_shader_compile WebGL extension",
-      "summary": "The KHR_parallel_shader_compile extension for WebGL 1.0 and 2.0 contexts checks the status of shader compilation without blocking the runtime.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 104,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/104"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/khr-parallel-shader-compile/",
-      "categories": [
-        "WebGL extensions"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 1,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 11.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 5.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.05,
-        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
+        },
         {
-          "date": "2026-08-26",
+          "date": "2026-12-19",
           "votes": 1,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -28893,7 +28886,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-08-26T12:09:33Z"
+      "lastActivityAt": "2026-12-19T11:05:40Z"
     },
     {
       "id": "link-to",
@@ -31356,9 +31349,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-19",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-18T14:21:02Z"
+      "lastActivityAt": "2026-12-19T11:05:42Z"
     },
     {
       "id": "document-isolation-policy",
@@ -31666,20 +31673,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-13",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
         {
           "date": "2026-11-14",
           "votes": 0,
@@ -32099,9 +32092,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-19",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-18T14:20:58Z"
+      "lastActivityAt": "2026-12-19T11:05:38Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",

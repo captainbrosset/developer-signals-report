@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T10:16:26.272Z",
-    "staleAfter": "2026-12-22T10:16:26.272Z",
+    "generatedAt": "2026-12-21T12:06:36.864Z",
+    "staleAfter": "2026-12-23T12:06:36.864Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,21 +10,24 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-20T10:16:26.272Z"
+        "retrievedAt": "2026-12-21T12:06:36.864Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-20T10:16:26.272Z"
+        "retrievedAt": "2026-12-21T12:06:36.864Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-20T10:16:26.272Z"
+        "retrievedAt": "2026-12-21T12:06:36.864Z"
       }
     ],
     "warnings": [
-      "khr-parallel-shader-compile: feed votes 1 differed from GitHub 2; GitHub value used."
+      "canvas-html: feed votes 38 differed from GitHub 39; GitHub value used.",
+      "digital-credentials: feed votes 1 differed from GitHub 2; GitHub value used.",
+      "loading-lazy-media: feed votes 55 differed from GitHub 56; GitHub value used.",
+      "long-animation-frames: feed votes 5 differed from GitHub 6; GitHub value used."
     ]
   },
   "features": [
@@ -871,9 +874,9 @@
       },
       "trend": {
         "votes7d": 5,
-        "votes30d": 11,
+        "votes30d": 10,
         "score7d": 0.2,
-        "score30d": 0.5
+        "score30d": 0.4
       },
       "comments": [
         {
@@ -1063,20 +1066,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-11-14",
-          "votes": 283,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
         {
           "date": "2026-11-15",
           "votes": 283,
@@ -1496,9 +1485,23 @@
             "workaroundBurden": 23.5,
             "composite": 63.3
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 294,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91.5,
+            "useCaseEvidence": 40.2,
+            "workaroundBurden": 23.5,
+            "composite": 63.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:37Z"
+      "lastActivityAt": "2026-12-20T11:15:25Z"
     },
     {
       "id": "grid-lanes",
@@ -6005,6 +6008,114 @@
       "lastActivityAt": "2026-10-01T13:48:27Z"
     },
     {
+      "id": "loading-lazy-media",
+      "slug": "loading-lazy-media",
+      "title": "Lazy-loading media",
+      "summary": "The loading=\"lazy\" attribute for <video> and <audio> elements defers loading the media resource until the element is near the viewport. This matches the lazy-loading behavior for <img> and <iframe> elements.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 534,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/534"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/loading-lazy-media/",
+      "categories": [
+        "Media elements"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 56,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 65,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 32.5
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.26,
+        "rationale": "0 distinct qualified authors; 56 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 19,
+        "votes30d": 25,
+        "score7d": 3.2,
+        "score30d": 4.6
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABIe5gIw",
+          "author": "robole",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/534#issuecomment-4864237603",
+          "createdAt": "2026-07-02T09:28:45Z",
+          "body": "## What I want to do with this feature\n\nLazy load videos that are not in the initial viewport.\n\n## What I'm having to do in the meantime\n\nUse `preload=\"none\"` when you want to allow an user to initiate playback. It is blank if you unless you provide an image in the `poster` attribute. Manually creating an image for the poster is cumbersome.\n\n```html\n<!-- do not load video  -->\n<video preload=\"none\" poster=\"img/screen-recording-poster.jpg\" controls>\n  <source src=\"screen-recording.webm\" type=\"video/webm\">\n  <source src=\"screen-recording.mp4\" type=\"video/mp4\">\n</video>\n```",
+          "parsedGoal": "Lazy load videos that are not in the initial viewport.",
+          "parsedWorkaround": "Use preload=\"none\" when you want to allow an user to initiate playback. It is blank if you unless you provide an image in the poster attribute. Manually creating an image for the poster is cumbersome. code sample",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "media"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 31,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 55.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.9
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 37,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.5,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.3
+          }
+        },
+        {
+          "date": "2026-10-03",
+          "votes": 56,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 65,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 32.5
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-03T08:54:25Z"
+    },
+    {
       "id": "interest-invokers",
       "slug": "interest-invokers",
       "title": "Interest invokers",
@@ -6097,114 +6208,6 @@
         }
       ],
       "lastActivityAt": "2026-11-05T21:41:30Z"
-    },
-    {
-      "id": "loading-lazy-media",
-      "slug": "loading-lazy-media",
-      "title": "Lazy-loading media",
-      "summary": "The loading=\"lazy\" attribute for <video> and <audio> elements defers loading the media resource until the element is near the viewport. This matches the lazy-loading behavior for <img> and <iframe> elements.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 534,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/534"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/loading-lazy-media/",
-      "categories": [
-        "Media elements"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 55,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 64.8,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 32.4
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.26,
-        "rationale": "0 distinct qualified authors; 55 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 18,
-        "votes30d": 24,
-        "score7d": 3.1,
-        "score30d": 4.5
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABIe5gIw",
-          "author": "robole",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/534#issuecomment-4864237603",
-          "createdAt": "2026-07-02T09:28:45Z",
-          "body": "## What I want to do with this feature\n\nLazy load videos that are not in the initial viewport.\n\n## What I'm having to do in the meantime\n\nUse `preload=\"none\"` when you want to allow an user to initiate playback. It is blank if you unless you provide an image in the `poster` attribute. Manually creating an image for the poster is cumbersome.\n\n```html\n<!-- do not load video  -->\n<video preload=\"none\" poster=\"img/screen-recording-poster.jpg\" controls>\n  <source src=\"screen-recording.webm\" type=\"video/webm\">\n  <source src=\"screen-recording.mp4\" type=\"video/mp4\">\n</video>\n```",
-          "parsedGoal": "Lazy load videos that are not in the initial viewport.",
-          "parsedWorkaround": "Use preload=\"none\" when you want to allow an user to initiate playback. It is blank if you unless you provide an image in the poster attribute. Manually creating an image for the poster is cumbersome. code sample",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 31,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 55.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 27.9
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 37,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 58.5,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29.3
-          }
-        },
-        {
-          "date": "2026-10-03",
-          "votes": 55,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 64.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 32.4
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-03T08:54:25Z"
     },
     {
       "id": "edit-context",
@@ -7567,6 +7570,101 @@
       "lastActivityAt": "2026-11-02T13:41:18Z"
     },
     {
+      "id": "canvas-html",
+      "slug": "canvas-html",
+      "title": "HTML in canvas",
+      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 569,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
+      "categories": [
+        "HTML elements",
+        "Canvas",
+        "WebGL",
+        "WebGPU"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 39,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 59.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.24,
+        "rationale": "0 distinct qualified authors; 39 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 21,
+        "votes30d": 21,
+        "score7d": 6,
+        "score30d": 6
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 39,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 59.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:56Z"
+    },
+    {
       "id": "periodic-background-sync",
       "slug": "periodic-background-sync",
       "title": "Periodic background sync",
@@ -7677,101 +7775,6 @@
         }
       ],
       "lastActivityAt": "2026-12-03T01:10:34Z"
-    },
-    {
-      "id": "canvas-html",
-      "slug": "canvas-html",
-      "title": "HTML in canvas",
-      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 569,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
-      "categories": [
-        "HTML elements",
-        "Canvas",
-        "WebGL",
-        "WebGPU"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 38,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 58.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 29.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.24,
-        "rationale": "0 distinct qualified authors; 38 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 20,
-        "votes30d": 20,
-        "score7d": 5.8,
-        "score30d": 5.8
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-05",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 38,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 58.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:56Z"
     },
     {
       "id": "share",
@@ -10900,20 +10903,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-14",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-15",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -11332,9 +11321,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:36Z"
+      "lastActivityAt": "2026-12-20T11:15:24Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13410,20 +13413,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-14",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
           "date": "2026-11-15",
           "votes": 15,
           "qualifiedAuthors": 0,
@@ -13842,9 +13831,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:39Z"
+      "lastActivityAt": "2026-12-20T11:15:27Z"
     },
     {
       "id": "virtual-keyboard",
@@ -15500,20 +15503,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-13",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-14",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -15932,9 +15921,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:43Z"
+      "lastActivityAt": "2026-12-20T11:15:31Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -19587,6 +19590,98 @@
       "lastActivityAt": "2026-09-03T14:35:16Z"
     },
     {
+      "id": "long-animation-frames",
+      "slug": "long-animation-frames",
+      "title": "Long animation frames",
+      "summary": "The long-animation-frame performance event type and the PerformanceLongAnimationFrameTiming API provide information about rendering updates that take longer than 50 milliseconds. Also known as LoAFs.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 235,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/235"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/long-animation-frames/",
+      "categories": [
+        "Performance"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 6,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 31.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 15.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.13,
+        "rationale": "0 distinct qualified authors; 6 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 3,
+        "votes30d": 0,
+        "score7d": 4.6,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABKbI53w",
+          "author": "oracleserverdatabase12c-pixel",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/235#issuecomment-4994513375",
+          "createdAt": "2026-07-16T16:58:59Z",
+          "body": "jsisscript",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "minimized",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 6,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 31.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 15.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T16:17:38Z"
+    },
+    {
       "id": "path-shape",
       "slug": "path-shape",
       "title": "path()",
@@ -20463,98 +20558,6 @@
         }
       ],
       "lastActivityAt": "2026-12-15T09:05:00Z"
-    },
-    {
-      "id": "long-animation-frames",
-      "slug": "long-animation-frames",
-      "title": "Long animation frames",
-      "summary": "The long-animation-frame performance event type and the PerformanceLongAnimationFrameTiming API provide information about rendering updates that take longer than 50 milliseconds. Also known as LoAFs.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 235,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/235"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/long-animation-frames/",
-      "categories": [
-        "Performance"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 5,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 28.8,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 14.4
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.12,
-        "rationale": "0 distinct qualified authors; 5 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 2,
-        "votes30d": 0,
-        "score7d": 3.3,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABKbI53w",
-          "author": "oracleserverdatabase12c-pixel",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/235#issuecomment-4994513375",
-          "createdAt": "2026-07-16T16:58:59Z",
-          "body": "jsisscript",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "minimized",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 5,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 28.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 14.4
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T16:17:38Z"
     },
     {
       "id": "manifest-localization",
@@ -25062,6 +25065,67 @@
       "lastActivityAt": "2026-08-14T14:44:56Z"
     },
     {
+      "id": "digital-credentials",
+      "slug": "digital-credentials",
+      "title": "Digital credentials",
+      "summary": "The digital credentials API issues and requests digital credentials, such as driver's licenses or ID cards, with the browser or operating system. Digital credentials extend the navigator.credentials credential management API.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 513,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/513"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/digital-credentials/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox"
+      ],
+      "votes": 2,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 17.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 8.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.07,
+        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:49:08Z"
+    },
+    {
       "id": "federated-credentials",
       "slug": "federated-credentials",
       "title": "Federated credentials",
@@ -25286,20 +25350,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-14",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
         {
           "date": "2026-11-15",
           "votes": 1,
@@ -25719,9 +25769,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:41Z"
+      "lastActivityAt": "2026-12-20T11:15:28Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -27789,67 +27853,6 @@
       "lastActivityAt": "2026-12-08T17:18:54Z"
     },
     {
-      "id": "digital-credentials",
-      "slug": "digital-credentials",
-      "title": "Digital credentials",
-      "summary": "The digital credentials API issues and requests digital credentials, such as driver's licenses or ID cards, with the browser or operating system. Digital credentials extend the navigator.credentials credential management API.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 513,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/513"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/digital-credentials/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 1,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 11.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 5.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.05,
-        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:49:08Z"
-    },
-    {
       "id": "display-state",
       "slug": "display-state",
       "title": "display-state media query",
@@ -28452,20 +28455,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-14",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-15",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28884,9 +28873,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:40Z"
+      "lastActivityAt": "2026-12-20T11:15:27Z"
     },
     {
       "id": "link-to",
@@ -31363,9 +31366,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:42Z"
+      "lastActivityAt": "2026-12-20T11:15:30Z"
     },
     {
       "id": "document-isolation-policy",
@@ -31673,20 +31690,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-14",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
         {
           "date": "2026-11-15",
           "votes": 0,
@@ -32106,9 +32109,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-20",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-19T11:05:38Z"
+      "lastActivityAt": "2026-12-20T11:15:25Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",

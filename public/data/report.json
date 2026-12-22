@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T12:06:36.864Z",
-    "staleAfter": "2026-12-23T12:06:36.864Z",
+    "generatedAt": "2026-12-22T11:52:38.644Z",
+    "staleAfter": "2026-12-24T11:52:38.644Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,24 +10,25 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-21T12:06:36.864Z"
+        "retrievedAt": "2026-12-22T11:52:38.644Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-21T12:06:36.864Z"
+        "retrievedAt": "2026-12-22T11:52:38.644Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-21T12:06:36.864Z"
+        "retrievedAt": "2026-12-22T11:52:38.644Z"
       }
     ],
     "warnings": [
-      "canvas-html: feed votes 38 differed from GitHub 39; GitHub value used.",
-      "digital-credentials: feed votes 1 differed from GitHub 2; GitHub value used.",
-      "loading-lazy-media: feed votes 55 differed from GitHub 56; GitHub value used.",
-      "long-animation-frames: feed votes 5 differed from GitHub 6; GitHub value used."
+      "fedcm: feed votes 49 differed from GitHub 50; GitHub value used.",
+      "flexbox-flex-wrap-balance: feed votes 72 differed from GitHub 73; GitHub value used.",
+      "jpegxl: feed votes 541 differed from GitHub 540; GitHub value used.",
+      "overscroll-behavior: feed votes 35 differed from GitHub 36; GitHub value used.",
+      "scroll-buttons: feed votes 35 differed from GitHub 36; GitHub value used."
     ]
   },
   "features": [
@@ -53,7 +54,7 @@
         "edge",
         "firefox"
       ],
-      "votes": 541,
+      "votes": 540,
       "qualifiedAuthors": 8,
       "reactionBoost": 1,
       "workaroundBurdenRaw": 0,
@@ -66,31 +67,16 @@
       },
       "confidence": {
         "level": "medium",
-        "score": 0.67,
-        "rationale": "8 distinct qualified authors; 541 issue votes; 19% of reviewed comments qualified."
+        "score": 0.68,
+        "rationale": "8 distinct qualified authors; 540 issue votes; 22% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 4,
-        "votes30d": 7,
+        "votes7d": 3,
+        "votes30d": 6,
         "score7d": 1.1,
         "score30d": 2.2
       },
       "comments": [
-        {
-          "id": "IC_kwDOLb9kWM69M4r5",
-          "author": "PELock",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-3174271737",
-          "createdAt": "2025-08-11T11:10:51Z",
-          "body": "Why is it even a question? This is the best possible data format for lossless compressed images.",
-          "positiveReactions": 50,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        },
         {
           "id": "IC_kwDOLb9kWM7V6KhO",
           "author": "jakearchibald",
@@ -156,21 +142,6 @@
           "workaroundSeverity": "none"
         },
         {
-          "id": "IC_kwDOLb9kWM7YQY5Q",
-          "author": "PELock",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-3628174928",
-          "createdAt": "2025-12-08T17:28:15Z",
-          "body": "I'm not sure why [jakearchibald](https://github.com/jakearchibald) talks about lossless compression, when in fact JPEG XL will be used primarily as a lossy codec... Jake, what is your point? Why not focus on the primary function and be glad it offers lossless compression as well?\n\n@jyrkialakuijala, where else has JPEG XL already been adopted?",
-          "positiveReactions": 3,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
           "id": "IC_kwDOLb9kWM7YQuqY",
           "author": "kkthompson",
           "authorAssociation": "NONE",
@@ -196,21 +167,6 @@
           "createdAt": "2025-12-08T21:48:20Z",
           "body": "@PELock please be mindful of https://github.com/web-platform-dx/developer-signals/blob/main/CODE_OF_CONDUCT.md, in particular that this is not a forum for technical debate.",
           "positiveReactions": 4,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM7YUUHo",
-          "author": "PELock",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-3629203944",
-          "createdAt": "2025-12-08T22:09:10Z",
-          "body": "So why nitpick and make the main point of discussion on lossless compression when the primary use of it would be lossy?",
-          "positiveReactions": 1,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -310,24 +266,6 @@
           "workaroundSeverity": "none"
         },
         {
-          "id": "IC_kwDOLb9kWM7Yme3o",
-          "author": "PELock",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-3633966568",
-          "createdAt": "2025-12-09T19:39:57Z",
-          "body": "## What I want to do with this feature\n\n### LSB encoding, there cannot be any data loss in RGBA\n\nI want JPEG XL because it provides loseless compression and its helpful for my [Steganography Online Codec](https://www.pelock.com/products/steganography-online-codec), it's widly used by journalists and in hostile environments (war) to transfer secret messages within images, the problem is its based on LSB coding and I cannot use error correction to store the secret and encrypted content in losssy, output images like JPG because the LSB coding would be damaged & lost. Right now I can only use PNG as the output format file because I can extract the data from LSB bits without any data loss. JPEG XL would provide me with an additional format and output images would take even less space,\n\n### Image optimization plugin for Yii2 framework\n\nI would love to add JPEG XL to my auto-image optimization plugin for Yii2 PHP framework [yii2-imgopt](https://www.yiiframework.com/extension/pelock/yii2-imgopt), currently I can only output WebP and AVIF and AVIF in 90% cases is not even installed within PHP GD library, so the only working option is WebP. JPEG XL would provide a vital alternative for WebP and AVIF with even more options like lossless compression and smaller sizes. Smaller sizes = faster websites.\n\n## What I'm having to do in the meantime\n\nI need to use other lossless formats and PNG is the only sensible option right now.",
-          "parsedGoal": "LSB encoding, there cannot be any data loss in RGBA I want JPEG XL because it provides loseless compression and its helpful for my Steganography Online Codec, it's widly used by journalists and in hostile environments (war) to transfer secret messages within images, the problem is its based on LSB coding and I cannot use error correction to store the secret and encrypted content in losssy, output images like JPG because the LSB coding would be damaged & lost. Right now I can only use PNG as the output format file because I can extract the data from LSB bits without any data loss. JPEG XL would provide me with an additional format and output images would take even less space, Image optimization plugin for Yii2 framework I would love to add JPEG XL to my auto-image optimization plugin for Yii2 PHP framework yii2-imgopt, currently I can only output WebP and AVIF and AVIF in 90% cases is not even installed within PHP GD library, so the only working option is WebP. JPEG XL would provide a vital alternative for WebP and AVIF with even more options like lossless compression and smaller sizes. Smaller sizes = faster websites.",
-          "parsedWorkaround": "I need to use other lossless formats and PNG is the only sensible option right now.",
-          "positiveReactions": 16,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "media",
-            "installed apps"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
           "id": "IC_kwDOLb9kWM7YnA9W",
           "author": "styfle",
           "authorAssociation": "NONE",
@@ -336,7 +274,7 @@
           "body": "## What I want to do with this feature\n\nI work on a web framework, [Next.js](https://nextjs.org), that uses on-demand [image optimization](https://nextjs.org/docs/app/getting-started/images), so encoding speed is important on cache miss.\n\nBy default, we transform all images to WebP which is fast to encode (typically a source image is JPEG or PNG). We also allow transforming to AVIF via opt in config, however this is considerably slower to encode. So much so that we have not enabled AVIF by default. \n\nWe think that JPEG XL might be a nice middle ground to get some of the features of AVIF without the slow encoding speed (although it sounds like [decoding speed might be slower](https://bsky.app/profile/did:plc:vhz2zndxjzsl6mrkaimpmbi4/post/3m76v3x6ai22o) too).\n\n## What I'm having to do in the meantime\n\nStick with WebP or AVIF depending on the use case.",
           "parsedGoal": "I work on a web framework, Next.js, that uses on-demand image optimization, so encoding speed is important on cache miss. By default, we transform all images to WebP which is fast to encode (typically a source image is JPEG or PNG). We also allow transforming to AVIF via opt in config, however this is considerably slower to encode. So much so that we have not enabled AVIF by default. We think that JPEG XL might be a nice middle ground to get some of the features of AVIF without the slow encoding speed (although it sounds like decoding speed might be slower too).",
           "parsedWorkaround": "Stick with WebP or AVIF depending on the use case.",
-          "positiveReactions": 15,
+          "positiveReactions": 14,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -353,7 +291,7 @@
           "body": "## What I want to do with this feature\n\nIn my free time, I work on a small website focused on sharing user-generated content. Users are able to attach screenshots, banner images and icons to their works. As the website is small and paid for out-of-pocket, I want JPEG XL in order to reduce my computation cost for image compression, networking and storage costs for serving and storing the images. \n\n## What I'm having to do in the meantime\n\nCurrently I use WebP which has a significantly lower visual quality at the file sizes I'm targetting, especially considering the content of images (pixel art). Testing with AVIF resulted in extremely long encode times on the hardware I use which made it infeasible for a good user experience.",
           "parsedGoal": "In my free time, I work on a small website focused on sharing user-generated content. Users are able to attach screenshots, banner images and icons to their works. As the website is small and paid for out-of-pocket, I want JPEG XL in order to reduce my computation cost for image compression, networking and storage costs for serving and storing the images.",
           "parsedWorkaround": "Currently I use WebP which has a significantly lower visual quality at the file sizes I'm targetting, especially considering the content of images (pixel art). Testing with AVIF resulted in extremely long encode times on the hardware I use which made it infeasible for a good user experience.",
-          "positiveReactions": 17,
+          "positiveReactions": 16,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -371,7 +309,7 @@
           "body": "## What I want to do with this feature\n\nI want to use JPEG XL on the web to deliver high-dynamic-range (HDR) images and to store and serve high-quality images in a truly lossless way.\nJPEG XL is especially important for workflows that require wide color gamuts, higher bit depths (10-bit / 12-bit), and accurate tone reproduction, which are not well supported by traditional web image formats.\n\n- My use case includes:\n- Preserving HDR content without tone-mapping it down to SDR\n- Archiving and publishing images with lossless compression while keeping file sizes reasonable\n- Avoiding quality loss from repeated re-encoding during editing and delivery\n- Using a single modern image format instead of maintaining multiple fallback formats\n\nFor content creators, photographers, and developers working with HDR displays and modern color pipelines, JPEG XL would significantly improve both image quality and efficiency on the web.\n\n## What I'm having to do in the meantime\n\n\nIn the meantime, I have to rely on formats like PNG, JPEG, or WebP, none of which fully meet these needs:\n\n- PNG is lossless but results in very large file sizes and has no practical HDR support\n- JPEG does not support HDR or modern color requirements and introduces visible compression artifacts\n- WebP has limitations in HDR support and lossless efficiency compared to JPEG XL\n\nAs a result, I either have to downgrade HDR images to SDR, accept unnecessary quality loss, or store separate master files in other formats for archiving. This increases complexity, storage requirements, and processing time, and prevents delivering the best possible image quality to users with capable displays.\n\nNative JPEG XL support in all browsers would remove these compromises and enable modern, future-proof image workflows on the web.\n",
           "parsedGoal": "I want to use JPEG XL on the web to deliver high-dynamic-range (HDR) images and to store and serve high-quality images in a truly lossless way. JPEG XL is especially important for workflows that require wide color gamuts, higher bit depths (10-bit / 12-bit), and accurate tone reproduction, which are not well supported by traditional web image formats. - My use case includes: - Preserving HDR content without tone-mapping it down to SDR - Archiving and publishing images with lossless compression while keeping file sizes reasonable - Avoiding quality loss from repeated re-encoding during editing and delivery - Using a single modern image format instead of maintaining multiple fallback formats For content creators, photographers, and developers working with HDR displays and modern color pipelines, JPEG XL would significantly improve both image quality and efficiency on the web.",
           "parsedWorkaround": "In the meantime, I have to rely on formats like PNG, JPEG, or WebP, none of which fully meet these needs: - PNG is lossless but results in very large file sizes and has no practical HDR support - JPEG does not support HDR or modern color requirements and introduces visible compression artifacts - WebP has limitations in HDR support and lossless efficiency compared to JPEG XL As a result, I either have to downgrade HDR images to SDR, accept unnecessary quality loss, or store separate master files in other formats for archiving. This increases complexity, storage requirements, and processing time, and prevents delivering the best possible image quality to users with capable displays. Native JPEG XL support in all browsers would remove these compromises and enable modern, future-proof image workflows on the web.",
-          "positiveReactions": 16,
+          "positiveReactions": 15,
           "classification": "qualified",
           "themes": [
             "media"
@@ -389,7 +327,7 @@
           "body": "## What I want to do with this feature\n\nI work developing a web-based markdown editor to make TTRPG books(https://homebrewery.naturalcrit.com/), meant for sharing and printing, some of which can get to well over 200 pages, therefore asset size is very important, support in this feature should reduce the overall size of our users documents noticeably.\n\n## What I'm having to do in the meantime\n\nAll users are forced to use other image formats, which are bigger in size.",
           "parsedGoal": "I work developing a web-based markdown editor to make TTRPG books(https://homebrewery.naturalcrit.com/), meant for sharing and printing, some of which can get to well over 200 pages, therefore asset size is very important, support in this feature should reduce the overall size of our users documents noticeably.",
           "parsedWorkaround": "All users are forced to use other image formats, which are bigger in size.",
-          "positiveReactions": 8,
+          "positiveReactions": 7,
           "classification": "qualified",
           "themes": [
             "developer experience"
@@ -422,7 +360,7 @@
           "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-3860413967",
           "createdAt": "2026-02-06T13:20:38Z",
           "body": "> [@jyrkialakuijala](https://github.com/jyrkialakuijala), where else has JPEG XL already been adopted?\n\nThe gentle push for JPEG XL on the web is no longer just a pure web developer request; it is a need arising from broader cross-industry interoperability. When global digital standards, like DICOM, PDF, PDF/A, EPUB, DNG, TWAIN, IIIF, and others converge on JPEG XL, web's lack of native support creates a bottleneck for data exchange.\n\n### The Interoperability Gap\nThe following sectors have already integrated JPEG XL, leaving the web stack as the _missing link_ in their workflows:\n\n**Medical Imaging (DICOM)**: In digital pathology, where preserving fine detail is critical, the medical community is calling for JPEG XL to enable high-fidelity, browser-based telemedicine.\n\n**Professional Photography**: The industry’s heavy hitters -- Adobe (DNG 1.7), Apple (ProRAW), and Samsung (ExpertRAW) -- have transitioned to JPEG XL. For modern flagship smartphones, JPEG XL based formats are now the standard for high-performance raw photography.\n\n**Digital Documents (PDF & EPUB)**: Both the PDF and EPUB standards have adopted JPEG XL to ensure the next generation of digital books and documents offers high-fidelity imagery at low bandwidth.\n\n**Geospatial & Archival (GDAL, COG, TIFF)**: Mapping and archival standards use JPEG XL to handle massive datasets and lossless or high-quality preservation efficiently.\n\n### The Cost of Non-Adoption\nWithout native web support, these industries are forced into lossy conversions when moving content for example between HTML, PDF, and EPUB. This not only degrades image quality but also creates a burden of manual verification to ensure that critical data -- whether a medical scan, cultural heritage scan, or a legal document -- remains intact during the transition.",
-          "positiveReactions": 25,
+          "positiveReactions": 24,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -561,21 +499,6 @@
           "workaroundSeverity": "none"
         },
         {
-          "id": "IC_kwDOLb9kWM8AAAABJX80BQ",
-          "author": "PELock",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-4924060677",
-          "createdAt": "2026-07-09T10:25:30Z",
-          "body": "So you can debate it for ONE YEAR and do nothing, because you're biased?\n\nHey @robnyman @dontcallmedom @tidoust what's the point of this group if you cannot make any progress for an entire year and every supportive voice of JPEG XL is denied by @jakearchibald what are you even doing here?",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "minimized",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
           "id": "IC_kwDOLb9kWM8AAAABJYU6EA",
           "author": "HolgerJeromin",
           "authorAssociation": "NONE",
@@ -615,21 +538,6 @@
           "positiveReactions": 9,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABJePyvQ",
-          "author": "PELock",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/215#issuecomment-4930663101",
-          "createdAt": "2026-07-10T00:04:22Z",
-          "body": "Who is raging? I was just asking why a simple decision needs ONE YEAR of debates and stupid questions. I identify as a black developer, and I don't feel welcome here just because I'm black and I don't share the same ideas and lazy work ethic as yours.\n\nWhy are you racist against minority developers like me? Is that your private revenge after I've exposed your incompetence on JavaScript topics?",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "minimized",
           "themes": [
             "developer experience"
           ],
@@ -821,7 +729,7 @@
         },
         {
           "date": "2026-11-22",
-          "votes": 541,
+          "votes": 540,
           "qualifiedAuthors": 8,
           "reactionBoost": 1,
           "workaroundBurdenRaw": 0,
@@ -1066,20 +974,6 @@
         }
       ],
       "snapshots": [
-        {
-          "date": "2026-11-15",
-          "votes": 283,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
         {
           "date": "2026-11-17",
           "votes": 283,
@@ -1499,9 +1393,23 @@
             "workaroundBurden": 23.5,
             "composite": 63.3
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 294,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 91.5,
+            "useCaseEvidence": 40.2,
+            "workaroundBurden": 23.5,
+            "composite": 63.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:25Z"
+      "lastActivityAt": "2026-12-21T13:38:01Z"
     },
     {
       "id": "grid-lanes",
@@ -1881,7 +1789,7 @@
         "firefox",
         "safari"
       ],
-      "votes": 276,
+      "votes": 277,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.24,
       "workaroundBurdenRaw": 0,
@@ -1895,11 +1803,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.58,
-        "rationale": "2 distinct qualified authors; 276 issue votes; 100% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 277 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 3,
-        "votes30d": 3,
+        "votes7d": 4,
+        "votes30d": 4,
         "score7d": 4.7,
         "score30d": 4.7
       },
@@ -1986,7 +1894,7 @@
         },
         {
           "date": "2026-11-19",
-          "votes": 276,
+          "votes": 277,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.24,
           "workaroundBurdenRaw": 0,
@@ -2468,21 +2376,21 @@
       ],
       "supportState": "limited",
       "missingBrowsers": [],
-      "votes": 56,
+      "votes": 57,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.4,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 65,
+        "voteDemand": 65.3,
         "useCaseEvidence": 42.4,
         "workaroundBurden": 0,
-        "composite": 47.3
+        "composite": 47.5
       },
       "confidence": {
         "level": "medium",
         "score": 0.59,
-        "rationale": "3 distinct qualified authors; 56 issue votes; 100% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 57 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -2549,20 +2457,174 @@
       "snapshots": [
         {
           "date": "2026-08-26",
-          "votes": 56,
+          "votes": 57,
           "qualifiedAuthors": 3,
           "reactionBoost": 0.4,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 65,
+            "voteDemand": 65.3,
             "useCaseEvidence": 42.4,
             "workaroundBurden": 0,
-            "composite": 47.3
+            "composite": 47.5
           }
         }
       ],
       "lastActivityAt": "2026-08-26T12:08:59Z"
+    },
+    {
+      "id": "webgpu",
+      "slug": "webgpu",
+      "title": "WebGPU",
+      "summary": "The navigator.gpu API performs operations such as rendering and computation on dedicated graphics hardware (also known as a Graphics Processing Unit).",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 202,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/202"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webgpu/",
+      "categories": [
+        "WebGPU"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox"
+      ],
+      "votes": 78,
+      "qualifiedAuthors": 2,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 70.3,
+        "useCaseEvidence": 31.4,
+        "workaroundBurden": 0,
+        "composite": 46.1
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.47,
+        "rationale": "2 distinct qualified authors; 78 issue votes; 50% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 4,
+        "score30d": 4
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABIOXhXQ",
+          "author": "slightlyoff",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/202#issuecomment-4846903645",
+          "createdAt": "2026-06-30T18:47:59Z",
+          "body": "The platform status for WebGPU in webstatus.dev, the feature explorer, etc. all seem wrong for Chrome, Edge, and other Chromium-based browsers. IIRC, we shipped WebGPU first, starting with Desktop in 113 (May 2023):\n\nhttps://chromestatus.com/feature/6213121689518080\n\nAnd later to Android in 121 (Jan 2024):\n\nhttps://chromestatus.com/feature/5119617865613312\n\nA drumbeat of follow-up features have continued to launch since, and have wide coverage:\n\nhttps://chromestatus.com/features?q=webgpu\n\nCan we get this entry updated with these fixes?\n\n/cc @captainbrosset @foolip ",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "date & time"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABIUHlPQ",
+          "author": "captainbrosset",
+          "authorAssociation": "CONTRIBUTOR",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/202#issuecomment-4852933949",
+          "createdAt": "2026-07-01T09:48:06Z",
+          "body": "Based on https://web.dev/blog/webgpu-supported-major-browsers, I think this is still partially implemented in Chromium.\n@beaufortfrancois has this changed?\nIf not, we'll need support for partial implementations and notes in web-features to show more fine-grained support data here (and on webstatus.dev, the feature explorer, etc.).\nI left a comment about this in https://github.com/web-platform-dx/web-features/issues/915#issuecomment-4851590415.\n",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "Based on https://web.dev/blog/webgpu-supported-major-browsers, I think this is still partially implemented in Chromium. @beaufortfrancois has this changed? If not, we'll need supp…",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABIUJsEQ",
+          "author": "beaufortfrancois",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/202#issuecomment-4852968465",
+          "createdAt": "2026-07-01T09:51:38Z",
+          "body": "https://web.dev/blog/webgpu-supported-major-browsers LGTM modulo https://developer.chrome.com/blog/new-in-webgpu-144#webgpu_on_linux and https://developer.chrome.com/blog/new-in-webgpu-147-148#webgpu_on_linux_nvidia which shows that Linux support is rolling out on chromium-based browsers.",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAAB2Kk9gw",
+          "author": "IvanRichter",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/202#issuecomment-7929937283",
+          "createdAt": "2026-12-21T23:15:07Z",
+          "body": "## What I want to do with this feature\n\nAt Anriku, we use WebGPU to render volumetric clouds and lightning in real time behind the content on our homepage.\n\n## What I'm having to do in the meantime\n\nWhen WebGPU is unavailable, we leave a static painting in place. The page still works, but we lose the animation.\n\nEven when WebGPU is available, we keep the painting if the visitor prefers reduced motion. We also time the same scene with and without lightning. If either run averages more than 15 ms per frame, we stick with the painting.",
+          "parsedGoal": "At Anriku, we use WebGPU to render volumetric clouds and lightning in real time behind the content on our homepage.",
+          "parsedWorkaround": "When WebGPU is unavailable, we leave a static painting in place. The page still works, but we lose the animation. Even when WebGPU is available, we keep the painting if the visitor prefers reduced motion. We also time the same scene with and without lightning. If either run averages more than 15 ms per frame, we stick with the painting.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "date & time"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "At Anriku, we use WebGPU to render volumetric clouds and lightning in real time behind the content on our homepage.",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 75,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 69.7,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 41.8
+          }
+        },
+        {
+          "date": "2026-11-19",
+          "votes": 78,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 70.3,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 42.1
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 78,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 70.3,
+            "useCaseEvidence": 31.4,
+            "workaroundBurden": 0,
+            "composite": 46.1
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-21T23:15:07Z"
     },
     {
       "id": "if",
@@ -2903,128 +2965,6 @@
         }
       ],
       "lastActivityAt": "2026-09-14T11:59:20Z"
-    },
-    {
-      "id": "webgpu",
-      "slug": "webgpu",
-      "title": "WebGPU",
-      "summary": "The navigator.gpu API performs operations such as rendering and computation on dedicated graphics hardware (also known as a Graphics Processing Unit).",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 202,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/202"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webgpu/",
-      "categories": [
-        "WebGPU"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 78,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 70.3,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 42.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.39,
-        "rationale": "1 distinct qualified author; 78 issue votes; 33% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 3,
-        "votes30d": 3,
-        "score7d": 0.3,
-        "score30d": 0.3
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABIOXhXQ",
-          "author": "slightlyoff",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/202#issuecomment-4846903645",
-          "createdAt": "2026-06-30T18:47:59Z",
-          "body": "The platform status for WebGPU in webstatus.dev, the feature explorer, etc. all seem wrong for Chrome, Edge, and other Chromium-based browsers. IIRC, we shipped WebGPU first, starting with Desktop in 113 (May 2023):\n\nhttps://chromestatus.com/feature/6213121689518080\n\nAnd later to Android in 121 (Jan 2024):\n\nhttps://chromestatus.com/feature/5119617865613312\n\nA drumbeat of follow-up features have continued to launch since, and have wide coverage:\n\nhttps://chromestatus.com/features?q=webgpu\n\nCan we get this entry updated with these fixes?\n\n/cc @captainbrosset @foolip ",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABIUHlPQ",
-          "author": "captainbrosset",
-          "authorAssociation": "CONTRIBUTOR",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/202#issuecomment-4852933949",
-          "createdAt": "2026-07-01T09:48:06Z",
-          "body": "Based on https://web.dev/blog/webgpu-supported-major-browsers, I think this is still partially implemented in Chromium.\n@beaufortfrancois has this changed?\nIf not, we'll need support for partial implementations and notes in web-features to show more fine-grained support data here (and on webstatus.dev, the feature explorer, etc.).\nI left a comment about this in https://github.com/web-platform-dx/web-features/issues/915#issuecomment-4851590415.\n",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "Based on https://web.dev/blog/webgpu-supported-major-browsers, I think this is still partially implemented in Chromium. @beaufortfrancois has this changed? If not, we'll need supp…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABIUJsEQ",
-          "author": "beaufortfrancois",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/202#issuecomment-4852968465",
-          "createdAt": "2026-07-01T09:51:38Z",
-          "body": "https://web.dev/blog/webgpu-supported-major-browsers LGTM modulo https://developer.chrome.com/blog/new-in-webgpu-144#webgpu_on_linux and https://developer.chrome.com/blog/new-in-webgpu-147-148#webgpu_on_linux_nvidia which shows that Linux support is rolling out on chromium-based browsers.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 75,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 69.7,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 41.8
-          }
-        },
-        {
-          "date": "2026-11-19",
-          "votes": 78,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 70.3,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 42.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-19T04:37:36Z"
     },
     {
       "id": "custom-media-queries",
@@ -5602,21 +5542,21 @@
         "firefox",
         "safari"
       ],
-      "votes": 72,
+      "votes": 73,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 69,
+        "voteDemand": 69.2,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 34.5
+        "composite": 34.6
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 72 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 73 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -5628,16 +5568,16 @@
       "snapshots": [
         {
           "date": "2026-09-03",
-          "votes": 72,
+          "votes": 73,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 69,
+            "voteDemand": 69.2,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 34.5
+            "composite": 34.6
           }
         }
       ],
@@ -6516,27 +6456,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 49,
+      "votes": 50,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 62.9,
+        "voteDemand": 63.2,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 31.5
+        "composite": 31.6
       },
       "confidence": {
         "level": "low",
-        "score": 0.25,
-        "rationale": "0 distinct qualified authors; 49 issue votes; 0% of reviewed comments qualified."
+        "score": 0.26,
+        "rationale": "0 distinct qualified authors; 50 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 0.1,
+        "score30d": 0.1
       },
       "comments": [],
       "snapshots": [
@@ -6556,16 +6496,16 @@
         },
         {
           "date": "2026-11-02",
-          "votes": 49,
+          "votes": 50,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 62.9,
+            "voteDemand": 63.2,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 31.5
+            "composite": 31.6
           }
         }
       ],
@@ -7003,6 +6943,102 @@
       "lastActivityAt": "2026-08-26T12:09:34Z"
     },
     {
+      "id": "heading-selectors",
+      "slug": "heading-selectors",
+      "title": "Heading pseudo-classes",
+      "summary": "The :heading and :heading() CSS pseudo-classes match headings of varying levels. The :heading pseudo-class matches any heading (<h1> through <h6>). The :heading() selector matches any of the given levels. For example, :heading(1, 2) matches headings level 1 and 2.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 384,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/384"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/heading-selectors/",
+      "categories": [
+        "Selectors"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 17,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0.08,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 46.5,
+        "useCaseEvidence": 20.9,
+        "workaroundBurden": 0,
+        "composite": 30.6
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.43,
+        "rationale": "1 distinct qualified author; 17 issue votes; 100% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 0.5,
+        "score30d": 0.5
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM7bTcWS",
+          "author": "5e-Cleric",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/384#issuecomment-3679307154",
+          "createdAt": "2025-12-21T19:12:45Z",
+          "body": "This one is quite obvious, but following the formula nonetheless:\n\n## What I want to do with this feature\n\nto change my `:where(h1,h2,h3,h4,h5,h6)` for a simpler `:heading`\n\n\nFrom my currently open CMS editor:\n\n<img width=\"308\" height=\"388\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2470b899-c97e-461c-a8dc-47279b42e51a\" />",
+          "parsedGoal": "to change my :where(h1,h2,h3,h4,h5,h6) for a simpler :heading From my currently open CMS editor: <img width=\"308\" height=\"388\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2470b899-c97e-461c-a8dc-47279b42e51a\" />",
+          "positiveReactions": 2,
+          "classification": "qualified",
+          "themes": [
+            "media"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "to change my :where(h1,h2,h3,h4,h5,h6) for a simpler :heading From my currently open CMS editor: <img width=\"308\" height=\"388\" alt=\"Image\" src=\"https://github.com/user-attachments…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 16,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 45.6,
+            "useCaseEvidence": 20.9,
+            "workaroundBurden": 0,
+            "composite": 30.1
+          }
+        },
+        {
+          "date": "2026-12-15",
+          "votes": 17,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 46.5,
+            "useCaseEvidence": 20.9,
+            "workaroundBurden": 0,
+            "composite": 30.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-15T09:05:32Z"
+    },
+    {
       "id": "move-before",
       "slug": "move-before",
       "title": "moveBefore()",
@@ -7094,102 +7130,6 @@
         }
       ],
       "lastActivityAt": "2026-09-19T15:49:25Z"
-    },
-    {
-      "id": "heading-selectors",
-      "slug": "heading-selectors",
-      "title": "Heading pseudo-classes",
-      "summary": "The :heading and :heading() CSS pseudo-classes match headings of varying levels. The :heading pseudo-class matches any heading (<h1> through <h6>). The :heading() selector matches any of the given levels. For example, :heading(1, 2) matches headings level 1 and 2.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 384,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/384"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/heading-selectors/",
-      "categories": [
-        "Selectors"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 16,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0.08,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 45.6,
-        "useCaseEvidence": 20.9,
-        "workaroundBurden": 0,
-        "composite": 30.1
-      },
-      "confidence": {
-        "level": "medium",
-        "score": 0.43,
-        "rationale": "1 distinct qualified author; 16 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7bTcWS",
-          "author": "5e-Cleric",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/384#issuecomment-3679307154",
-          "createdAt": "2025-12-21T19:12:45Z",
-          "body": "This one is quite obvious, but following the formula nonetheless:\n\n## What I want to do with this feature\n\nto change my `:where(h1,h2,h3,h4,h5,h6)` for a simpler `:heading`\n\n\nFrom my currently open CMS editor:\n\n<img width=\"308\" height=\"388\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2470b899-c97e-461c-a8dc-47279b42e51a\" />",
-          "parsedGoal": "to change my :where(h1,h2,h3,h4,h5,h6) for a simpler :heading From my currently open CMS editor: <img width=\"308\" height=\"388\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2470b899-c97e-461c-a8dc-47279b42e51a\" />",
-          "positiveReactions": 2,
-          "classification": "qualified",
-          "themes": [
-            "media"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "to change my :where(h1,h2,h3,h4,h5,h6) for a simpler :heading From my currently open CMS editor: <img width=\"308\" height=\"388\" alt=\"Image\" src=\"https://github.com/user-attachments…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 16,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 45.6,
-            "useCaseEvidence": 20.9,
-            "workaroundBurden": 0,
-            "composite": 30.1
-          }
-        },
-        {
-          "date": "2026-12-15",
-          "votes": 16,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 45.6,
-            "useCaseEvidence": 20.9,
-            "workaroundBurden": 0,
-            "composite": 30.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-15T09:05:32Z"
     },
     {
       "id": "prefers-reduced-data",
@@ -8505,6 +8445,145 @@
       "lastActivityAt": "2026-09-18T16:17:50Z"
     },
     {
+      "id": "overscroll-behavior",
+      "slug": "overscroll-behavior",
+      "title": "overscroll-behavior",
+      "summary": "The overscroll-behavior CSS property disables default scrolling behaviors when the edges of a scrolling area are reached.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 567,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/567"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overscroll-behavior/",
+      "categories": [
+        "Scrolling"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 36,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 36 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 36,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:37Z"
+    },
+    {
+      "id": "scroll-buttons",
+      "slug": "scroll-buttons",
+      "title": "::scroll-button",
+      "summary": "The ::scroll-button(<dir>) CSS pseudo-element is a focusable button which scrolls its originating scroll container element in the specified direction.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 316,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/316"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-buttons/",
+      "categories": [
+        "Scrolling"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 36,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 36 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 10,
+        "votes30d": 0,
+        "score7d": 2.5,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 26,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.5
+          }
+        },
+        {
+          "date": "2026-09-18",
+          "votes": 36,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-18T16:17:43Z"
+    },
+    {
       "id": "stretch",
       "slug": "stretch",
       "title": "stretch",
@@ -8654,145 +8733,6 @@
         }
       ],
       "lastActivityAt": "2026-11-24T10:09:49Z"
-    },
-    {
-      "id": "overscroll-behavior",
-      "slug": "overscroll-behavior",
-      "title": "overscroll-behavior",
-      "summary": "The overscroll-behavior CSS property disables default scrolling behaviors when the edges of a scrolling area are reached.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 567,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/567"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/overscroll-behavior/",
-      "categories": [
-        "Scrolling"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 35,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 57.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 35 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 35,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 57.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:37Z"
-    },
-    {
-      "id": "scroll-buttons",
-      "slug": "scroll-buttons",
-      "title": "::scroll-button",
-      "summary": "The ::scroll-button(<dir>) CSS pseudo-element is a focusable button which scrolls its originating scroll container element in the specified direction.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 316,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/316"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/scroll-buttons/",
-      "categories": [
-        "Scrolling"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 35,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 57.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 35 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 9,
-        "votes30d": 0,
-        "score7d": 2.3,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 26,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.5
-          }
-        },
-        {
-          "date": "2026-09-18",
-          "votes": 35,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 57.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-18T16:17:43Z"
     },
     {
       "id": "template-for",
@@ -10903,20 +10843,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-15",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-17",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -11335,9 +11261,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:24Z"
+      "lastActivityAt": "2026-12-21T13:38:00Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13413,20 +13353,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-15",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
           "date": "2026-11-17",
           "votes": 15,
           "qualifiedAuthors": 0,
@@ -13845,9 +13771,23 @@
             "workaroundBurden": 0,
             "composite": 22.3
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:27Z"
+      "lastActivityAt": "2026-12-21T13:38:03Z"
     },
     {
       "id": "virtual-keyboard",
@@ -14160,7 +14100,7 @@
           "body": "## What I want to do with this feature\n\nThe most immediate opportunity I can see would be an \"image zoom\" feature.\n\nInitially, being able to hover over an image and have that image zoom in, could be cool!\n\nAnother option would be offering multiple predetermined \"zoom zones\", where clicking an option would zoom the image to that zone.\n\nBoth examples above demonstrated here:\nhttps://codepen.io/aarontgrogg/pen/XJdqwBB\n\nThe *ideal* would be if it could zoom in to the portion of the pic you are hovering over, but that would require at least *some* JS, to track and pass the current x/y to the CSS custom properties... Yes, *some* JS, but certainly less than we use now for the same feature!\n\n## What I'm having to do in the meantime\n\nJS libraries.",
           "parsedGoal": "The most immediate opportunity I can see would be an \"image zoom\" feature. Initially, being able to hover over an image and have that image zoom in, could be cool! Another option would be offering multiple predetermined \"zoom zones\", where clicking an option would zoom the image to that zone. Both examples above demonstrated here: https://codepen.io/aarontgrogg/pen/XJdqwBB The ideal would be if it could zoom in to the portion of the pic you are hovering over, but that would require at least some JS, to track and pass the current x/y to the CSS custom properties... Yes, some JS, but certainly less than we use now for the same feature!",
           "parsedWorkaround": "JS libraries.",
-          "positiveReactions": 2,
+          "positiveReactions": 3,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -15503,20 +15443,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-14",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-15",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -15935,9 +15861,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:31Z"
+      "lastActivityAt": "2026-12-21T13:38:07Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -25351,20 +25291,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-15",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-17",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -25783,9 +25709,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:28Z"
+      "lastActivityAt": "2026-12-21T13:38:05Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -28455,20 +28395,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-15",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
           "date": "2026-11-17",
           "votes": 1,
           "qualifiedAuthors": 0,
@@ -28887,9 +28813,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:27Z"
+      "lastActivityAt": "2026-12-21T13:38:04Z"
     },
     {
       "id": "link-to",
@@ -31380,9 +31320,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:30Z"
+      "lastActivityAt": "2026-12-21T13:38:06Z"
     },
     {
       "id": "document-isolation-policy",
@@ -31690,20 +31644,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-15",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
         {
           "date": "2026-11-17",
           "votes": 0,
@@ -32123,9 +32063,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-21",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-20T11:15:25Z"
+      "lastActivityAt": "2026-12-21T13:38:02Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",

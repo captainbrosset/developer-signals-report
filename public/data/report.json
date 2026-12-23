@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-22T11:52:38.644Z",
-    "staleAfter": "2026-12-24T11:52:38.644Z",
+    "generatedAt": "2026-12-23T11:41:26.165Z",
+    "staleAfter": "2026-12-25T11:41:26.165Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,26 +10,20 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-22T11:52:38.644Z"
+        "retrievedAt": "2026-12-23T11:41:26.165Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-22T11:52:38.644Z"
+        "retrievedAt": "2026-12-23T11:41:26.165Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-22T11:52:38.644Z"
+        "retrievedAt": "2026-12-23T11:41:26.165Z"
       }
     ],
-    "warnings": [
-      "fedcm: feed votes 49 differed from GitHub 50; GitHub value used.",
-      "flexbox-flex-wrap-balance: feed votes 72 differed from GitHub 73; GitHub value used.",
-      "jpegxl: feed votes 541 differed from GitHub 540; GitHub value used.",
-      "overscroll-behavior: feed votes 35 differed from GitHub 36; GitHub value used.",
-      "scroll-buttons: feed votes 35 differed from GitHub 36; GitHub value used."
-    ]
+    "warnings": []
   },
   "features": [
     {
@@ -745,673 +739,6 @@
       "lastActivityAt": "2026-11-22T19:21:32Z"
     },
     {
-      "id": "temporal",
-      "slug": "temporal",
-      "title": "Temporal",
-      "summary": "The Temporal API allows you to work with dates, times, time zones, and durations. It is more powerful than the Date API.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 291,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/291"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/temporal/",
-      "categories": [
-        "JavaScript"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 294,
-      "qualifiedAuthors": 3,
-      "reactionBoost": 0.08,
-      "workaroundBurdenRaw": 1,
-      "workaroundAuthors": 2,
-      "score": {
-        "voteDemand": 91.5,
-        "useCaseEvidence": 40.2,
-        "workaroundBurden": 23.5,
-        "composite": 63.3
-      },
-      "confidence": {
-        "level": "medium",
-        "score": 0.48,
-        "rationale": "3 distinct qualified authors; 294 issue votes; 27% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 5,
-        "votes30d": 10,
-        "score7d": 0.2,
-        "score30d": 0.4
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7ZJ6BL",
-          "author": "PotatoesMaster",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-3643252811",
-          "createdAt": "2025-12-11T18:32:04Z",
-          "body": "## What I want to do with this feature\n\nI want to handle partial date and time data (only time or only day, or dates without timezone).\n\n## What I'm having to do in the meantime\n\nIn the meantime I use JavaScript Date objects to represent such data, but I have to be careful to set the value of unused fields for comparisons to work as expected (forgetting to do so can lead to unexpected problems).",
-          "parsedGoal": "I want to handle partial date and time data (only time or only day, or dates without timezone).",
-          "parsedWorkaround": "In the meantime I use JavaScript Date objects to represent such data, but I have to be careful to set the value of unused fields for comparisons to work as expected (forgetting to do so can lead to unexpected problems).",
-          "positiveReactions": 8,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABE-xv3A",
-          "author": "DNSCond",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-4629229532",
-          "createdAt": "2026-06-05T07:34:01Z",
-          "body": "## What I want to do with this feature\n\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n- show datetimes in different timezones in my app.\n- make a library that makes Temporal.ZonedDateTime feel like Date.\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->\n\nim using a polyfill and some overflow code to achive what i want.",
-          "parsedGoal": "- show datetimes in different timezones in my app. - make a library that makes Temporal.ZonedDateTime feel like Date.",
-          "parsedWorkaround": "im using a polyfill and some overflow code to achive what i want.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "moderate"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABFHEd9Q",
-          "author": "darovic",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-4637924853",
-          "createdAt": "2026-06-06T08:13:27Z",
-          "body": "## What I want to do with this feature\nEasily handle dates, times, months (with years but not dates) in a straightforward manner, without writing string parsers and normaliser functions. The localisation support and timezone handling is an added bonus.\n\n## What I'm having to do in the meantime\nI have to use a polyfill if there's any chance my users use iOS or Safari.",
-          "parsedGoal": "Easily handle dates, times, months (with years but not dates) in a straightforward manner, without writing string parsers and normaliser functions. The localisation support and timezone handling is an added bonus.",
-          "parsedWorkaround": "I have to use a polyfill if there's any chance my users use iOS or Safari.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "moderate"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABOAwpDQ",
-          "author": "anthonymhumphreys",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-5235288333",
-          "createdAt": "2026-08-10T02:39:46Z",
-          "body": "## What I want to do with this feature\n\nLet's see I am using temporal for zdt (ZonedDateTime) and IANA time zone names and time zone support in ways that Date() never could\nI'm using temporal inside an astronomical/celestial app with topographic observer corrections, so strong local time zone support is very much a hard requirement.\n\n## What I'm having to do in the meantime\n\nBTW, this just doesn't work on iOS right now, and I have no intention of backfilling or polyfilling or anything else.",
-          "parsedGoal": "Let's see I am using temporal for zdt (ZonedDateTime) and IANA time zone names and time zone support in ways that Date() never could I'm using temporal inside an astronomical/celestial app with topographic observer corrections, so strong local time zone support is very much a hard requirement.",
-          "parsedWorkaround": "BTW, this just doesn't work on iOS right now, and I have no intention of backfilling or polyfilling or anything else.",
-          "positiveReactions": 1,
-          "classification": "qualified",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "moderate",
-          "generatedSummary": "Let's see I am using temporal for zdt (ZonedDateTime) and IANA time zone names and time zone support in ways that Date() never could I'm using temporal inside an astronomical/cele…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABOQ8yEg",
-          "author": "captainbrosset",
-          "authorAssociation": "CONTRIBUTOR",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-5252264466",
-          "createdAt": "2026-08-11T10:59:56Z",
-          "body": "@anthonymhumphreys I took the liberty to apply the template to your comment. I did not change the content of your comment, I only added the headings from the template. Thank you for your comment.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABUD8qIA",
-          "author": "lowmess",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-5641284128",
-          "createdAt": "2026-09-11T22:20:25Z",
-          "body": "### What I want to do with this feature\n\nI work on an app used by folks across the country with a lot of client-set dates and datetimes. These date(time)s have no need to be timezone-aware, so using Temporal (without introducing a polyfill) will allow us to simplify all of our date handling and remove dependencies.\n\n### Workarounds currently used\n\nUse `date-fns`/`date-fns-tz` for date manipulation and timezone handling (despite formatting all going through `Intl.DateTimeFormat`). We also have our own robust suite of helpers to ensure timezones are displayed consistently regardless of server/client drift.\n\n---\n*Submitted via [Developer Signals](https://developer-signals.rviscomi.workers.dev/features/temporal)*",
-          "parsedGoal": "I work on an app used by folks across the country with a lot of client-set dates and datetimes. These date(time)s have no need to be timezone-aware, so using Temporal (without introducing a polyfill) will allow us to simplify all of our date handling and remove dependencies. Workarounds currently used Use date-fns/date-fns-tz for date manipulation and timezone handling (despite formatting all going through Intl.DateTimeFormat). We also have our own robust suite of helpers to ensure timezones are displayed consistently regardless of server/client drift. --- Submitted via Developer Signals",
-          "positiveReactions": 1,
-          "classification": "qualified",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "moderate",
-          "generatedSummary": "I work on an app used by folks across the country with a lot of client-set dates and datetimes. These date(time)s have no need to be timezone-aware, so using Temporal (without int…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABUnMS8g",
-          "author": "Ugoku",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-5678240498",
-          "createdAt": "2026-09-15T09:56:54Z",
-          "body": "### What I want to do with this feature\n\nI want to use a better API than the Date API, without resorting to 3rd party libraries\n\n### Workarounds currently used\n\nWe currently use the legacy Moment.js library, which is 150 KB in size and no longer maintained.",
-          "parsedGoal": "I want to use a better API than the Date API, without resorting to 3rd party libraries Workarounds currently used We currently use the legacy Moment.js library, which is 150 KB in size and no longer maintained.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABVCEaXQ",
-          "author": "mirojones",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-5706422877",
-          "createdAt": "2026-09-17T00:11:55Z",
-          "body": "## What I want to do with this feature\n\nI want to use `Temporal.Duration` to display the time passed on a video in MM:SS format.\n\n## What I'm having to do in the meantime\n\nI use `Math.floor()` and `/` to convert the `currentTime` to a human-readable format.",
-          "parsedGoal": "I want to use Temporal.Duration to display the time passed on a video in MM:SS format.",
-          "parsedWorkaround": "I use Math.floor() and / to convert the currentTime to a human-readable format.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "date & time",
-            "media"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I want to use Temporal.Duration to display the time passed on a video in MM:SS format.",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABV8dzEw",
-          "author": "anthonymhumphreys",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-5767656211",
-          "createdAt": "2026-09-21T21:18:17Z",
-          "body": "## What I want to do with this feature\n\nconst tmpdzt = Object.freeze(dzt);\n\n## What I'm having to do in the meantime\n\nconst tmpEpochMilliSecs = dzt.epochMilliseconds",
-          "parsedGoal": "const tmpdzt = Object.freeze(dzt);",
-          "parsedWorkaround": "const tmpEpochMilliSecs = dzt.epochMilliseconds",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABYNd1gA",
-          "author": "Cipscis",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-5919700352",
-          "createdAt": "2026-09-30T21:04:36Z",
-          "body": "## What I want to do with this feature\n\nI want to represent dates without time or time zone information attached.\n\n## What I'm having to do in the meantime\n\nI'm using a mix of custom `{ year: number; month: number; day: number; }` objects and `YYYY-mm-dd` strings, and need some custom functions for checking if a date in this representation aligns with the current day based on the user's time zone.",
-          "parsedGoal": "I want to represent dates without time or time zone information attached.",
-          "parsedWorkaround": "I'm using a mix of custom { year: number; month: number; day: number; } objects and YYYY-mm-dd strings, and need some custom functions for checking if a date in this representation aligns with the current day based on the user's time zone.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABzGOBmQ",
-          "author": "phantomxx29474",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/291#issuecomment-7724040601",
-          "createdAt": "2026-12-15T04:56:34Z",
-          "body": "Releasing Safari 27.3 today for support of the Temporal API.\n\nhttps://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-11-17",
-          "votes": 283,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
-        {
-          "date": "2026-11-18",
-          "votes": 283,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
-        {
-          "date": "2026-11-19",
-          "votes": 283,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.8
-          }
-        },
-        {
-          "date": "2026-11-20",
-          "votes": 284,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-11-21",
-          "votes": 284,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-11-22",
-          "votes": 284,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 90.9,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 285,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-11-26",
-          "votes": 285,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-11-27",
-          "votes": 285,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-11-28",
-          "votes": 285,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-11-30",
-          "votes": 285,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-01",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-02",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-03",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-04",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-05",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-06",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 286,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 62.9
-          }
-        },
-        {
-          "date": "2026-12-09",
-          "votes": 288,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.1,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 63
-          }
-        },
-        {
-          "date": "2026-12-10",
-          "votes": 288,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.1,
-            "useCaseEvidence": 39.6,
-            "workaroundBurden": 23.5,
-            "composite": 63
-          }
-        },
-        {
-          "date": "2026-12-11",
-          "votes": 289,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.2,
-            "useCaseEvidence": 39.9,
-            "workaroundBurden": 23.5,
-            "composite": 63.1
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 289,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.2,
-            "useCaseEvidence": 39.9,
-            "workaroundBurden": 23.5,
-            "composite": 63.1
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "votes": 289,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.2,
-            "useCaseEvidence": 39.9,
-            "workaroundBurden": 23.5,
-            "composite": 63.1
-          }
-        },
-        {
-          "date": "2026-12-15",
-          "votes": 290,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.3,
-            "useCaseEvidence": 39.9,
-            "workaroundBurden": 23.5,
-            "composite": 63.1
-          }
-        },
-        {
-          "date": "2026-12-16",
-          "votes": 293,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.4,
-            "useCaseEvidence": 39.9,
-            "workaroundBurden": 23.5,
-            "composite": 63.2
-          }
-        },
-        {
-          "date": "2026-12-17",
-          "votes": 294,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.5,
-            "useCaseEvidence": 40.2,
-            "workaroundBurden": 23.5,
-            "composite": 63.3
-          }
-        },
-        {
-          "date": "2026-12-18",
-          "votes": 294,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.5,
-            "useCaseEvidence": 40.2,
-            "workaroundBurden": 23.5,
-            "composite": 63.3
-          }
-        },
-        {
-          "date": "2026-12-19",
-          "votes": 294,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.5,
-            "useCaseEvidence": 40.2,
-            "workaroundBurden": 23.5,
-            "composite": 63.3
-          }
-        },
-        {
-          "date": "2026-12-20",
-          "votes": 294,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.5,
-            "useCaseEvidence": 40.2,
-            "workaroundBurden": 23.5,
-            "composite": 63.3
-          }
-        },
-        {
-          "date": "2026-12-21",
-          "votes": 294,
-          "qualifiedAuthors": 3,
-          "reactionBoost": 0.08,
-          "workaroundBurdenRaw": 1,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 91.5,
-            "useCaseEvidence": 40.2,
-            "workaroundBurden": 23.5,
-            "composite": 63.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-21T13:38:01Z"
-    },
-    {
       "id": "grid-lanes",
       "slug": "grid-lanes",
       "title": "Masonry",
@@ -1604,170 +931,6 @@
       "lastActivityAt": "2026-12-17T18:14:39Z"
     },
     {
-      "id": "attr",
-      "slug": "attr",
-      "title": "attr()",
-      "summary": "The attr() CSS function, in the context of any property, returns the value of an attribute of an HTML element, with the option to return it as a specific type or unit. You can set a default value for missing or invalid attributes.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 293,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/293"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/attr/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 135,
-      "qualifiedAuthors": 4,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0.5,
-      "workaroundAuthors": 1,
-      "score": {
-        "voteDemand": 79,
-        "useCaseEvidence": 46,
-        "workaroundBurden": 13.8,
-        "composite": 57.7
-      },
-      "confidence": {
-        "level": "medium",
-        "score": 0.63,
-        "rationale": "4 distinct qualified authors; 135 issue votes; 80% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 21,
-        "votes30d": 0,
-        "score7d": 1.4,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7ZPstV",
-          "author": "spartanatreyu",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/293#issuecomment-3644771157",
-          "createdAt": "2025-12-12T03:39:12Z",
-          "body": "I want a simple way to customise a component from within a CMS (content management system).\n\nInjecting styles from a CMS is not simple.\n\nNeeding to rangle with template logic inside a HTML attribute (e.g. class, style) is not simple.\n\nNeeding utility classes is wasteful and removing unused classes is complex and brittle.\n\nI should be able make an attribute, and put a value provided by the CMS into the attribute, and have CSS that works with every value of that attribute instead of needing pre-made styles or complex template conditions.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "layout & design"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I want a simple way to customise a component from within a CMS (content management system). Injecting styles from a CMS is not simple. Needing to rangle with template logic inside…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM7ZRzxB",
-          "author": "jakearchibald",
-          "authorAssociation": "COLLABORATOR",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/293#issuecomment-3645324353",
-          "createdAt": "2025-12-12T07:51:43Z",
-          "body": "@spartanatreyu can you give an example?",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM7bTYku",
-          "author": "5e-Cleric",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/293#issuecomment-3679291694",
-          "createdAt": "2025-12-21T18:54:12Z",
-          "body": "> I want a simple way to customise a component from within a CMS (content management system).\n> \n> Injecting styles from a CMS is not simple.\n> \n> Needing to rangle with template logic inside a HTML attribute (e.g. class, style) is not simple.\n> \n> Needing utility classes is wasteful and removing unused classes is complex and brittle.\n> \n> I should be able make an attribute, and put a value provided by the CMS into the attribute, and have CSS that works with every value of that attribute instead of needing pre-made styles or complex template conditions.\n\n\nI work with CMS all the time, how would this feature work better than inputing that information into a custom property (`--foo`) and using that value? \n\nPS: i too recall wanting this feature, but can't find my own use example in the hundreds of documents created ever since, not to mention since it didn't work i probably reworked it to be done in some other fashion.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "layout & design",
-            "date & time"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I want a simple way to customise a component from within a CMS (content management system). Injecting styles from a CMS is not simple. Needing to rangle with template logic inside…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM7jg54h",
-          "author": "thibaudcolas",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/293#issuecomment-3817053729",
-          "createdAt": "2026-01-29T11:26:21Z",
-          "body": "CMS use case I’d have liked to support with `attr()`: [Support `object-fit` in image tags](https://github.com/wagtail/wagtail/issues/13411).\n\n## What I want to do with this feature\n\nStyle images based on their focal point for better UX when images resize to fit different viewport widths. The CMS that calculates focal points outputs data- attributes, then site themes can decide if they want to write the needed styles in their stylesheets. CSS could look like this, defined once for all images site-wide:\n\n```css\n[data-w-focus-x] {\n  object-fit: cover;\n  object-position: attr(data-w-focus-x) attr(data-w-focus-y);\n}\n```\n\n## What I'm having to do in the meantime\n\nYou need a JS polyfill or equivalent bespoke implementation, or write inline style attributes (which are incompatible with a strict CSP). Or you need to write inline style tags like this for every `<img>` tag:\n\n```html\n<style nonce=\"[…]\">\n  #wagtail-image-abc123randomid {\n    object-position: 45% 31%;\n  }\n</style>\n```\n\nThis is very inelegant / verbose to write, and the CSP consideration adds a layer of complexity, that simply wouldn’t be there with `attr()` for arbitrary properties.",
-          "parsedGoal": "Style images based on their focal point for better UX when images resize to fit different viewport widths. The CMS that calculates focal points outputs data- attributes, then site themes can decide if they want to write the needed styles in their stylesheets. CSS could look like this, defined once for all images site-wide: code sample",
-          "parsedWorkaround": "You need a JS polyfill or equivalent bespoke implementation, or write inline style attributes (which are incompatible with a strict CSP). Or you need to write inline style tags like this for every <img> tag: code sample This is very inelegant / verbose to write, and the CSP consideration adds a layer of complexity, that simply wouldn’t be there with attr() for arbitrary properties.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "layout & design",
-            "media"
-          ],
-          "workaroundSeverity": "moderate",
-          "generatedSummary": "Style images based on their focal point for better UX when images resize to fit different viewport widths. The CMS that calculates focal points outputs data- attributes, then site…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM7paKtD",
-          "author": "hfournier",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/293#issuecomment-3915950915",
-          "createdAt": "2026-02-17T17:10:44Z",
-          "body": "## What I want to do with this feature\n\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\nWe're building a set of UI components that users can assemble into web pages. We want to dynamically assign an anchor name via prop, so that any element can be anchored to another.\n\n```html\n<MyAnchorTarget data-anchor-name=\"--my-anchor-name\" id=\"my-anchor-target-component\" />\n\n<MyToBeAnchored data-anchor-name=\"--my-anchor-name\" id=\"my-to-be-anchored-component\" />\n\n<style>\n  #my-anchor-target-component {\n    anchor-name: attr(data-anchor-name)\n  }\n  \n  #my-to-be-anchored-component {\n    position-anchor: attr(data-anchor-name);\n  }\n  </style>\n```\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->\n\nThe only way to do that now is by using the `style` attribute, like:\n\n```html\n<MyAnchorTarget anchorName=\"--my-anchor-name\" />\n```\n\n```jsx\nstyle={anchorName ? `position-anchor: ${anchorName};` : null}`\n```\n\nbut using the `style` attribute is not compatible with CSP, so we're stuck at the moment with hard-coded values that are very limiting as you cannot have multiple instances of the same component on the page.",
-          "parsedGoal": "We're building a set of UI components that users can assemble into web pages. We want to dynamically assign an anchor name via prop, so that any element can be anchored to another. code sample",
-          "parsedWorkaround": "The only way to do that now is by using the style attribute, like: code sample code sample but using the style attribute is not compatible with CSP, so we're stuck at the moment with hard-coded values that are very limiting as you cannot have multiple instances of the same component on the page.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "We're building a set of UI components that users can assemble into web pages. We want to dynamically assign an anchor name via prop, so that any element can be anchored to another…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 114,
-          "qualifiedAuthors": 4,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0.5,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 76.3,
-            "useCaseEvidence": 46,
-            "workaroundBurden": 13.8,
-            "composite": 56.3
-          }
-        },
-        {
-          "date": "2026-09-15",
-          "votes": 135,
-          "qualifiedAuthors": 4,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0.5,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 79,
-            "useCaseEvidence": 46,
-            "workaroundBurden": 13.8,
-            "composite": 57.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-15T07:26:42Z"
-    },
-    {
       "id": "customizable-select",
       "slug": "customizable-select",
       "title": "Customizable <select>",
@@ -1947,9 +1110,9 @@
         "rationale": "3 distinct qualified authors; 161 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 9,
+        "votes7d": 0,
         "votes30d": 9,
-        "score7d": 0.5,
+        "score7d": 0,
         "score30d": 0.5
       },
       "comments": [
@@ -2122,9 +1285,23 @@
             "workaroundBurden": 0,
             "composite": 55.2
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 161,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.16,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 81.8,
+            "useCaseEvidence": 40.8,
+            "workaroundBurden": 0,
+            "composite": 55.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-08T17:19:03Z"
+      "lastActivityAt": "2026-12-22T13:13:49Z"
     },
     {
       "id": "function",
@@ -2354,9 +1531,23 @@
             "workaroundBurden": 0,
             "composite": 50.5
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 130,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 78.4,
+            "useCaseEvidence": 32.2,
+            "workaroundBurden": 0,
+            "composite": 50.5
+          }
         }
       ],
-      "lastActivityAt": "2026-09-09T16:19:46Z"
+      "lastActivityAt": "2026-12-22T13:13:50Z"
     },
     {
       "id": "datalist",
@@ -2494,14 +1685,14 @@
       ],
       "votes": 78,
       "qualifiedAuthors": 2,
-      "reactionBoost": 0,
+      "reactionBoost": 0.04,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
         "voteDemand": 70.3,
-        "useCaseEvidence": 31.4,
+        "useCaseEvidence": 31.8,
         "workaroundBurden": 0,
-        "composite": 46.1
+        "composite": 46.3
       },
       "confidence": {
         "level": "medium",
@@ -2511,8 +1702,8 @@
       "trend": {
         "votes7d": 0,
         "votes30d": 0,
-        "score7d": 4,
-        "score30d": 4
+        "score7d": 4.2,
+        "score30d": 4.2
       },
       "comments": [
         {
@@ -2570,7 +1761,7 @@
           "body": "## What I want to do with this feature\n\nAt Anriku, we use WebGPU to render volumetric clouds and lightning in real time behind the content on our homepage.\n\n## What I'm having to do in the meantime\n\nWhen WebGPU is unavailable, we leave a static painting in place. The page still works, but we lose the animation.\n\nEven when WebGPU is available, we keep the painting if the visitor prefers reduced motion. We also time the same scene with and without lightning. If either run averages more than 15 ms per frame, we stick with the painting.",
           "parsedGoal": "At Anriku, we use WebGPU to render volumetric clouds and lightning in real time behind the content on our homepage.",
           "parsedWorkaround": "When WebGPU is unavailable, we leave a static painting in place. The page still works, but we lose the animation. Even when WebGPU is available, we keep the painting if the visitor prefers reduced motion. We also time the same scene with and without lightning. If either run averages more than 15 ms per frame, we stick with the painting.",
-          "positiveReactions": 0,
+          "positiveReactions": 1,
           "classification": "qualified",
           "themes": [
             "date & time"
@@ -2613,14 +1804,14 @@
           "date": "2026-12-21",
           "votes": 78,
           "qualifiedAuthors": 2,
-          "reactionBoost": 0,
+          "reactionBoost": 0.04,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
             "voteDemand": 70.3,
-            "useCaseEvidence": 31.4,
+            "useCaseEvidence": 31.8,
             "workaroundBurden": 0,
-            "composite": 46.1
+            "composite": 46.3
           }
         }
       ],
@@ -2754,9 +1945,23 @@
             "workaroundBurden": 0,
             "composite": 46
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 122,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 77.4,
+            "useCaseEvidence": 20.9,
+            "workaroundBurden": 0,
+            "composite": 46
+          }
         }
       ],
-      "lastActivityAt": "2026-09-03T14:35:20Z"
+      "lastActivityAt": "2026-12-22T13:13:44Z"
     },
     {
       "id": "interpolate-size",
@@ -3305,10 +2510,10 @@
         "rationale": "2 distinct qualified authors; 36 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 4,
-        "votes30d": 4,
-        "score7d": 5.1,
-        "score30d": 5.1
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
       },
       "comments": [
         {
@@ -3411,9 +2616,23 @@
             "workaroundBurden": 0,
             "composite": 40.6
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 36,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0.16,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.1,
+            "useCaseEvidence": 32.9,
+            "workaroundBurden": 0,
+            "composite": 40.6
+          }
         }
       ],
-      "lastActivityAt": "2026-10-14T13:26:33Z"
+      "lastActivityAt": "2026-12-22T13:13:14Z"
     },
     {
       "id": "frame-sizing",
@@ -3932,9 +3151,23 @@
             "workaroundBurden": 0,
             "composite": 38.5
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 119,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 77,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 38.5
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:05:29Z"
+      "lastActivityAt": "2026-12-22T13:14:27Z"
     },
     {
       "id": "has-slotted",
@@ -4295,221 +3528,6 @@
       "lastActivityAt": "2026-08-14T14:46:01Z"
     },
     {
-      "id": "random-function",
-      "slug": "random-function",
-      "title": "random()",
-      "summary": "The random() CSS function chooses a random numeric value within a specified range. This allows for dynamic, randomized styling using CSS.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 514,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/514"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/random-function/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 42,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 60.5,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 37.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.34,
-        "rationale": "1 distinct qualified author; 42 issue votes; 25% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 15,
-        "votes30d": 16,
-        "score7d": 3.5,
-        "score30d": 10.7
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABdpuo1w",
-          "author": "casparfairhall",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/514#issuecomment-6284880087",
-          "createdAt": "2026-10-20T06:28:59Z",
-          "body": "## What I want to do with this feature\n\nCSS random() is valuable for generating novel animations and layouts with a very low overhead. The broad trend in CSS for features such as this is obviating the need for JavaScript, especially when it comes to animations, is a very positive one.\n\n## What I'm having to do in the meantime\n\nI'm having to use a polyfill for now, since cross-browser support is lacking. The sooner random() can be considered a baseline feature, the better.",
-          "parsedGoal": "CSS random() is valuable for generating novel animations and layouts with a very low overhead. The broad trend in CSS for features such as this is obviating the need for JavaScript, especially when it comes to animations, is a very positive one.",
-          "parsedWorkaround": "I'm having to use a polyfill for now, since cross-browser support is lacking. The sooner random() can be considered a baseline feature, the better.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "layout & design"
-          ],
-          "workaroundSeverity": "moderate"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABdq3jZQ",
-          "author": "kizu",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/514#issuecomment-6286074725",
-          "createdAt": "2026-10-20T07:48:07Z",
-          "body": "## What I want to do with this feature\n\nFor improving the visual design of web pages by making slight adjustments like choosing a random one to show, or transforming some elements to look more natural and less uniform.\n\n## What I'm having to do in the meantime\n\nAside from JS, with regular CSS, we have to rely on some awkward math to achieve pseudo-random — either simpler techniques based on cicada principle, or something like what I describe in my article here: https://kizu.dev/tree-counting-and-random/",
-          "parsedGoal": "For improving the visual design of web pages by making slight adjustments like choosing a random one to show, or transforming some elements to look more natural and less uniform.",
-          "parsedWorkaround": "Aside from JS, with regular CSS, we have to rely on some awkward math to achieve pseudo-random — either simpler techniques based on cicada principle, or something like what I describe in my article here: https://kizu.dev/tree-counting-and-random/",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABg5jrvg",
-          "author": "lucascantor",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/514#issuecomment-6502804414",
-          "createdAt": "2026-10-29T16:46:39Z",
-          "body": "## What I want to do with this feature\n\nA zero-JS \"slot machine\" animation effect on my homepage at [lucascantor.com](https://lucascantor.com): a reel of facts about me spins and lands on a random one, and a dice button spins again. Radio inputs, `:has()` and `@keyframes` already do everything except the actual randomness.\n\n## What I'm having to do in the meantime\n\nI pre-render 16 copies of the homepage and use a CDN edge script to serve one at random. That makes the homepage uncacheable, and each copy needs `noindex` plus a canonical link. Clicks within a visit follow a fixed cycle, so it's still not truly random. `random()` would replace all of this overhead with one CSS declaration per state.",
-          "parsedGoal": "A zero-JS \"slot machine\" animation effect on my homepage at lucascantor.com: a reel of facts about me spins and lands on a random one, and a dice button spins again. Radio inputs, :has() and @keyframes already do everything except the actual randomness.",
-          "parsedWorkaround": "I pre-render 16 copies of the homepage and use a CDN edge script to serve one at random. That makes the homepage uncacheable, and each copy needs noindex plus a canonical link. Clicks within a visit follow a fixed cycle, so it's still not truly random. random() would replace all of this overhead with one CSS declaration per state.",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABqSodkw",
-          "author": "phantomxx29474",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/514#issuecomment-7133076883",
-          "createdAt": "2026-11-24T13:36:37Z",
-          "body": "> ## What I want to do with this feature\n> A zero-JS \"slot machine\" animation effect on my homepage at [lucascantor.com](https://lucascantor.com): a reel of facts about me spins and lands on a random one, and a dice button spins again. Radio inputs, `:has()` and `@keyframes` already do everything except the actual randomness.\n> \n> ## What I'm having to do in the meantime\n> I pre-render 16 copies of the homepage and use a CDN edge script to serve one at random. That makes the homepage uncacheable, and each copy needs `noindex` plus a canonical link. Clicks within a visit follow a fixed cycle, so it's still not truly random. `random()` would replace all of this overhead with one CSS declaration per state.\n\nIt's should be baseline, newly available this year with Firefox 161 released today.\n\nOne thing though. the official MDN page has not fully updated yet. Support for all caching keywords such as element-scoped, property-scoped, property-index-scoped, fixed (0 <= x <= 1) is in all major browsers especially on Chrome. \n\n\nhttps://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/161",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "## What I want to do with this feature A zero-JS \"slot machine\" animation effect on my homepage at lucascantor.com: a reel of facts about me spins and lands on a random one, and a…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 21,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 49.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 24.9
-          }
-        },
-        {
-          "date": "2026-10-20",
-          "votes": 25,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 52.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.2
-          }
-        },
-        {
-          "date": "2026-10-29",
-          "votes": 26,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.5
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "votes": 26,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.5
-          }
-        },
-        {
-          "date": "2026-11-05",
-          "votes": 27,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.8
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 27,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53.6,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 33.7
-          }
-        },
-        {
-          "date": "2026-12-01",
-          "votes": 42,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 60.5,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 37.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-01T08:11:27Z"
-    },
-    {
       "id": "gap-decorations",
       "slug": "gap-decorations",
       "title": "Gap decorations",
@@ -4606,67 +3624,6 @@
         }
       ],
       "lastActivityAt": "2026-10-20T17:39:50Z"
-    },
-    {
-      "id": "popover-hint",
-      "slug": "popover-hint",
-      "title": "popover=\"hint\"",
-      "summary": "The popover=\"hint\" global HTML attribute creates a popover that is subordinate to popovers with a popover=\"auto\" attribute. You can use this to create tooltips that don't dismiss auto popovers.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 274,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/274"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/popover-hint/",
-      "categories": [
-        "HTML"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 97,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 73.8,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 36.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.3,
-        "rationale": "0 distinct qualified authors; 97 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 97,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 73.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 36.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:58Z"
     },
     {
       "id": "layout-instability",
@@ -4984,67 +3941,6 @@
         }
       ],
       "lastActivityAt": "2026-11-17T20:56:40Z"
-    },
-    {
-      "id": "dialog-closedby",
-      "slug": "dialog-closedby",
-      "title": "<dialog closedby>",
-      "summary": "The closedby HTML attribute for <dialog> sets which user actions close a dialog. For example, closedby=\"any\" allows the dialog to be closed by clicking outside of it.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 279,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/279"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/dialog-closedby/",
-      "categories": [
-        "HTML elements"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 86,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 71.8,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 35.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.29,
-        "rationale": "0 distinct qualified authors; 86 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 86,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 71.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 35.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:07Z"
     },
     {
       "id": "margin-trim",
@@ -5466,27 +4362,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 74,
+      "votes": 75,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 69.5,
+        "voteDemand": 69.7,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 34.7
+        "composite": 34.8
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 74 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 75 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 50,
-        "votes30d": 50,
-        "score7d": 8.8,
-        "score30d": 8.8
+        "votes7d": 51,
+        "votes30d": 51,
+        "score7d": 8.9,
+        "score30d": 8.9
       },
       "comments": [],
       "snapshots": [
@@ -5506,16 +4402,16 @@
         },
         {
           "date": "2026-11-05",
-          "votes": 74,
+          "votes": 75,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 69.5,
+            "voteDemand": 69.7,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 34.7
+            "composite": 34.8
           }
         }
       ],
@@ -8660,6 +7556,68 @@
       "lastActivityAt": "2026-09-18T16:17:48Z"
     },
     {
+      "id": "template-for",
+      "slug": "template-for",
+      "title": "<template for>",
+      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 908,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 36,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 36 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-05",
+          "votes": 36,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-05T09:30:22Z"
+    },
+    {
       "id": "text-wrap-pretty",
       "slug": "text-wrap-pretty",
       "title": "text-wrap: pretty",
@@ -8733,68 +7691,6 @@
         }
       ],
       "lastActivityAt": "2026-11-24T10:09:49Z"
-    },
-    {
-      "id": "template-for",
-      "slug": "template-for",
-      "title": "<template for>",
-      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 908,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 35,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 57.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 28.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 35 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-05",
-          "votes": 35,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 57.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-05T09:30:22Z"
     },
     {
       "id": "text-fit",
@@ -9184,82 +8080,6 @@
       "lastActivityAt": "2026-08-14T14:48:26Z"
     },
     {
-      "id": "supports-at-rule",
-      "slug": "supports-at-rule",
-      "title": "at-rule()",
-      "summary": "The at-rule() function, when used with @supports, checks if a CSS at-rule is supported. For example @supports at-rule(@starting-style) checks if the @starting-style at-rule is supported.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 447,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/447"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/supports-at-rule/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 30,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 55.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 27.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.22,
-        "rationale": "0 distinct qualified authors; 30 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 13,
-        "votes30d": 13,
-        "score7d": 4.4,
-        "score30d": 4.4
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 17,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 46.5,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.2
-          }
-        },
-        {
-          "date": "2026-10-06",
-          "votes": 30,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 55.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 27.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-06T08:20:00Z"
-    },
-    {
       "id": "opaquerange",
       "slug": "opaquerange",
       "title": "OpaqueRange",
@@ -9299,9 +8119,9 @@
         "rationale": "1 distinct qualified author; 7 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 4,
+        "votes7d": 0,
         "votes30d": 0,
-        "score7d": 16.1,
+        "score7d": 0,
         "score30d": 0
       },
       "comments": [
@@ -9368,9 +8188,23 @@
             "workaroundBurden": 23.5,
             "composite": 27.2
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 7,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 1,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 33.4,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 23.5,
+            "composite": 27.2
+          }
         }
       ],
-      "lastActivityAt": "2026-09-30T21:01:27Z"
+      "lastActivityAt": "2026-12-22T13:14:26Z"
     },
     {
       "id": "anchor-positioning-transforms",
@@ -9461,67 +8295,6 @@
         }
       ],
       "lastActivityAt": "2026-10-06T08:19:58Z"
-    },
-    {
-      "id": "marker",
-      "slug": "marker",
-      "title": "::marker",
-      "summary": "The ::marker CSS pseudo-element selects list item markers for styling numbers or bullets.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 128,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/128"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/marker/",
-      "categories": [
-        "Lists"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 28,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 54.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 27.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.22,
-        "rationale": "0 distinct qualified authors; 28 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 28,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 54.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 27.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:50Z"
     },
     {
       "id": "notifications",
@@ -10514,163 +9287,6 @@
       "lastActivityAt": "2026-12-13T13:02:28Z"
     },
     {
-      "id": "user-select",
-      "slug": "user-select",
-      "title": "user-select",
-      "summary": "The user-select CSS property controls which elements can be selected by the user.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 59,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/59"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/user-select/",
-      "categories": [
-        "CSS"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 24,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 51.8,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 25.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 24 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 24,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 51.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:08Z"
-    },
-    {
-      "id": "explicit-resource-management",
-      "slug": "explicit-resource-management",
-      "title": "Explicit resource management",
-      "summary": "The using and await using declarations and the dispose and asyncDispose symbols manage the lifecycle of resources such as file handles and streams. The DisposableStack and AsyncDisposableStack objects can group, dispose, and coordinate dependencies between multiple disposable resources.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 366,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/366"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/explicit-resource-management/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 23,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 51.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 25.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 23 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7Zgypq",
-          "author": "akaltar",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/366#issuecomment-3649251946",
-          "createdAt": "2025-12-13T11:51:09Z",
-          "body": "## What I want to do with this feature\n\nLots of resources on the web end up being stateful, from the DOM itself, to WebAudio components and WebGL components. It'd make managing them much more developer-friendly\n\n## What I'm having to do in the meantime\n\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->\nI'm manually managing this in different ways depending on the context, but it's more error-prone, and more diverse across different frameworks and systems. It's hard to always make sure to clean things up, it's very difficult to know what even is stateful. I think this proposal could pave the way to a much more robust web",
-          "parsedGoal": "Lots of resources on the web end up being stateful, from the DOM itself, to WebAudio components and WebGL components. It'd make managing them much more developer-friendly",
-          "parsedWorkaround": "I'm manually managing this in different ways depending on the context, but it's more error-prone, and more diverse across different frameworks and systems. It's hard to always make sure to clean things up, it's very difficult to know what even is stateful. I think this proposal could pave the way to a much more robust web",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "media"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM7g4yIo",
-          "author": "1valdis",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/366#issuecomment-3772981800",
-          "createdAt": "2026-01-20T13:49:13Z",
-          "body": "## What I want to do with this feature\n\nAs part of development for the Satellite.js library, I'm creating a WebAssembly option to propagate orbits of satellites, instead of just pure JS one. For this I make use of unmanaged memory in C++. I expose the results of propagation as views into WASM memory. To use orbit propagation in WASM, user needs to instantiate a class; in its constructor the class allocates unmanaged memory to work with it on hot path later. This memory needs to be `free`d when the user is done. In the future major version of the library, as part of the WASM API, the objects that work with unmanaged memory will use Explicit Resource Management to clean up the unmanaged memory after themselves when they leave the scope, and users will be encouraged to declare such objects with `using`.\n\n## What I'm having to do in the meantime\n\nAs an alternative, I expose the explicit `.dispose()` method that the users will have to call in `try...finally`.",
-          "parsedGoal": "As part of development for the Satellite.js library, I'm creating a WebAssembly option to propagate orbits of satellites, instead of just pure JS one. For this I make use of unmanaged memory in C++. I expose the results of propagation as views into WASM memory. To use orbit propagation in WASM, user needs to instantiate a class; in its constructor the class allocates unmanaged memory to work with it on hot path later. This memory needs to be freed when the user is done. In the future major version of the library, as part of the WASM API, the objects that work with unmanaged memory will use Explicit Resource Management to clean up the unmanaged memory after themselves when they leave the scope, and users will be encouraged to declare such objects with using.",
-          "parsedWorkaround": "As an alternative, I expose the explicit .dispose() method that the users will have to call in try...finally.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 23,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 51.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:48:40Z"
-    },
-    {
       "id": "mixin",
       "slug": "mixin",
       "title": "@mixin",
@@ -10842,20 +9458,6 @@
       },
       "comments": [],
       "snapshots": [
-        {
-          "date": "2026-11-17",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
         {
           "date": "2026-11-18",
           "votes": 22,
@@ -11275,9 +9877,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-23",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-21T13:38:00Z"
+      "lastActivityAt": "2026-12-23T11:06:24Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -11706,9 +10322,9 @@
         "rationale": "0 distinct qualified authors; 19 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 9,
+        "votes7d": 0,
         "votes30d": 0,
-        "score7d": 4.8,
+        "score7d": 0,
         "score30d": 0
       },
       "comments": [
@@ -11758,9 +10374,23 @@
             "workaroundBurden": 0,
             "composite": 24.1
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 19,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 48.2,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 24.1
+          }
         }
       ],
-      "lastActivityAt": "2026-09-30T11:33:00Z"
+      "lastActivityAt": "2026-12-22T13:13:28Z"
     },
     {
       "id": "app-file-handlers",
@@ -11920,67 +10550,6 @@
         }
       ],
       "lastActivityAt": "2026-11-16T05:51:55Z"
-    },
-    {
-      "id": "closewatcher",
-      "slug": "closewatcher",
-      "title": "CloseWatcher",
-      "summary": "The CloseWatcher API listens and responds to close requests on in-page components, such as modals, popovers, and sidebars.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 249,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/249"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/closewatcher/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 18,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 47.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 23.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.19,
-        "rationale": "0 distinct qualified authors; 18 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:48:15Z"
     },
     {
       "id": "column-breaks",
@@ -13057,68 +11626,6 @@
       "lastActivityAt": "2026-10-15T22:18:26Z"
     },
     {
-      "id": "fetch-request-streams",
-      "slug": "fetch-request-streams",
-      "title": "Fetch upload streams",
-      "summary": "The fetch() method and Request() constructor accept a ReadableStream object as the request's body option, to stream upload data to the server.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 83,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/83"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/fetch-request-streams/",
-      "categories": [
-        "Fetch"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 15,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 44.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 22.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.18,
-        "rationale": "0 distinct qualified authors; 15 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:10:25Z"
-    },
-    {
       "id": "getboxquads",
       "slug": "getboxquads",
       "title": "getBoxQuads()",
@@ -13305,489 +11812,6 @@
         }
       ],
       "lastActivityAt": "2026-11-16T22:03:51Z"
-    },
-    {
-      "id": "text-modules",
-      "slug": "text-modules",
-      "title": "Text import attributes",
-      "summary": "Module import … with { type: \"text\" } statements load text data as a string value.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 899,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/899"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/text-modules/",
-      "categories": [
-        "JavaScript modules"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "safari"
-      ],
-      "votes": 15,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 44.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 22.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.18,
-        "rationale": "0 distinct qualified authors; 15 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-17",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-18",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-19",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-20",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-21",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-22",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-26",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-27",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-28",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-11-30",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-01",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-02",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-03",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-04",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-05",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-06",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-09",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-10",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-11",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-15",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-16",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-17",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-18",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-19",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-20",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        },
-        {
-          "date": "2026-12-21",
-          "votes": 15,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 44.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-21T13:38:03Z"
     },
     {
       "id": "virtual-keyboard",
@@ -14123,9 +12147,23 @@
             "workaroundBurden": 0,
             "composite": 21.8
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 14,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 43.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 21.8
+          }
         }
       ],
-      "lastActivityAt": "2026-08-26T12:10:23Z"
+      "lastActivityAt": "2026-12-22T13:13:07Z"
     },
     {
       "id": "webcodecs",
@@ -14201,86 +12239,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:46:56Z"
-    },
-    {
-      "id": "font-metric-overrides",
-      "slug": "font-metric-overrides",
-      "title": "Font metric overrides",
-      "summary": "The ascent-override, descent-override, and line-gap-override descriptors adjust the display of a font declared in an @font-face statement. This can help make fallback fonts look the same size.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 132,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/132"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/font-metric-overrides/",
-      "categories": [
-        "Fonts"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 5,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0.04,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 28.8,
-        "useCaseEvidence": 20.4,
-        "workaroundBurden": 0,
-        "composite": 21.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.36,
-        "rationale": "1 distinct qualified author; 5 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABLnAJ3Q",
-          "author": "dontwanttothink",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/132#issuecomment-5074061789",
-          "createdAt": "2026-07-24T20:26:11Z",
-          "body": "## What I want to do with this feature\n\nI want to improve layout shift caused by a web font with large line gaps.\n\n## What I'm having to do in the meantime\n\nI could try to patch the web font in order to reduce its line gaps, which is a hassle. Instead, I'll simply ignore the layout shift for now.",
-          "parsedGoal": "I want to improve layout shift caused by a web font with large line gaps.",
-          "parsedWorkaround": "I could try to patch the web font in order to reduce its line gaps, which is a hassle. Instead, I'll simply ignore the layout shift for now.",
-          "positiveReactions": 1,
-          "classification": "qualified",
-          "themes": [
-            "layout & design"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I want to improve layout shift caused by a web font with large line gaps.",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 5,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 28.8,
-            "useCaseEvidence": 20.4,
-            "workaroundBurden": 0,
-            "composite": 21.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:53Z"
     },
     {
       "id": "rhythmic-sizing",
@@ -14440,6 +12398,97 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:45:12Z"
+    },
+    {
+      "id": "input-date-time-month",
+      "slug": "input-date-time-month",
+      "title": "<input type=\"month\">",
+      "summary": "Developer demand and implementation evidence for Input Date Time Month.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 925,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/925"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/input-date-time-month/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 13,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 42.5,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 21.2
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.17,
+        "rationale": "0 distinct qualified authors; 13 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 4,
+        "votes30d": 4,
+        "score7d": 2.7,
+        "score30d": 2.7
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABgvw2Jg",
+          "author": "cleveHEX",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/925#issuecomment-6492534310",
+          "createdAt": "2026-10-29T09:06:48Z",
+          "body": "## What I want to do with this feature\n\nWe use this feature in our internal systems for billing purposes - whole month only and does not make sense to pick a day.\n\n## What I'm having to do in the meantime\n\nI have moved our sales department from Firefox to Chrome for this reason, but I personally still use Firefox and would be glad if such basic feature was standard and was reliant on Chrome or creating a custom field entirely.",
+          "parsedGoal": "We use this feature in our internal systems for billing purposes - whole month only and does not make sense to pick a day.",
+          "parsedWorkaround": "I have moved our sales department from Firefox to Chrome for this reason, but I personally still use Firefox and would be glad if such basic feature was standard and was reliant on Chrome or creating a custom field entirely.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-18",
+          "votes": 9,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 37,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 18.5
+          }
+        },
+        {
+          "date": "2026-10-29",
+          "votes": 13,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 42.5,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 21.2
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-29T09:06:48Z"
     },
     {
       "id": "scroll-marker-targets",
@@ -14882,86 +12931,9 @@
             "workaroundBurden": 0,
             "composite": 20.6
           }
-        }
-      ],
-      "lastActivityAt": "2026-12-15T09:05:31Z"
-    },
-    {
-      "id": "input-date-time-month",
-      "slug": "input-date-time-month",
-      "title": "<input type=\"month\">",
-      "summary": "Developer demand and implementation evidence for Input Date Time Month.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 925,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/925"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/input-date-time-month/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 12,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 41.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 20.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.17,
-        "rationale": "0 distinct qualified authors; 12 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 3,
-        "votes30d": 3,
-        "score7d": 2.1,
-        "score30d": 2.1
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABgvw2Jg",
-          "author": "cleveHEX",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/925#issuecomment-6492534310",
-          "createdAt": "2026-10-29T09:06:48Z",
-          "body": "## What I want to do with this feature\n\nWe use this feature in our internal systems for billing purposes - whole month only and does not make sense to pick a day.\n\n## What I'm having to do in the meantime\n\nI have moved our sales department from Firefox to Chrome for this reason, but I personally still use Firefox and would be glad if such basic feature was standard and was reliant on Chrome or creating a custom field entirely.",
-          "parsedGoal": "We use this feature in our internal systems for billing purposes - whole month only and does not make sense to pick a day.",
-          "parsedWorkaround": "I have moved our sales department from Firefox to Chrome for this reason, but I personally still use Firefox and would be glad if such basic feature was standard and was reliant on Chrome or creating a custom field entirely.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-18",
-          "votes": 9,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 37,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 18.5
-          }
         },
         {
-          "date": "2026-10-29",
+          "date": "2026-12-22",
           "votes": 12,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -14975,7 +12947,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-10-29T09:06:48Z"
+      "lastActivityAt": "2026-12-22T13:14:33Z"
     },
     {
       "id": "payment-request",
@@ -15443,20 +13415,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-15",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-17",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -15875,9 +13833,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-23",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-21T13:38:07Z"
+      "lastActivityAt": "2026-12-23T11:06:25Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -16064,9 +14036,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:04:37Z"
+      "lastActivityAt": "2026-12-22T13:12:59Z"
     },
     {
       "id": "html-streaming-setters",
@@ -16244,81 +14230,6 @@
         }
       ],
       "lastActivityAt": "2026-12-15T09:04:38Z"
-    },
-    {
-      "id": "wasm-memory64",
-      "slug": "wasm-memory64",
-      "title": "Memory64 (WebAssembly)",
-      "summary": "Instructions accept 64-bit memory indexes.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 269,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/269"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/wasm-memory64/",
-      "categories": [
-        "WebAssembly"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 10,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 38.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 19.3
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.16,
-        "rationale": "0 distinct qualified authors; 10 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 2,
-        "votes30d": 2,
-        "score7d": 1.6,
-        "score30d": 1.6
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 8,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 35.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 17.7
-          }
-        },
-        {
-          "date": "2026-10-06",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-06T08:19:52Z"
     },
     {
       "id": "alternative-style-sheets",
@@ -17158,9 +15069,23 @@
             "workaroundBurden": 0,
             "composite": 18.5
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 9,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 37,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 18.5
+          }
         }
       ],
-      "lastActivityAt": "2026-10-06T08:20:01Z"
+      "lastActivityAt": "2026-12-22T13:14:09Z"
     },
     {
       "id": "touch-events",
@@ -17719,128 +15644,6 @@
       "lastActivityAt": "2026-08-26T12:09:11Z"
     },
     {
-      "id": "getallrecords",
-      "slug": "getallrecords",
-      "title": "IndexedDB getAllRecords()",
-      "summary": "The getAllRecords() method of IDBObjectStore and IDBIndex return records and their primary keys from an IndexedDB store or index. The records can be read in batches and in reverse order. The getAllRecords() methods speed up read operations on large datasets.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 422,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/422"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/getallrecords/",
-      "categories": [
-        "IndexedDB"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 8,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 35.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 17.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 8,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 35.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 17.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:31Z"
-    },
-    {
-      "id": "highlightsfrompoint",
-      "slug": "highlightsfrompoint",
-      "title": "Custom highlights from point",
-      "summary": "The CSS.highlights.highlightsFromPoint() method returns an array of Highlight objects at a specified point.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 408,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/408"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/highlightsfrompoint/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 8,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 35.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 17.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 8,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 35.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 17.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:49:05Z"
-    },
-    {
       "id": "html-media-capture",
       "slug": "html-media-capture",
       "title": "HTML media capture",
@@ -18046,6 +15849,69 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:45:57Z"
+    },
+    {
+      "id": "paint",
+      "slug": "paint",
+      "title": "paint()",
+      "summary": "The paint() CSS function creates a custom image, drawn using a paint worklet, for an element's background or border.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 80,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/80"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/paint/",
+      "categories": [
+        "CSS",
+        "Worklets"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 8,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 35.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 17.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.14,
+        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 8,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 35.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 17.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-26T12:09:19Z"
     },
     {
       "id": "resize",
@@ -18592,83 +16458,6 @@
       "lastActivityAt": "2026-08-26T12:08:50Z"
     },
     {
-      "id": "gpc",
-      "slug": "gpc",
-      "title": "Global privacy control",
-      "summary": "The Sec-GPC request header indicates that the user does not consent to a website or service selling or sharing their personal information with third parties.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 222,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/222"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/gpc/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "safari"
-      ],
-      "votes": 7,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 16.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        },
-        {
-          "date": "2026-12-15",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-15T09:04:40Z"
-    },
-    {
       "id": "html-processing-instructions",
       "slug": "html-processing-instructions",
       "title": "HTML processing instructions",
@@ -18791,69 +16580,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:08Z"
-    },
-    {
-      "id": "paint",
-      "slug": "paint",
-      "title": "paint()",
-      "summary": "The paint() CSS function creates a custom image, drawn using a paint worklet, for an element's background or border.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 80,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/80"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/paint/",
-      "categories": [
-        "CSS",
-        "Worklets"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 7,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 33.4,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 16.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 7,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 33.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 16.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:19Z"
     },
     {
       "id": "pointer-lock",
@@ -19204,67 +16930,6 @@
         }
       ],
       "lastActivityAt": "2026-09-15T14:58:50Z"
-    },
-    {
-      "id": "alignment-baseline",
-      "slug": "alignment-baseline",
-      "title": "alignment-baseline",
-      "summary": "The alignment-baseline CSS property sets which baseline of an element is aligned with the corresponding baseline of its parent.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 15,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/15"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/alignment-baseline/",
-      "categories": [
-        "Text"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox"
-      ],
-      "votes": 6,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 31.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 15.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.13,
-        "rationale": "0 distinct qualified authors; 6 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 6,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 15.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:08:41Z"
     },
     {
       "id": "canvas-2d-color-management",
@@ -20071,9 +17736,23 @@
             "workaroundBurden": 0,
             "composite": 15.7
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 6,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 31.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 15.7
+          }
         }
       ],
-      "lastActivityAt": "2026-09-03T14:35:43Z"
+      "lastActivityAt": "2026-12-22T13:13:58Z"
     },
     {
       "id": "ambient-light",
@@ -21612,81 +19291,6 @@
       "lastActivityAt": "2026-09-03T14:34:54Z"
     },
     {
-      "id": "hyphenate-limit-chars",
-      "slug": "hyphenate-limit-chars",
-      "title": "Hyphenate limit chars",
-      "summary": "The hyphenate-limit-chars CSS property sets the number of characters in a word before it is hyphenated and the minimum number of characters on either side of the hyphen.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 184,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/184"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/hyphenate-limit-chars/",
-      "categories": [
-        "Text wrap"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 4,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 25.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 12.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.1,
-        "rationale": "0 distinct qualified authors; 4 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 4,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 25.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 12.9
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 4,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 25.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 12.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-24T10:09:49Z"
-    },
-    {
       "id": "ink",
       "slug": "ink",
       "title": "Ink",
@@ -21837,81 +19441,6 @@
         }
       ],
       "lastActivityAt": "2026-12-08T17:18:52Z"
-    },
-    {
-      "id": "navigation-precommit-handlers",
-      "slug": "navigation-precommit-handlers",
-      "title": "Navigation precommit handlers",
-      "summary": "The precommitHandler callback option to NavigateEvent's intercept() method returns a promise that defers navigation until the promise resolves. You can use this to change the navigation's URL, state, and history before navigation occurs.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 523,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/523"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/navigation-precommit-handlers/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 4,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 25.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 12.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.1,
-        "rationale": "0 distinct qualified authors; 4 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
-        "score7d": 1.8,
-        "score30d": 1.8
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 4,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 25.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 12.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:44Z"
     },
     {
       "id": "page-visibility-state",
@@ -24052,9 +21581,23 @@
             "workaroundBurden": 0,
             "composite": 11.1
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
         }
       ],
-      "lastActivityAt": "2026-11-24T10:09:53Z"
+      "lastActivityAt": "2026-12-22T13:14:32Z"
     },
     {
       "id": "url-referrer-policy",
@@ -24116,67 +21659,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:49:18Z"
-    },
-    {
-      "id": "wasm-simd-relaxed",
-      "slug": "wasm-simd-relaxed",
-      "title": "Relaxed-width SIMD (WebAssembly)",
-      "summary": "Relaxed SIMD (Single Instruction Multiple Data) introduces local non-determinism, where the results of the instructions may vary based on hardware support.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 205,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/205"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/wasm-simd-relaxed/",
-      "categories": [
-        "WebAssembly"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 3,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 22.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 11.1
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.09,
-        "rationale": "0 distinct qualified authors; 3 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:10:35Z"
     },
     {
       "id": "wasm-string-builtins",
@@ -24675,9 +22157,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-12-15T09:04:38Z"
+      "lastActivityAt": "2026-12-22T13:13:43Z"
     },
     {
       "id": "clipboard-unsanitized-formats",
@@ -25000,9 +22496,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-08-14T14:44:56Z"
+      "lastActivityAt": "2026-12-22T13:12:55Z"
     },
     {
       "id": "digital-credentials",
@@ -25182,9 +22692,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-11-24T10:10:01Z"
+      "lastActivityAt": "2026-12-22T13:14:31Z"
     },
     {
       "id": "font-palette-animation",
@@ -25247,485 +22771,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:34:27Z"
-    },
-    {
-      "id": "iterator-includes",
-      "slug": "iterator-includes",
-      "title": "Iterator includes()",
-      "summary": "Developer demand and implementation evidence for Iterator Includes.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 953,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/953"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/iterator-includes/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 2,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 17.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 8.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.07,
-        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 1,
-        "score7d": 0,
-        "score30d": 3.2
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-17",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-18",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-19",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-20",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-21",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-22",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-26",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-27",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-28",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-30",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-01",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-02",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-03",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-04",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-05",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-06",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-09",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-10",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-11",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-15",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-16",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-17",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-18",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-19",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-20",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        },
-        {
-          "date": "2026-12-21",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-21T13:38:05Z"
     },
     {
       "id": "khr-parallel-shader-compile",
@@ -27404,9 +24449,23 @@
             "workaroundBurden": 0,
             "composite": 8.8
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
         }
       ],
-      "lastActivityAt": "2026-11-24T10:10:11Z"
+      "lastActivityAt": "2026-12-22T13:14:39Z"
     },
     {
       "id": "app-migration",
@@ -28353,485 +25412,6 @@
       "lastActivityAt": "2026-08-26T12:09:02Z"
     },
     {
-      "id": "iterator-join",
-      "slug": "iterator-join",
-      "title": "Iterator join()",
-      "summary": "Developer demand and implementation evidence for Iterator Join.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 944,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/944"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/iterator-join/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 1,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 11.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 5.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.05,
-        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-11-17",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-18",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-19",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-20",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-21",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-22",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-26",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-27",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-28",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-11-30",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-01",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-02",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-03",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-04",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-05",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-06",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-09",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-10",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-11",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-15",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-16",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-17",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-18",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-19",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-20",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        },
-        {
-          "date": "2026-12-21",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-21T13:38:04Z"
-    },
-    {
       "id": "link-to",
       "slug": "link-to",
       "title": ":link-to()",
@@ -29417,9 +25997,9 @@
         "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
+        "votes7d": 0,
         "votes30d": 0,
-        "score7d": 5.6,
+        "score7d": 0,
         "score30d": 0
       },
       "comments": [],
@@ -29451,9 +26031,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:46Z"
+      "lastActivityAt": "2026-12-22T13:14:38Z"
     },
     {
       "id": "reporting-coep-violations",
@@ -30197,67 +26791,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T09:10:39Z"
-    },
-    {
-      "id": "wasm-multi-memory",
-      "slug": "wasm-multi-memory",
-      "title": "Multi-memory (WebAssembly)",
-      "summary": "A single module in WebAssembly can have multiple memories.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 223,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/223"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/wasm-multi-memory/",
-      "categories": [
-        "WebAssembly"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 1,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 11.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 5.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.05,
-        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:10:49Z"
     },
     {
       "id": "web-animations-iterationcomposite",
@@ -31096,9 +27629,9 @@
         "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
+        "votes7d": 0,
         "votes30d": 0,
-        "score7d": 5.6,
+        "score7d": 0,
         "score30d": 0
       },
       "comments": [],
@@ -31130,9 +27663,23 @@
             "workaroundBurden": 0,
             "composite": 5.6
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
         }
       ],
-      "lastActivityAt": "2026-12-05T14:45:47Z"
+      "lastActivityAt": "2026-12-22T13:14:40Z"
     },
     {
       "id": "writingsuggestions",
@@ -31334,9 +27881,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-23",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-21T13:38:06Z"
+      "lastActivityAt": "2026-12-23T11:06:27Z"
     },
     {
       "id": "document-isolation-policy",
@@ -31539,9 +28100,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-11-27T15:40:12Z"
+      "lastActivityAt": "2026-12-22T13:14:34Z"
     },
     {
       "id": "ident-function",
@@ -31598,23 +28173,37 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-22",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-08T17:19:15Z"
+      "lastActivityAt": "2026-12-22T13:14:35Z"
     },
     {
-      "id": "iterator-zip-zipkeyed",
-      "slug": "iterator-zip-zipkeyed",
-      "title": "Iterator.zip() and Iterator.zipKeyed()",
-      "summary": "Developer demand and implementation evidence for Iterator Zip Zipkeyed.",
+      "id": "mathml-a",
+      "slug": "mathml-a",
+      "title": "<a> (MathML)",
+      "summary": "Developer demand and implementation evidence for Mathml A.",
       "summaryKind": "editorial",
       "issue": {
         "owner": "web-platform-dx",
         "repo": "developer-signals",
-        "number": 950,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/950"
+        "number": 1005,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/1005"
       },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/iterator-zip-zipkeyed/",
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/mathml-a/",
       "categories": [
         "Other"
       ],
@@ -31645,427 +28234,7 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-17",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-18",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-19",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-20",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-21",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-22",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-24",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-26",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-27",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-28",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-11-30",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-01",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-02",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-03",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-04",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-05",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-06",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-08",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-09",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-10",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-11",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-12",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-15",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-16",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-17",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-18",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-19",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-20",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        },
-        {
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "votes": 0,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
@@ -32079,7 +28248,7 @@
           }
         }
       ],
-      "lastActivityAt": "2026-12-21T13:38:02Z"
+      "lastActivityAt": "2026-12-22T13:14:42Z"
     },
     {
       "id": "offline-audio-context-incremental-rendering",
@@ -32447,6 +28616,65 @@
       "lastActivityAt": "2026-12-08T17:19:17Z"
     },
     {
+      "id": "unload",
+      "slug": "unload",
+      "title": "unload",
+      "summary": "Developer demand and implementation evidence for Unload.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 1004,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/1004"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/unload/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 0,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 0,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 0
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0,
+        "rationale": "0 distinct qualified authors; 0 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-22T13:12:50Z"
+    },
+    {
       "id": "wasm-wide-arithmetic",
       "slug": "wasm-wide-arithmetic",
       "title": "Wide arithmetic (WebAssembly)",
@@ -32504,6 +28732,68 @@
         }
       ],
       "lastActivityAt": "2026-11-24T10:09:58Z"
+    },
+    {
+      "id": "webhid",
+      "slug": "webhid",
+      "title": "WebHID",
+      "summary": "The WebHID API provides access to Human Interface Devices (HID) that are connected to the user's device.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 1003,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/1003"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webhid/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 0,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 0,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 0
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0,
+        "rationale": "0 distinct qualified authors; 0 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-22T13:00:43Z"
     },
     {
       "id": "webrtc-diagnostic-logging",

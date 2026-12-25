@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-24T11:46:50.486Z",
-    "staleAfter": "2026-12-26T11:46:50.486Z",
+    "generatedAt": "2026-12-25T11:41:02.055Z",
+    "staleAfter": "2026-12-27T11:41:02.055Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,29 +10,24 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-24T11:46:50.486Z"
+        "retrievedAt": "2026-12-25T11:41:02.055Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-24T11:46:50.486Z"
+        "retrievedAt": "2026-12-25T11:41:02.055Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-24T11:46:50.486Z"
+        "retrievedAt": "2026-12-25T11:41:02.055Z"
       }
     ],
     "warnings": [
-      "border-shape: feed votes 111 differed from GitHub 112; GitHub value used.",
-      "calc-size: feed votes 65 differed from GitHub 66; GitHub value used.",
-      "flexbox-flex-wrap-balance: feed votes 73 differed from GitHub 74; GitHub value used.",
-      "focusgroup: feed votes 75 differed from GitHub 76; GitHub value used.",
-      "gap-decorations: feed votes 97 differed from GitHub 98; GitHub value used.",
-      "heading-offset: feed votes 12 differed from GitHub 13; GitHub value used.",
-      "line-clamp: feed votes 65 differed from GitHub 66; GitHub value used.",
-      "margin-trim: feed votes 80 differed from GitHub 81; GitHub value used.",
-      "scroll-triggered-animations: feed votes 37 differed from GitHub 38; GitHub value used."
+      "canvas-html: feed votes 39 differed from GitHub 40; GitHub value used.",
+      "document-picture-in-picture: feed votes 30 differed from GitHub 31; GitHub value used.",
+      "hanging-punctuation: feed votes 26 differed from GitHub 27; GitHub value used.",
+      "speculation-rules: feed votes 36 differed from GitHub 37; GitHub value used."
     ]
   },
   "features": [
@@ -2503,27 +2498,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 36,
+      "votes": 37,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.16,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 58.1,
+        "voteDemand": 58.5,
         "useCaseEvidence": 32.9,
         "workaroundBurden": 0,
-        "composite": 40.6
+        "composite": 40.8
       },
       "confidence": {
         "level": "medium",
         "score": 0.42,
-        "rationale": "2 distinct qualified authors; 36 issue votes; 50% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 37 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 0.2,
+        "score30d": 0.2
       },
       "comments": [
         {
@@ -2629,16 +2624,16 @@
         },
         {
           "date": "2026-12-22",
-          "votes": 36,
+          "votes": 37,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.16,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 58.1,
+            "voteDemand": 58.5,
             "useCaseEvidence": 32.9,
             "workaroundBurden": 0,
-            "composite": 40.6
+            "composite": 40.8
           }
         }
       ],
@@ -6213,6 +6208,101 @@
       "lastActivityAt": "2026-09-03T14:34:43Z"
     },
     {
+      "id": "canvas-html",
+      "slug": "canvas-html",
+      "title": "HTML in canvas",
+      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 569,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
+      "categories": [
+        "HTML elements",
+        "Canvas",
+        "WebGL",
+        "WebGPU"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 40,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 59.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29.9
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.24,
+        "rationale": "0 distinct qualified authors; 40 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 22,
+        "votes30d": 22,
+        "score7d": 6.2,
+        "score30d": 6.2
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "votes": 18,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 40,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 59.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.9
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:56Z"
+    },
+    {
       "id": "screen-capture",
       "slug": "screen-capture",
       "title": "Screen capture",
@@ -6414,101 +6504,6 @@
         }
       ],
       "lastActivityAt": "2026-11-02T13:41:18Z"
-    },
-    {
-      "id": "canvas-html",
-      "slug": "canvas-html",
-      "title": "HTML in canvas",
-      "summary": "A <canvas> HTML element with the layoutsubtree attribute can draw descendant elements in its rendering context. You can use it to style and layout text in a canvas, expose canvas content to browser features (like accessibility, translate, or find-in-page), and apply 2D and 3D effects to HTML.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 569,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/569"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/canvas-html/",
-      "categories": [
-        "HTML elements",
-        "Canvas",
-        "WebGL",
-        "WebGPU"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 39,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 59.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 29.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.24,
-        "rationale": "0 distinct qualified authors; 39 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 21,
-        "votes30d": 21,
-        "score7d": 6,
-        "score30d": 6
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-05",
-          "votes": 18,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 23.7
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 39,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 59.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:56Z"
     },
     {
       "id": "periodic-background-sync",
@@ -8013,21 +8008,21 @@
       "missingBrowsers": [
         "safari"
       ],
-      "votes": 30,
+      "votes": 31,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 55.2,
+        "voteDemand": 55.7,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 27.6
+        "composite": 27.9
       },
       "confidence": {
         "level": "low",
-        "score": 0.22,
-        "rationale": "0 distinct qualified authors; 30 issue votes; 0% of reviewed comments qualified."
+        "score": 0.23,
+        "rationale": "0 distinct qualified authors; 31 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -8074,16 +8069,16 @@
       "snapshots": [
         {
           "date": "2026-08-14",
-          "votes": 30,
+          "votes": 31,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 55.2,
+            "voteDemand": 55.7,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 27.6
+            "composite": 27.9
           }
         }
       ],
@@ -8523,6 +8518,69 @@
       "lastActivityAt": "2026-12-02T03:17:09Z"
     },
     {
+      "id": "hanging-punctuation",
+      "slug": "hanging-punctuation",
+      "title": "Hanging punctuation",
+      "summary": "The hanging-punctuation CSS property puts punctuation characters outside of the box to align the text with the rest of the document.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 302,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/302"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/hanging-punctuation/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "votes": 27,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 53.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 26.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.22,
+        "rationale": "0 distinct qualified authors; 27 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 27,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 53.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 26.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:49:40Z"
+    },
+    {
       "id": "meta-text-scale",
       "slug": "meta-text-scale",
       "title": "<meta name=\"text-scale\">",
@@ -8706,69 +8764,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:35:46Z"
-    },
-    {
-      "id": "hanging-punctuation",
-      "slug": "hanging-punctuation",
-      "title": "Hanging punctuation",
-      "summary": "The hanging-punctuation CSS property puts punctuation characters outside of the box to align the text with the rest of the document.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 302,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/302"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/hanging-punctuation/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 26,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 53,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 26.5
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.21,
-        "rationale": "0 distinct qualified authors; 26 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 26,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.5
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:49:40Z"
     },
     {
       "id": "manifest",
@@ -9469,20 +9464,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-18",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-19",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -9901,9 +9882,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-24",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-23T12:45:33Z"
+      "lastActivityAt": "2026-12-24T12:51:15Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13425,20 +13420,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-17",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-18",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13857,9 +13838,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-24",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-23T12:45:34Z"
+      "lastActivityAt": "2026-12-24T12:51:16Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -27905,9 +27900,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-24",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-23T12:45:35Z"
+      "lastActivityAt": "2026-12-24T12:51:17Z"
     },
     {
       "id": "document-isolation-policy",

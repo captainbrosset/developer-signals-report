@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-25T11:41:02.055Z",
-    "staleAfter": "2026-12-27T11:41:02.055Z",
+    "generatedAt": "2026-12-26T11:10:01.053Z",
+    "staleAfter": "2026-12-28T11:10:01.053Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,24 +10,22 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-25T11:41:02.055Z"
+        "retrievedAt": "2026-12-26T11:10:01.053Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-25T11:41:02.055Z"
+        "retrievedAt": "2026-12-26T11:10:01.053Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-25T11:41:02.055Z"
+        "retrievedAt": "2026-12-26T11:10:01.053Z"
       }
     ],
     "warnings": [
-      "canvas-html: feed votes 39 differed from GitHub 40; GitHub value used.",
-      "document-picture-in-picture: feed votes 30 differed from GitHub 31; GitHub value used.",
-      "hanging-punctuation: feed votes 26 differed from GitHub 27; GitHub value used.",
-      "speculation-rules: feed votes 36 differed from GitHub 37; GitHub value used."
+      "border-shape: feed votes 112 differed from GitHub 113; GitHub value used.",
+      "webhid: feed votes 0 differed from GitHub 1; GitHub value used."
     ]
   },
   "features": [
@@ -1856,8 +1854,8 @@
       },
       "confidence": {
         "level": "low",
-        "score": 0.39,
-        "rationale": "1 distinct qualified author; 122 issue votes; 25% of reviewed comments qualified."
+        "score": 0.38,
+        "rationale": "1 distinct qualified author; 122 issue votes; 20% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -1934,6 +1932,23 @@
             "developer experience"
           ],
           "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAAB4g9fAQ",
+          "author": "alice-null",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/303#issuecomment-8087625473",
+          "createdAt": "2026-12-26T07:28:42Z",
+          "body": "note: I am rather new to CSS. There is a decent chance there's some workaround I don't know about.\n## What I want to do with this feature\nI like squares! My `userChrome.css` has\n```CSS\n* {\n         border-radius: 0 !important;\n}\n```\nin it, and I have the same thing on every website via the `Stylus` plugin.\nSome things are intended to be rounded, and squaring them removes useful distinguishment between adjacent items.\nIdeally, I would be able to keep my squares, without adding ambiguity. Being able to set border to some default (eg: `border: 1px solid black`) would be useful. If I do that for everything, then my entire screen gets covered in borders. Ideally, I would be able to have some form of conditional: only adding a border if there was a non-zero border radius, and there wasn't already a border.\n## What I'm having to do in the meantime\nManually adding a new CSS rule every time it comes up*. Fine, but would be more convenient if I didn't have to.\n*It hasn't actually come up yet. This is a very low priority issue. It would be cool if it got fixed, but I believe there are security ramifications to `if()` in CSS, and it's really very unimportant.",
+          "parsedGoal": "I like squares! My userChrome.css has code sample in it, and I have the same thing on every website via the Stylus plugin. Some things are intended to be rounded, and squaring them removes useful distinguishment between adjacent items. Ideally, I would be able to keep my squares, without adding ambiguity. Being able to set border to some default (eg: border: 1px solid black) would be useful. If I do that for everything, then my entire screen gets covered in borders. Ideally, I would be able to have some form of conditional: only adding a border if there was a non-zero border radius, and there wasn't already a border.",
+          "parsedWorkaround": "Manually adding a new CSS rule every time it comes up. Fine, but would be more convenient if I didn't have to. It hasn't actually come up yet. This is a very low priority issue. It would be cool if it got fixed, but I believe there are security ramifications to if() in CSS, and it's really very unimportant.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
         }
       ],
       "snapshots": [
@@ -1964,9 +1979,23 @@
             "workaroundBurden": 0,
             "composite": 46
           }
+        },
+        {
+          "date": "2026-12-26",
+          "votes": 122,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0.08,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 77.4,
+            "useCaseEvidence": 20.9,
+            "workaroundBurden": 0,
+            "composite": 46
+          }
         }
       ],
-      "lastActivityAt": "2026-12-22T13:13:44Z"
+      "lastActivityAt": "2026-12-26T07:28:42Z"
     },
     {
       "id": "interpolate-size",
@@ -2102,13 +2131,13 @@
         "firefox",
         "safari"
       ],
-      "votes": 112,
+      "votes": 113,
       "qualifiedAuthors": 1,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 76,
+        "voteDemand": 76.2,
         "useCaseEvidence": 19.8,
         "workaroundBurden": 0,
         "composite": 45
@@ -2116,11 +2145,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.54,
-        "rationale": "1 distinct qualified author; 112 issue votes; 100% of reviewed comments qualified."
+        "rationale": "1 distinct qualified author; 113 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 84,
-        "votes30d": 84,
+        "votes7d": 85,
+        "votes30d": 85,
         "score7d": 17.9,
         "score30d": 17.9
       },
@@ -2161,13 +2190,13 @@
         },
         {
           "date": "2026-09-14",
-          "votes": 112,
+          "votes": 113,
           "qualifiedAuthors": 1,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 76,
+            "voteDemand": 76.2,
             "useCaseEvidence": 19.8,
             "workaroundBurden": 0,
             "composite": 45
@@ -8302,6 +8331,69 @@
       "lastActivityAt": "2026-10-06T08:19:58Z"
     },
     {
+      "id": "hanging-punctuation",
+      "slug": "hanging-punctuation",
+      "title": "Hanging punctuation",
+      "summary": "The hanging-punctuation CSS property puts punctuation characters outside of the box to align the text with the rest of the document.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 302,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/302"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/hanging-punctuation/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox"
+      ],
+      "votes": 28,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 54.2,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 27.1
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.22,
+        "rationale": "0 distinct qualified authors; 28 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 28,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 54.2,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.1
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:49:40Z"
+    },
+    {
       "id": "notifications",
       "slug": "notifications",
       "title": "Notifications",
@@ -8516,69 +8608,6 @@
         }
       ],
       "lastActivityAt": "2026-12-02T03:17:09Z"
-    },
-    {
-      "id": "hanging-punctuation",
-      "slug": "hanging-punctuation",
-      "title": "Hanging punctuation",
-      "summary": "The hanging-punctuation CSS property puts punctuation characters outside of the box to align the text with the rest of the document.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 302,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/302"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/hanging-punctuation/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox"
-      ],
-      "votes": 27,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 53.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 26.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.22,
-        "rationale": "0 distinct qualified authors; 27 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 27,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:49:40Z"
     },
     {
       "id": "meta-text-scale",
@@ -9464,20 +9493,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-19",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-20",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -9896,9 +9911,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-25",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-24T12:51:15Z"
+      "lastActivityAt": "2026-12-25T12:42:14Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13420,20 +13449,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-18",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-19",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13852,9 +13867,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-25",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-24T12:51:16Z"
+      "lastActivityAt": "2026-12-25T12:42:15Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -19688,7 +19717,23 @@
         "score7d": 0,
         "score30d": 0
       },
-      "comments": [],
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAAB4e_J3w",
+          "author": "vogelezangesmee482-cell",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/383#issuecomment-8085555679",
+          "createdAt": "2026-12-26T05:28:52Z",
+          "body": "Oké",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "template-only",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
       "snapshots": [
         {
           "date": "2026-09-03",
@@ -19703,9 +19748,23 @@
             "workaroundBurden": 0,
             "composite": 12.9
           }
+        },
+        {
+          "date": "2026-12-26",
+          "votes": 4,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 25.9,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 12.9
+          }
         }
       ],
-      "lastActivityAt": "2026-09-03T14:35:26Z"
+      "lastActivityAt": "2026-12-26T05:28:52Z"
     },
     {
       "id": "smooth",
@@ -27103,6 +27162,68 @@
       "lastActivityAt": "2026-08-26T12:08:51Z"
     },
     {
+      "id": "webhid",
+      "slug": "webhid",
+      "title": "WebHID",
+      "summary": "The WebHID API provides access to Human Interface Devices (HID) that are connected to the user's device.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 1003,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/1003"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webhid/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 1,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 11.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 5.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.05,
+        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "votes": 1,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 11.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 5.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-22T13:00:43Z"
+    },
+    {
       "id": "webxr-anchors",
       "slug": "webxr-anchors",
       "title": "Anchors (WebXR)",
@@ -27914,9 +28035,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-25",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-24T12:51:17Z"
+      "lastActivityAt": "2026-12-25T12:42:16Z"
     },
     {
       "id": "document-isolation-policy",
@@ -28751,68 +28886,6 @@
         }
       ],
       "lastActivityAt": "2026-11-24T10:09:58Z"
-    },
-    {
-      "id": "webhid",
-      "slug": "webhid",
-      "title": "WebHID",
-      "summary": "The WebHID API provides access to Human Interface Devices (HID) that are connected to the user's device.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 1003,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/1003"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webhid/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 0,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 0,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 0
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0,
-        "rationale": "0 distinct qualified authors; 0 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-12-22",
-          "votes": 0,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 0,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 0
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-22T13:00:43Z"
     },
     {
       "id": "webrtc-diagnostic-logging",

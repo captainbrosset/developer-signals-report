@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-26T11:10:01.053Z",
-    "staleAfter": "2026-12-28T11:10:01.053Z",
+    "generatedAt": "2026-12-27T11:18:46.368Z",
+    "staleAfter": "2026-12-29T11:18:46.368Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,22 +10,23 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-26T11:10:01.053Z"
+        "retrievedAt": "2026-12-27T11:18:46.368Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-26T11:10:01.053Z"
+        "retrievedAt": "2026-12-27T11:18:46.368Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-26T11:10:01.053Z"
+        "retrievedAt": "2026-12-27T11:18:46.368Z"
       }
     ],
     "warnings": [
-      "border-shape: feed votes 112 differed from GitHub 113; GitHub value used.",
-      "webhid: feed votes 0 differed from GitHub 1; GitHub value used."
+      "flexbox-flex-wrap-balance: feed votes 74 differed from GitHub 75; GitHub value used.",
+      "interpolate-size: feed votes 105 differed from GitHub 106; GitHub value used.",
+      "local-fonts: feed votes 11 differed from GitHub 12; GitHub value used."
     ]
   },
   "features": [
@@ -2019,26 +2020,26 @@
         "firefox",
         "safari"
       ],
-      "votes": 105,
+      "votes": 106,
       "qualifiedAuthors": 1,
       "reactionBoost": 0.2,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 75,
+        "voteDemand": 75.2,
         "useCaseEvidence": 22.5,
         "workaroundBurden": 0,
-        "composite": 45.4
+        "composite": 45.5
       },
       "confidence": {
         "level": "medium",
         "score": 0.44,
-        "rationale": "1 distinct qualified author; 105 issue votes; 50% of reviewed comments qualified."
+        "rationale": "1 distinct qualified author; 106 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 21,
+        "votes7d": 22,
         "votes30d": 0,
-        "score7d": 1.8,
+        "score7d": 1.9,
         "score30d": 0
       },
       "comments": [
@@ -2095,16 +2096,16 @@
         },
         {
           "date": "2026-09-29",
-          "votes": 105,
+          "votes": 106,
           "qualifiedAuthors": 1,
           "reactionBoost": 0.2,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 75,
+            "voteDemand": 75.2,
             "useCaseEvidence": 22.5,
             "workaroundBurden": 0,
-            "composite": 45.4
+            "composite": 45.5
           }
         }
       ],
@@ -4472,21 +4473,21 @@
         "firefox",
         "safari"
       ],
-      "votes": 74,
+      "votes": 75,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 69.5,
+        "voteDemand": 69.7,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 34.7
+        "composite": 34.8
       },
       "confidence": {
         "level": "low",
         "score": 0.28,
-        "rationale": "0 distinct qualified authors; 74 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 75 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -4498,16 +4499,16 @@
       "snapshots": [
         {
           "date": "2026-09-03",
-          "votes": 74,
+          "votes": 75,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 69.5,
+            "voteDemand": 69.7,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 34.7
+            "composite": 34.8
           }
         }
       ],
@@ -5192,6 +5193,108 @@
       "lastActivityAt": "2026-09-25T19:25:38Z"
     },
     {
+      "id": "local-fonts",
+      "slug": "local-fonts",
+      "title": "Local fonts",
+      "summary": "The window.queryLocalFonts() method returns an array of locally-installed fonts, each represented by a FontData object.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 174,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/174"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/local-fonts/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 12,
+      "qualifiedAuthors": 2,
+      "reactionBoost": 0.04,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 41.3,
+        "useCaseEvidence": 31.8,
+        "workaroundBurden": 0,
+        "composite": 31.8
+      },
+      "confidence": {
+        "level": "medium",
+        "score": 0.45,
+        "rationale": "2 distinct qualified authors; 12 issue votes; 100% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM7aXJyv",
+          "author": "ApoloApps",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/174#issuecomment-3663502511",
+          "createdAt": "2025-12-17T03:40:24Z",
+          "body": "## What I want to do with this feature\nFor offline first apps, it is nice to have customization on the font based on the user’s local fonts.\nIt also avoids downloading a font file online which adds time-to-display. \nThe user might prefer fonts that they're more familiarized with\nIt is nice to have for better DX overall\n\n## What I'm having to do in the meantime\nThere is no other way of getting local fonts, unless you ask with input, but that is one more blocker that could be avoided for better UX, especially for general users",
+          "parsedGoal": "For offline first apps, it is nice to have customization on the font based on the user’s local fonts. It also avoids downloading a font file online which adds time-to-display. The user might prefer fonts that they're more familiarized with It is nice to have for better DX overall",
+          "parsedWorkaround": "There is no other way of getting local fonts, unless you ask with input, but that is one more blocker that could be avoided for better UX, especially for general users",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "date & time",
+            "installed apps"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "For offline first apps, it is nice to have customization on the font based on the user’s local fonts. It also avoids downloading a font file online which adds time-to-display. The…",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABIH5UeA",
+          "author": "AzuraHorizons",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/174#issuecomment-4840117368",
+          "createdAt": "2026-06-30T05:13:05Z",
+          "body": "## What I want to do with this feature\n\nI use image editing/design apps in my browser, like Photopea and Figma, and use locally-installed fonts all the time. Widespread browser-wide local font support would make my life far easier by making integrations seamless.\n\n## What I'm having to do in the meantime\n\nIn Photopea, I have to manually load each font every single time I need a new local font. In Figma, I have to run a program that acts as an intermediary, and does not work half the time. Local font support would make my life far easier.",
+          "parsedGoal": "I use image editing/design apps in my browser, like Photopea and Figma, and use locally-installed fonts all the time. Widespread browser-wide local font support would make my life far easier by making integrations seamless.",
+          "parsedWorkaround": "In Photopea, I have to manually load each font every single time I need a new local font. In Figma, I have to run a program that acts as an intermediary, and does not work half the time. Local font support would make my life far easier.",
+          "positiveReactions": 1,
+          "classification": "qualified",
+          "themes": [
+            "date & time",
+            "media",
+            "installed apps"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I use image editing/design apps in my browser, like Photopea and Figma, and use locally-installed fonts all the time. Widespread browser-wide local font support would make my life…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 12,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0.04,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 41.3,
+            "useCaseEvidence": 31.8,
+            "workaroundBurden": 0,
+            "composite": 31.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:47:17Z"
+    },
+    {
       "id": "barcode",
       "slug": "barcode",
       "title": "Barcode detector",
@@ -5440,108 +5543,6 @@
         }
       ],
       "lastActivityAt": "2026-11-02T13:41:26Z"
-    },
-    {
-      "id": "local-fonts",
-      "slug": "local-fonts",
-      "title": "Local fonts",
-      "summary": "The window.queryLocalFonts() method returns an array of locally-installed fonts, each represented by a FontData object.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 174,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/174"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/local-fonts/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 11,
-      "qualifiedAuthors": 2,
-      "reactionBoost": 0.04,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 40,
-        "useCaseEvidence": 31.8,
-        "workaroundBurden": 0,
-        "composite": 31.1
-      },
-      "confidence": {
-        "level": "medium",
-        "score": 0.44,
-        "rationale": "2 distinct qualified authors; 11 issue votes; 100% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM7aXJyv",
-          "author": "ApoloApps",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/174#issuecomment-3663502511",
-          "createdAt": "2025-12-17T03:40:24Z",
-          "body": "## What I want to do with this feature\nFor offline first apps, it is nice to have customization on the font based on the user’s local fonts.\nIt also avoids downloading a font file online which adds time-to-display. \nThe user might prefer fonts that they're more familiarized with\nIt is nice to have for better DX overall\n\n## What I'm having to do in the meantime\nThere is no other way of getting local fonts, unless you ask with input, but that is one more blocker that could be avoided for better UX, especially for general users",
-          "parsedGoal": "For offline first apps, it is nice to have customization on the font based on the user’s local fonts. It also avoids downloading a font file online which adds time-to-display. The user might prefer fonts that they're more familiarized with It is nice to have for better DX overall",
-          "parsedWorkaround": "There is no other way of getting local fonts, unless you ask with input, but that is one more blocker that could be avoided for better UX, especially for general users",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "date & time",
-            "installed apps"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "For offline first apps, it is nice to have customization on the font based on the user’s local fonts. It also avoids downloading a font file online which adds time-to-display. The…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABIH5UeA",
-          "author": "AzuraHorizons",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/174#issuecomment-4840117368",
-          "createdAt": "2026-06-30T05:13:05Z",
-          "body": "## What I want to do with this feature\n\nI use image editing/design apps in my browser, like Photopea and Figma, and use locally-installed fonts all the time. Widespread browser-wide local font support would make my life far easier by making integrations seamless.\n\n## What I'm having to do in the meantime\n\nIn Photopea, I have to manually load each font every single time I need a new local font. In Figma, I have to run a program that acts as an intermediary, and does not work half the time. Local font support would make my life far easier.",
-          "parsedGoal": "I use image editing/design apps in my browser, like Photopea and Figma, and use locally-installed fonts all the time. Widespread browser-wide local font support would make my life far easier by making integrations seamless.",
-          "parsedWorkaround": "In Photopea, I have to manually load each font every single time I need a new local font. In Figma, I have to run a program that acts as an intermediary, and does not work half the time. Local font support would make my life far easier.",
-          "positiveReactions": 1,
-          "classification": "qualified",
-          "themes": [
-            "date & time",
-            "media",
-            "installed apps"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I use image editing/design apps in my browser, like Photopea and Figma, and use locally-installed fonts all the time. Widespread browser-wide local font support would make my life…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 11,
-          "qualifiedAuthors": 2,
-          "reactionBoost": 0.04,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 40,
-            "useCaseEvidence": 31.8,
-            "workaroundBurden": 0,
-            "composite": 31.1
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:47:17Z"
     },
     {
       "id": "scroll-markers",
@@ -9493,20 +9494,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-20",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-21",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -9925,9 +9912,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-26",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-25T12:42:14Z"
+      "lastActivityAt": "2026-12-26T11:59:13Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13449,20 +13450,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-19",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-20",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13881,9 +13868,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-26",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-25T12:42:15Z"
+      "lastActivityAt": "2026-12-26T11:59:14Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -28049,9 +28050,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-26",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-25T12:42:16Z"
+      "lastActivityAt": "2026-12-26T11:59:15Z"
     },
     {
       "id": "document-isolation-policy",

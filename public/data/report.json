@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-27T11:18:46.368Z",
-    "staleAfter": "2026-12-29T11:18:46.368Z",
+    "generatedAt": "2026-12-28T13:30:40.869Z",
+    "staleAfter": "2026-12-30T13:30:40.869Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,23 +10,24 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-27T11:18:46.368Z"
+        "retrievedAt": "2026-12-28T13:30:40.869Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-27T11:18:46.368Z"
+        "retrievedAt": "2026-12-28T13:30:40.869Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-27T11:18:46.368Z"
+        "retrievedAt": "2026-12-28T13:30:40.869Z"
       }
     ],
     "warnings": [
-      "flexbox-flex-wrap-balance: feed votes 74 differed from GitHub 75; GitHub value used.",
-      "interpolate-size: feed votes 105 differed from GitHub 106; GitHub value used.",
-      "local-fonts: feed votes 11 differed from GitHub 12; GitHub value used."
+      "corner-shape: feed votes 161 differed from GitHub 162; GitHub value used.",
+      "customizable-select: feed votes 277 differed from GitHub 278; GitHub value used.",
+      "view-transitions-element-scoped: feed votes 27 differed from GitHub 29; GitHub value used.",
+      "web-midi: feed votes 22 differed from GitHub 23; GitHub value used."
     ]
   },
   "features": [
@@ -956,27 +957,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 277,
+      "votes": 278,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.24,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 90.5,
+        "voteDemand": 90.6,
         "useCaseEvidence": 33.6,
         "workaroundBurden": 0,
-        "composite": 57
+        "composite": 57.1
       },
       "confidence": {
         "level": "medium",
         "score": 0.58,
-        "rationale": "2 distinct qualified authors; 277 issue votes; 100% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 278 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 4,
-        "votes30d": 4,
-        "score7d": 4.7,
-        "score30d": 4.7
+        "votes7d": 5,
+        "votes30d": 5,
+        "score7d": 4.8,
+        "score30d": 4.8
       },
       "comments": [
         {
@@ -1061,16 +1062,16 @@
         },
         {
           "date": "2026-11-19",
-          "votes": 277,
+          "votes": 278,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.24,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 90.5,
+            "voteDemand": 90.6,
             "useCaseEvidence": 33.6,
             "workaroundBurden": 0,
-            "composite": 57
+            "composite": 57.1
           }
         }
       ],
@@ -1097,25 +1098,25 @@
         "firefox",
         "safari"
       ],
-      "votes": 161,
+      "votes": 162,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.16,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 81.8,
+        "voteDemand": 81.9,
         "useCaseEvidence": 40.8,
         "workaroundBurden": 0,
         "composite": 55.2
       },
       "confidence": {
         "level": "medium",
-        "score": 0.53,
-        "rationale": "3 distinct qualified authors; 161 issue votes; 50% of reviewed comments qualified."
+        "score": 0.51,
+        "rationale": "3 distinct qualified authors; 162 issue votes; 43% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 9,
+        "votes7d": 1,
+        "votes30d": 10,
         "score7d": 0,
         "score30d": 0.5
       },
@@ -1217,6 +1218,23 @@
           "workaroundSeverity": "none",
           "generatedSummary": "My work consists of coding stream overlays and sometimes the design isn't just a simple rounded corner",
           "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAAB5N-YWA",
+          "author": "ftzi",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/398#issuecomment-8134826072",
+          "createdAt": "2026-12-28T00:52:28Z",
+          "body": "## What I want to do with this feature\n\nSimple border radii are too simple and boring, give us some sexy curves\n\n## What I'm having to do in the meantime\n\nI have to see boring curves instead :-(",
+          "parsedGoal": "Simple border radii are too simple and boring, give us some sexy curves",
+          "parsedWorkaround": "I have to see boring curves instead :-(",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
         }
       ],
       "snapshots": [
@@ -1303,9 +1321,23 @@
             "workaroundBurden": 0,
             "composite": 55.2
           }
+        },
+        {
+          "date": "2026-12-28",
+          "votes": 162,
+          "qualifiedAuthors": 3,
+          "reactionBoost": 0.16,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 81.9,
+            "useCaseEvidence": 40.8,
+            "workaroundBurden": 0,
+            "composite": 55.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-22T13:13:49Z"
+      "lastActivityAt": "2026-12-28T00:52:28Z"
     },
     {
       "id": "function",
@@ -3661,6 +3693,180 @@
       "lastActivityAt": "2026-10-20T17:39:50Z"
     },
     {
+      "id": "web-midi",
+      "slug": "web-midi",
+      "title": "Web MIDI",
+      "summary": "The Web MIDI API enables selecting MIDI input and output devices and sending and receiving MIDI messages.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 50,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/50"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/web-midi/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 23,
+      "qualifiedAuthors": 2,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 51.1,
+        "useCaseEvidence": 31.4,
+        "workaroundBurden": 0,
+        "composite": 36.6
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.39,
+        "rationale": "2 distinct qualified authors; 23 issue votes; 50% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 5,
+        "votes30d": 7,
+        "score7d": 6,
+        "score30d": 6.9
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABQkZByw",
+          "author": "pitrackster",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-5406867915",
+          "createdAt": "2026-08-25T07:16:48Z",
+          "body": "## What I want to do with this feature\n\nFirefox is my go to webrowser on all my devices (laptop / handled / android...) because it allows privacy and choices. \nI want to be able to create simple \"touchable\" applications to control midi instruments or DAWs and I want to make them fully working in any OS / device. This is why I choose HTML /JavaScript as \"technical stack\" and this is why I would like to be able to use this API with firefox Desktop / Android.",
+          "parsedGoal": "Firefox is my go to webrowser on all my devices (laptop / handled / android...) because it allows privacy and choices. I want to be able to create simple \"touchable\" applications to control midi instruments or DAWs and I want to make them fully working in any OS / device. This is why I choose HTML /JavaScript as \"technical stack\" and this is why I would like to be able to use this API with firefox Desktop / Android.",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABWtCQ9A",
+          "author": "Jaefae",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-5818585332",
+          "createdAt": "2026-09-24T17:04:21Z",
+          "body": "## What I want to do with this feature\nI'm building a web application for sightreading/rythmn practice. Midi support allows users to practice with real instruments, but the lack of widespread availability makes the application browser dependent.\n## What I'm having to do in the meantime\nAs of now, users not on supported browsers are barred from midi support and suggested to use other browsers. This adds more friction to practice and discourages users from using my application.",
+          "parsedGoal": "I'm building a web application for sightreading/rythmn practice. Midi support allows users to practice with real instruments, but the lack of widespread availability makes the application browser dependent.",
+          "parsedWorkaround": "As of now, users not on supported browsers are barred from midi support and suggested to use other browsers. This adds more friction to practice and discourages users from using my application.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I'm building a web application for sightreading/rythmn practice. Midi support allows users to practice with real instruments, but the lack of widespread availability makes the app…",
+          "summaryKind": "source-excerpt"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABe6qRcw",
+          "author": "dalingux",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-6369743219",
+          "createdAt": "2026-10-23T16:32:35Z",
+          "body": "## What I want to do with this feature\n\nAs a Linux user it's a nonsense to use another browser than firefox, now more and more synth can  be controlled by the browser (like the tsunami FM-1 or the Volca FM). So have this feature maybe with a switch for activate (like you do for AI)\nThanks.",
+          "parsedGoal": "As a Linux user it's a nonsense to use another browser than firefox, now more and more synth can be controlled by the browser (like the tsunami FM-1 or the Volca FM). So have this feature maybe with a switch for activate (like you do for AI) Thanks.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABnuUOzw",
+          "author": "benkeia",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-6960778959",
+          "createdAt": "2026-11-17T20:56:39Z",
+          "body": "## What I want to do with this feature\n\nI want to build interactive web audio, creative coding, and 3D experiences that connect directly to physical MIDI hardware (keyboards, pads, and controllers) with plug-and-play simplicity.\n\nThe web should be an open, zero-install platform for interactive music tools, live visuals, and digital instruments without requiring users to download native software. \n\nHaving this work reliably across all major browser engines—especially lightweight and privacy-focused alternatives like Firefox and Zen Browser is essential in my opinion.\n\n## What I'm having to do in the meantime\n\nRight now, the lack of universal Web MIDI support is a major blocker:\n\n- **Forcing users to switch to Chrome**: I have to tell users on Firefox, Zen, or Safari that the experience simply doesn't work and force them onto Chromium.\n- **Heavy workarounds**: The only workarounds require running local desktop bridge apps (WebSockets / Node) or bundling everything into Electron, which introduces latency, complex setup for users, and high memory usage.\n\nReliable Web MIDI across all browsers is the only clean way to make the web a viable platform for creative hardware.",
+          "parsedGoal": "I want to build interactive web audio, creative coding, and 3D experiences that connect directly to physical MIDI hardware (keyboards, pads, and controllers) with plug-and-play simplicity. The web should be an open, zero-install platform for interactive music tools, live visuals, and digital instruments without requiring users to download native software. Having this work reliably across all major browser engines—especially lightweight and privacy-focused alternatives like Firefox and Zen Browser is essential in my opinion.",
+          "parsedWorkaround": "Right now, the lack of universal Web MIDI support is a major blocker: - Forcing users to switch to Chrome: I have to tell users on Firefox, Zen, or Safari that the experience simply doesn't work and force them onto Chromium. - Heavy workarounds: The only workarounds require running local desktop bridge apps (WebSockets / Node) or bundling everything into Electron, which introduces latency, complex setup for users, and high memory usage. Reliable Web MIDI across all browsers is the only clean way to make the web a viable platform for creative hardware.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "accessibility",
+            "media",
+            "installed apps"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "I want to build interactive web audio, creative coding, and 3D experiences that connect directly to physical MIDI hardware (keyboards, pads, and controllers) with plug-and-play si…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-25",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
+        },
+        {
+          "date": "2026-09-25",
+          "votes": 16,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 45.6,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 29.7
+          }
+        },
+        {
+          "date": "2026-10-23",
+          "votes": 18,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 47.4,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 30.6
+          }
+        },
+        {
+          "date": "2026-11-17",
+          "votes": 23,
+          "qualifiedAuthors": 2,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 51.1,
+            "useCaseEvidence": 31.4,
+            "workaroundBurden": 0,
+            "composite": 36.6
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-17T20:56:40Z"
+    },
+    {
       "id": "layout-instability",
       "slug": "layout-instability",
       "title": "Layout instability",
@@ -3802,180 +4008,6 @@
         }
       ],
       "lastActivityAt": "2026-10-17T12:17:08Z"
-    },
-    {
-      "id": "web-midi",
-      "slug": "web-midi",
-      "title": "Web MIDI",
-      "summary": "The Web MIDI API enables selecting MIDI input and output devices and sending and receiving MIDI messages.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 50,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/50"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/web-midi/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 22,
-      "qualifiedAuthors": 2,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 50.4,
-        "useCaseEvidence": 31.4,
-        "workaroundBurden": 0,
-        "composite": 36.2
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.39,
-        "rationale": "2 distinct qualified authors; 22 issue votes; 50% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 4,
-        "votes30d": 6,
-        "score7d": 5.6,
-        "score30d": 6.5
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABQkZByw",
-          "author": "pitrackster",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-5406867915",
-          "createdAt": "2026-08-25T07:16:48Z",
-          "body": "## What I want to do with this feature\n\nFirefox is my go to webrowser on all my devices (laptop / handled / android...) because it allows privacy and choices. \nI want to be able to create simple \"touchable\" applications to control midi instruments or DAWs and I want to make them fully working in any OS / device. This is why I choose HTML /JavaScript as \"technical stack\" and this is why I would like to be able to use this API with firefox Desktop / Android.",
-          "parsedGoal": "Firefox is my go to webrowser on all my devices (laptop / handled / android...) because it allows privacy and choices. I want to be able to create simple \"touchable\" applications to control midi instruments or DAWs and I want to make them fully working in any OS / device. This is why I choose HTML /JavaScript as \"technical stack\" and this is why I would like to be able to use this API with firefox Desktop / Android.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABWtCQ9A",
-          "author": "Jaefae",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-5818585332",
-          "createdAt": "2026-09-24T17:04:21Z",
-          "body": "## What I want to do with this feature\nI'm building a web application for sightreading/rythmn practice. Midi support allows users to practice with real instruments, but the lack of widespread availability makes the application browser dependent.\n## What I'm having to do in the meantime\nAs of now, users not on supported browsers are barred from midi support and suggested to use other browsers. This adds more friction to practice and discourages users from using my application.",
-          "parsedGoal": "I'm building a web application for sightreading/rythmn practice. Midi support allows users to practice with real instruments, but the lack of widespread availability makes the application browser dependent.",
-          "parsedWorkaround": "As of now, users not on supported browsers are barred from midi support and suggested to use other browsers. This adds more friction to practice and discourages users from using my application.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I'm building a web application for sightreading/rythmn practice. Midi support allows users to practice with real instruments, but the lack of widespread availability makes the app…",
-          "summaryKind": "source-excerpt"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABe6qRcw",
-          "author": "dalingux",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-6369743219",
-          "createdAt": "2026-10-23T16:32:35Z",
-          "body": "## What I want to do with this feature\n\nAs a Linux user it's a nonsense to use another browser than firefox, now more and more synth can  be controlled by the browser (like the tsunami FM-1 or the Volca FM). So have this feature maybe with a switch for activate (like you do for AI)\nThanks.",
-          "parsedGoal": "As a Linux user it's a nonsense to use another browser than firefox, now more and more synth can be controlled by the browser (like the tsunami FM-1 or the Volca FM). So have this feature maybe with a switch for activate (like you do for AI) Thanks.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABnuUOzw",
-          "author": "benkeia",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/50#issuecomment-6960778959",
-          "createdAt": "2026-11-17T20:56:39Z",
-          "body": "## What I want to do with this feature\n\nI want to build interactive web audio, creative coding, and 3D experiences that connect directly to physical MIDI hardware (keyboards, pads, and controllers) with plug-and-play simplicity.\n\nThe web should be an open, zero-install platform for interactive music tools, live visuals, and digital instruments without requiring users to download native software. \n\nHaving this work reliably across all major browser engines—especially lightweight and privacy-focused alternatives like Firefox and Zen Browser is essential in my opinion.\n\n## What I'm having to do in the meantime\n\nRight now, the lack of universal Web MIDI support is a major blocker:\n\n- **Forcing users to switch to Chrome**: I have to tell users on Firefox, Zen, or Safari that the experience simply doesn't work and force them onto Chromium.\n- **Heavy workarounds**: The only workarounds require running local desktop bridge apps (WebSockets / Node) or bundling everything into Electron, which introduces latency, complex setup for users, and high memory usage.\n\nReliable Web MIDI across all browsers is the only clean way to make the web a viable platform for creative hardware.",
-          "parsedGoal": "I want to build interactive web audio, creative coding, and 3D experiences that connect directly to physical MIDI hardware (keyboards, pads, and controllers) with plug-and-play simplicity. The web should be an open, zero-install platform for interactive music tools, live visuals, and digital instruments without requiring users to download native software. Having this work reliably across all major browser engines—especially lightweight and privacy-focused alternatives like Firefox and Zen Browser is essential in my opinion.",
-          "parsedWorkaround": "Right now, the lack of universal Web MIDI support is a major blocker: - Forcing users to switch to Chrome: I have to tell users on Firefox, Zen, or Safari that the experience simply doesn't work and force them onto Chromium. - Heavy workarounds: The only workarounds require running local desktop bridge apps (WebSockets / Node) or bundling everything into Electron, which introduces latency, complex setup for users, and high memory usage. Reliable Web MIDI across all browsers is the only clean way to make the web a viable platform for creative hardware.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "accessibility",
-            "media",
-            "installed apps"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "I want to build interactive web audio, creative coding, and 3D experiences that connect directly to physical MIDI hardware (keyboards, pads, and controllers) with plug-and-play si…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-08-25",
-          "votes": 11,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 40,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 20
-          }
-        },
-        {
-          "date": "2026-09-25",
-          "votes": 16,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 45.6,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 29.7
-          }
-        },
-        {
-          "date": "2026-10-23",
-          "votes": 18,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 47.4,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 30.6
-          }
-        },
-        {
-          "date": "2026-11-17",
-          "votes": 22,
-          "qualifiedAuthors": 2,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 31.4,
-            "workaroundBurden": 0,
-            "composite": 36.2
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-17T20:56:40Z"
     },
     {
       "id": "margin-trim",
@@ -7078,6 +7110,68 @@
       "lastActivityAt": "2026-10-06T18:52:29Z"
     },
     {
+      "id": "template-for",
+      "slug": "template-for",
+      "title": "<template for>",
+      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 908,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 37,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 58.5,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 29.3
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.24,
+        "rationale": "0 distinct qualified authors; 37 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-05",
+          "votes": 37,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 58.5,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 29.3
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-05T09:30:22Z"
+    },
+    {
       "id": "show-picker-input",
       "slug": "show-picker-input",
       "title": "showPicker() for <input>",
@@ -7591,68 +7685,6 @@
       "lastActivityAt": "2026-09-18T16:17:48Z"
     },
     {
-      "id": "template-for",
-      "slug": "template-for",
-      "title": "<template for>",
-      "summary": "The <template for=\"…\"> HTML element replaces the content at a named range or insertion point, marked by the processing instructions <?start name=\"…\"> and <?end> or <?marker name=\"…\">. You can use this to stream or \"patch\" partial updates into the document out of order.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 908,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/908"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/template-for/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 36,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 58.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 29
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.23,
-        "rationale": "0 distinct qualified authors; 36 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-05",
-          "votes": 36,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 58.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 29
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-05T09:30:22Z"
-    },
-    {
       "id": "text-wrap-pretty",
       "slug": "text-wrap-pretty",
       "title": "text-wrap: pretty",
@@ -8113,6 +8145,68 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:48:26Z"
+    },
+    {
+      "id": "view-transitions-element-scoped",
+      "slug": "view-transitions-element-scoped",
+      "title": "Element-scoped view transitions",
+      "summary": "The startViewTransition() method of an Element object starts a view transition that affects only that element's DOM tree. You can use this to run separate elements' transitions concurrently.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 496,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/496"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/view-transitions-element-scoped/",
+      "categories": [
+        "View transitions"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 29,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 54.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 27.4
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.22,
+        "rationale": "0 distinct qualified authors; 29 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 29,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 54.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 27.4
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-03T14:35:46Z"
     },
     {
       "id": "opaquerange",
@@ -8732,68 +8826,6 @@
         }
       ],
       "lastActivityAt": "2026-08-14T14:45:23Z"
-    },
-    {
-      "id": "view-transitions-element-scoped",
-      "slug": "view-transitions-element-scoped",
-      "title": "Element-scoped view transitions",
-      "summary": "The startViewTransition() method of an Element object starts a view transition that affects only that element's DOM tree. You can use this to run separate elements' transitions concurrently.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 496,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/496"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/view-transitions-element-scoped/",
-      "categories": [
-        "View transitions"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 27,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 53.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 26.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.22,
-        "rationale": "0 distinct qualified authors; 27 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 27,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 53.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 26.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-03T14:35:46Z"
     },
     {
       "id": "manifest",
@@ -9494,20 +9526,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-21",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-22",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -9926,9 +9944,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-27",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-26T11:59:13Z"
+      "lastActivityAt": "2026-12-27T12:11:19Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13450,20 +13482,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-20",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-21",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13882,9 +13900,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-27",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-26T11:59:14Z"
+      "lastActivityAt": "2026-12-27T12:11:20Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -28064,9 +28096,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-27",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-26T11:59:15Z"
+      "lastActivityAt": "2026-12-27T12:11:21Z"
     },
     {
       "id": "document-isolation-policy",

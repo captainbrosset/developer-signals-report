@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-28T13:30:40.869Z",
-    "staleAfter": "2026-12-30T13:30:40.869Z",
+    "generatedAt": "2026-12-29T12:53:29.179Z",
+    "staleAfter": "2026-12-31T12:53:29.179Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,24 +10,24 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-28T13:30:40.869Z"
+        "retrievedAt": "2026-12-29T12:53:29.179Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-28T13:30:40.869Z"
+        "retrievedAt": "2026-12-29T12:53:29.179Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-28T13:30:40.869Z"
+        "retrievedAt": "2026-12-29T12:53:29.179Z"
       }
     ],
     "warnings": [
-      "corner-shape: feed votes 161 differed from GitHub 162; GitHub value used.",
-      "customizable-select: feed votes 277 differed from GitHub 278; GitHub value used.",
-      "view-transitions-element-scoped: feed votes 27 differed from GitHub 29; GitHub value used.",
-      "web-midi: feed votes 22 differed from GitHub 23; GitHub value used."
+      "function: feed votes 130 differed from GitHub 131; GitHub value used.",
+      "gamut-mapping: feed votes 6 differed from GitHub 7; GitHub value used.",
+      "measure-memory: feed votes 2 differed from GitHub 3; GitHub value used.",
+      "move-before: feed votes 44 differed from GitHub 45; GitHub value used."
     ]
   },
   "features": [
@@ -1360,13 +1360,13 @@
         "firefox",
         "safari"
       ],
-      "votes": 130,
+      "votes": 131,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.08,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 78.4,
+        "voteDemand": 78.5,
         "useCaseEvidence": 32.2,
         "workaroundBurden": 0,
         "composite": 50.5
@@ -1374,11 +1374,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.43,
-        "rationale": "2 distinct qualified authors; 130 issue votes; 22% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 131 issue votes; 22% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
+        "votes7d": 1,
+        "votes30d": 1,
         "score7d": 0,
         "score30d": 0
       },
@@ -1392,7 +1392,7 @@
           "body": "## What I want to do with this feature\n\nI'd like an easy way to make a color partially transparent, like `background-color: translucent(var(--m3c-on-background) / 0.08)`. I could literally define a `--translucent` function with `@function`.\n\n## What I'm having to do in the meantime\n\nMy two options are to write all colors as their RGB values (so I have to do `rgb(var(--m3c-background))` and `rgb(var(--m3c-on-background) / 0.08)`) or to manually write `rgb(from var(--m3c-on-background) r g b / 0.5)`. Both are so verbose I'm using a [custom Vite plugin](https://github.com/kTibow/vite-plugin-functions-mixins) instead.",
           "parsedGoal": "I'd like an easy way to make a color partially transparent, like background-color: translucent(var(--m3c-on-background) / 0.08). I could literally define a --translucent function with @function.",
           "parsedWorkaround": "My two options are to write all colors as their RGB values (so I have to do rgb(var(--m3c-background)) and rgb(var(--m3c-on-background) / 0.08)) or to manually write rgb(from var(--m3c-on-background) r g b / 0.5). Both are so verbose I'm using a custom Vite plugin instead.",
-          "positiveReactions": 2,
+          "positiveReactions": 3,
           "classification": "excluded",
           "exclusionReason": "insufficient-specificity",
           "themes": [
@@ -1570,13 +1570,13 @@
         },
         {
           "date": "2026-12-22",
-          "votes": 130,
+          "votes": 131,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.08,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 78.4,
+            "voteDemand": 78.5,
             "useCaseEvidence": 32.2,
             "workaroundBurden": 0,
             "composite": 50.5
@@ -5825,6 +5825,99 @@
       "lastActivityAt": "2026-08-26T12:10:04Z"
     },
     {
+      "id": "move-before",
+      "slug": "move-before",
+      "title": "moveBefore()",
+      "summary": "The moveBefore() DOM method relocates a node while preserving its state. For example, you can move the active element without losing focus, move an animated element without resetting the animation, or move an iframe without reloading its content.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 273,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/273"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/move-before/",
+      "categories": [
+        "DOM"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "safari"
+      ],
+      "votes": 45,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 61.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 30.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.25,
+        "rationale": "0 distinct qualified authors; 45 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 13,
+        "votes30d": 0,
+        "score7d": 2.7,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABVlJsxA",
+          "author": "KavyanshKhaitan2",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/273#issuecomment-5743209668",
+          "createdAt": "2026-09-19T15:47:25Z",
+          "body": "## What I want to do with this feature\nI am currently using this at https://github.com/hackclub/twisted to preserve iFrame loading states when you try moving a window. This makes it so the iFrame doesnt reload every time one of the smaller windows are moved.\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n## What I'm having to do in the meantime\nI am currently using a polyfill that re-renders everything every time `moveBefore` is supposed to be called.\n```js\n<script>\n    // MoveBefore polyfill for Safari (suggested by @Luke / U0BFDHWUSPM)\n    (function () {\n        // 1. Check if the native method is already supported\n        if (typeof Element.prototype.moveBefore === 'function') return;\n\n        // 2. Define the fallback function matching the moveBefore signature\n        const moveBeforeFallback = function (nodeToMove, referenceNode) {\n            if (!nodeToMove) {\n            throw new TypeError(\"Failed to execute 'moveBefore': 1 argument required, but only 0 present.\");\n            }\n            // Element.insertBefore(node, null) behaves exactly like appendChild\n            return this.insertBefore(nodeToMove, referenceNode);\n        };\n\n        // 3. Apply the fallback across all valid ParentNode prototypes\n        if (typeof Element !== 'undefined') {\n            Element.prototype.moveBefore = moveBeforeFallback;\n        }\n        if (typeof Document !== 'undefined') {\n            Document.prototype.moveBefore = moveBeforeFallback;\n        }\n        if (typeof DocumentFragment !== 'undefined') {\n            DocumentFragment.prototype.moveBefore = moveBeforeFallback;\n        }\n    })();\n</script>\n```\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->",
+          "parsedGoal": "I am currently using this at https://github.com/hackclub/twisted to preserve iFrame loading states when you try moving a window. This makes it so the iFrame doesnt reload every time one of the smaller windows are moved.",
+          "parsedWorkaround": "I am currently using a polyfill that re-renders everything every time moveBefore is supposed to be called. code sample",
+          "positiveReactions": 1,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "date & time"
+          ],
+          "workaroundSeverity": "moderate"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 32,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 56.2,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 28.1
+          }
+        },
+        {
+          "date": "2026-09-19",
+          "votes": 45,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 61.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 30.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-09-19T15:49:25Z"
+    },
+    {
       "id": "beforeinstallprompt",
       "slug": "beforeinstallprompt",
       "title": "beforeinstallprompt",
@@ -6000,99 +6093,6 @@
         }
       ],
       "lastActivityAt": "2026-12-15T09:05:32Z"
-    },
-    {
-      "id": "move-before",
-      "slug": "move-before",
-      "title": "moveBefore()",
-      "summary": "The moveBefore() DOM method relocates a node while preserving its state. For example, you can move the active element without losing focus, move an animated element without resetting the animation, or move an iframe without reloading its content.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 273,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/273"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/move-before/",
-      "categories": [
-        "DOM"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "safari"
-      ],
-      "votes": 44,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 61.2,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 30.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.25,
-        "rationale": "0 distinct qualified authors; 44 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 12,
-        "votes30d": 0,
-        "score7d": 2.5,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABVlJsxA",
-          "author": "KavyanshKhaitan2",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/273#issuecomment-5743209668",
-          "createdAt": "2026-09-19T15:47:25Z",
-          "body": "## What I want to do with this feature\nI am currently using this at https://github.com/hackclub/twisted to preserve iFrame loading states when you try moving a window. This makes it so the iFrame doesnt reload every time one of the smaller windows are moved.\n<!-- Add your specific use-cases, even if they seem obvious to you. -->\n\n## What I'm having to do in the meantime\nI am currently using a polyfill that re-renders everything every time `moveBefore` is supposed to be called.\n```js\n<script>\n    // MoveBefore polyfill for Safari (suggested by @Luke / U0BFDHWUSPM)\n    (function () {\n        // 1. Check if the native method is already supported\n        if (typeof Element.prototype.moveBefore === 'function') return;\n\n        // 2. Define the fallback function matching the moveBefore signature\n        const moveBeforeFallback = function (nodeToMove, referenceNode) {\n            if (!nodeToMove) {\n            throw new TypeError(\"Failed to execute 'moveBefore': 1 argument required, but only 0 present.\");\n            }\n            // Element.insertBefore(node, null) behaves exactly like appendChild\n            return this.insertBefore(nodeToMove, referenceNode);\n        };\n\n        // 3. Apply the fallback across all valid ParentNode prototypes\n        if (typeof Element !== 'undefined') {\n            Element.prototype.moveBefore = moveBeforeFallback;\n        }\n        if (typeof Document !== 'undefined') {\n            Document.prototype.moveBefore = moveBeforeFallback;\n        }\n        if (typeof DocumentFragment !== 'undefined') {\n            DocumentFragment.prototype.moveBefore = moveBeforeFallback;\n        }\n    })();\n</script>\n```\n<!--\nAre you having to use another feature instead, a polyfill, or is it blocking you completely?\nWhy are the alternatives worse than using this feature?\n-->",
-          "parsedGoal": "I am currently using this at https://github.com/hackclub/twisted to preserve iFrame loading states when you try moving a window. This makes it so the iFrame doesnt reload every time one of the smaller windows are moved.",
-          "parsedWorkaround": "I am currently using a polyfill that re-renders everything every time moveBefore is supposed to be called. code sample",
-          "positiveReactions": 1,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "date & time"
-          ],
-          "workaroundSeverity": "moderate"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 32,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 56.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 28.1
-          }
-        },
-        {
-          "date": "2026-09-19",
-          "votes": 44,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 61.2,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 30.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-09-19T15:49:25Z"
     },
     {
       "id": "prefers-reduced-data",
@@ -9526,20 +9526,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-22",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-24",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -9958,9 +9944,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-28",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-27T12:11:19Z"
+      "lastActivityAt": "2026-12-28T14:54:51Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -10777,6 +10777,115 @@
       "lastActivityAt": "2026-09-15T07:26:39Z"
     },
     {
+      "id": "gamut-mapping",
+      "slug": "gamut-mapping",
+      "title": "Gamut mapping",
+      "summary": "Developer demand and implementation evidence for Gamut Mapping.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 945,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/945"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/gamut-mapping/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 7,
+      "qualifiedAuthors": 1,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 33.4,
+        "useCaseEvidence": 19.8,
+        "workaroundBurden": 0,
+        "composite": 23.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.28,
+        "rationale": "1 distinct qualified author; 7 issue votes; 50% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 4,
+        "votes30d": 0,
+        "score7d": 12.6,
+        "score30d": 0
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAABca5cMQ",
+          "author": "LeaVerou",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/945#issuecomment-6202219569",
+          "createdAt": "2026-10-15T21:03:04Z",
+          "body": "## What I want to do with this feature\n\nCreate dynamic color scales from a single accent color\n\n## What I'm having to do in the meantime\n\nHardcode all tints\n\n-----\n\n## More details\n\nCSS currently provides several ways to define and manipulate colors, that are independent of any particular RGB gamut, such as `oklch()` or `lab()`.\n\nWhile this makes it easier to define and manipulate colors in ways that are closer to human perception, it also makes it much easier to define colors that fall **outside of the display gamut of any output device**, especially when **modifying existing colors** (that are in gamut to begin with!), such as when creating color ramps from a dynamic accent color.\n\nFor example, pick _any_ non-neutral accent color (e.g. `#0075ff`, Chrome’s default `AccentColor` value), and adjust its OKLCh lightness to 97% to produce a tinted background color. The result (`oklch(from #0075ff 97% c h)` or `oklch(0.97 0.2235 258.41)`) is **outside the display gamut of any conceivable display device**. Without gamut mapping (i.e. currently in most UAs), this is displayed via converting to RGB, and **clipping red, green, blue coordinates**. This produces colors **dramatically** different than the specified color, losing all guarantees that these color spaces were supposed to provide.\n\nThis carries **accessibility implications** as well, since RGB clipping can significantly affect contrast characteristics, making color pairs inaccessible. See [here a particularly egregious example](https://codepen.io/leaverou/pen/VYpvwwg) where **white is displayed as blue in non-GM browsers** ([bsky post](https://bsky.app/profile/lea.verou.me/post/3mufb5daups24)).\n\nTo display these colors correctly they need to be **mapped to the closest in-gamut color**, typically by reducing chroma (≈ saturation) while preserving hue and lightness. Here is a visual of the example above, with each color as a dot shown relative to the P3 gamut:\n\n<table>\n<thead><tr>\n<th></th>\n<th><a href=\"https://apps.colorjs.io/gamut/?color=%230075ff\"><code>#0075ff</code></a></th>\n<th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.2235%20258.41)\"><code>oklch(from #0075ff 97% c h)</code></a></th>\n<th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.015%20258.41)\"><code>oklch(from #0075ff 97% c h)</code>, gamut mapped to P3</a></th>\n</tr></thead>\n<tr><th>Color</th><td>\n\n<img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/594680e4-150b-4591-a582-ae406552d8c3\" />\n\n</td><td>\n\n<img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4d1804fa-bddf-45da-85e1-a3fc6c4119f9\" />\n\n</td><td>\n\n<img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dab1f040-ddfe-41f3-86cd-4342b948b66f\" />\n\n</td></tr>\n<tr><th>Color relative to P3 gamut</th><td>\n\n<img width=\"472\" height=\"456\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4c00090a-e2b1-4b29-bd26-484be3307244\" />\n\n</td><td>\n<img width=\"472\" height=\"447\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d730345f-db2a-4537-864e-2c2779d00ba9\" />\n</td><td>\n<img width=\"468\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/e5afd9a0-fc36-4a99-a69d-4af3ede7bf35\" />\n\n</td></tr>\n</table>\n\nNotice how **the gamut shrinks dramatically as we get towards white** (100%) or black (0%), so a color that was perfectly in-gamut for midtones, can be _wildly_ out of gamut for lighter tints. We promised authors that color spaces like `oklch()` + relative colors would let them create dynamic color ramps, but that promise was never realized due to the lack of GM.\n",
+          "parsedGoal": "Create dynamic color scales from a single accent color",
+          "parsedWorkaround": "Hardcode all tints ----- More details CSS currently provides several ways to define and manipulate colors, that are independent of any particular RGB gamut, such as oklch() or lab(). While this makes it easier to define and manipulate colors in ways that are closer to human perception, it also makes it much easier to define colors that fall outside of the display gamut of any output device, especially when modifying existing colors (that are in gamut to begin with!), such as when creating color ramps from a dynamic accent color. For example, pick any non-neutral accent color (e.g. #0075ff, Chrome’s default AccentColor value), and adjust its OKLCh lightness to 97% to produce a tinted background color. The result (oklch(from #0075ff 97% c h) or oklch(0.97 0.2235 258.41)) is outside the display gamut of any conceivable display device. Without gamut mapping (i.e. currently in most UAs), this is displayed via converting to RGB, and clipping red, green, blue coordinates. This produces colors dramatically different than the specified color, losing all guarantees that these color spaces were supposed to provide. This carries accessibility implications as well, since RGB clipping can significantly affect contrast characteristics, making color pairs inaccessible. See here a particularly egregious example where white is displayed as blue in non-GM browsers (bsky post). To display these colors correctly they need to be mapped to the closest in-gamut color, typically by reducing chroma (≈ saturation) while preserving hue and lightness. Here is a visual of the example above, with each color as a dot shown relative to the P3 gamut: <table> <thead><tr> <th></th> <th><a href=\"https://apps.colorjs.io/gamut/?color=%230075ff\"><code>#0075ff</code></a></th> <th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.2235%20258.41)\"><code>oklch(from #0075ff 97% c h)</code></a></th> <th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.015%20258.41)\"><code>oklch(from #0075ff 97% c h)</code>, gamut mapped to P3</a></th> </tr></thead> <tr><th>Color</th><td> <img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/594680e4-150b-4591-a582-ae406552d8c3\" /> </td><td> <img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4d1804fa-bddf-45da-85e1-a3fc6c4119f9\" /> </td><td> <img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dab1f040-ddfe-41f3-86cd-4342b948b66f\" /> </td></tr> <tr><th>Color relative to P3 gamut</th><td> <img width=\"472\" height=\"456\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4c00090a-e2b1-4b29-bd26-484be3307244\" /> </td><td> <img width=\"472\" height=\"447\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d730345f-db2a-4537-864e-2c2779d00ba9\" /> </td><td> <img width=\"468\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/e5afd9a0-fc36-4a99-a69d-4af3ede7bf35\" /> </td></tr> </table> Notice how the gamut shrinks dramatically as we get towards white (100%) or black (0%), so a color that was perfectly in-gamut for midtones, can be wildly out of gamut for lighter tints. We promised authors that color spaces like oklch() + relative colors would let them create dynamic color ramps, but that promise was never realized due to the lack of GM.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        },
+        {
+          "id": "IC_kwDOLb9kWM8AAAABccD0Rw",
+          "author": "wavebeem",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/945#issuecomment-6203438151",
+          "createdAt": "2026-10-15T22:18:26Z",
+          "body": "## What I want to do with this feature\n\n1. I wanted to build a theme editor from two hue inputs, for my CSS library [candy.css](https://candy.wavebeem.com/theme-editor/), that would output a full OKLCH color palette for UI\n\n2. I also wanted to use the OKLCH colors directly in my CSS to make defining [my website's theme](https://www.wavebeem.com/past-designs/) more logical (again, focusing more on hue and possibly allowing a theme selector later) back in 2024.\n## What I'm having to do in the meantime\n\n1. I abandoned that approach entirely, and just made direct CSS color text fields for each color (a huge DX downgrade)\n\n2. I actually got all the way to a production release before realizing that the gamut mapping was both inconsistent between browsers AND even inconsistent within parts of the same browser. As I recall, `scrollbar-color` actually performed different gamut mapping than `background-image` with `linear-gradient`, which really puzzled me for a long time. The next step I took was an obnoxious build system that converted OKLCH colors in JS to hex codes, so that the gamut mapping would be done correctly. As of 2026 I ended up moving to Google's HCT system with their Material 3 color palette library instead.",
+          "parsedGoal": "1. I wanted to build a theme editor from two hue inputs, for my CSS library candy.css, that would output a full OKLCH color palette for UI 2. I also wanted to use the OKLCH colors directly in my CSS to make defining my website's theme more logical (again, focusing more on hue and possibly allowing a theme selector later) back in 2024.",
+          "parsedWorkaround": "1. I abandoned that approach entirely, and just made direct CSS color text fields for each color (a huge DX downgrade) 2. I actually got all the way to a production release before realizing that the gamut mapping was both inconsistent between browsers AND even inconsistent within parts of the same browser. As I recall, scrollbar-color actually performed different gamut mapping than background-image with linear-gradient, which really puzzled me for a long time. The next step I took was an obnoxious build system that converted OKLCH colors in JS to hex codes, so that the gamut mapping would be done correctly. As of 2026 I ended up moving to Google's HCT system with their Material 3 color palette library instead.",
+          "positiveReactions": 0,
+          "classification": "qualified",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none",
+          "generatedSummary": "1. I wanted to build a theme editor from two hue inputs, for my CSS library candy.css, that would output a full OKLCH color palette for UI 2. I also wanted to use the OKLCH colors…",
+          "summaryKind": "source-excerpt"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-10-06",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
+        },
+        {
+          "date": "2026-10-15",
+          "votes": 7,
+          "qualifiedAuthors": 1,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 33.4,
+            "useCaseEvidence": 19.8,
+            "workaroundBurden": 0,
+            "composite": 23.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-10-15T22:18:26Z"
+    },
+    {
       "id": "input-color",
       "slug": "input-color",
       "title": "<input type=\"color\">",
@@ -11582,115 +11691,6 @@
         }
       ],
       "lastActivityAt": "2026-09-21T15:10:30Z"
-    },
-    {
-      "id": "gamut-mapping",
-      "slug": "gamut-mapping",
-      "title": "Gamut mapping",
-      "summary": "Developer demand and implementation evidence for Gamut Mapping.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 945,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/945"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/gamut-mapping/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 6,
-      "qualifiedAuthors": 1,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 31.3,
-        "useCaseEvidence": 19.8,
-        "workaroundBurden": 0,
-        "composite": 22.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.27,
-        "rationale": "1 distinct qualified author; 6 issue votes; 50% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 3,
-        "votes30d": 0,
-        "score7d": 11.5,
-        "score30d": 0
-      },
-      "comments": [
-        {
-          "id": "IC_kwDOLb9kWM8AAAABca5cMQ",
-          "author": "LeaVerou",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/945#issuecomment-6202219569",
-          "createdAt": "2026-10-15T21:03:04Z",
-          "body": "## What I want to do with this feature\n\nCreate dynamic color scales from a single accent color\n\n## What I'm having to do in the meantime\n\nHardcode all tints\n\n-----\n\n## More details\n\nCSS currently provides several ways to define and manipulate colors, that are independent of any particular RGB gamut, such as `oklch()` or `lab()`.\n\nWhile this makes it easier to define and manipulate colors in ways that are closer to human perception, it also makes it much easier to define colors that fall **outside of the display gamut of any output device**, especially when **modifying existing colors** (that are in gamut to begin with!), such as when creating color ramps from a dynamic accent color.\n\nFor example, pick _any_ non-neutral accent color (e.g. `#0075ff`, Chrome’s default `AccentColor` value), and adjust its OKLCh lightness to 97% to produce a tinted background color. The result (`oklch(from #0075ff 97% c h)` or `oklch(0.97 0.2235 258.41)`) is **outside the display gamut of any conceivable display device**. Without gamut mapping (i.e. currently in most UAs), this is displayed via converting to RGB, and **clipping red, green, blue coordinates**. This produces colors **dramatically** different than the specified color, losing all guarantees that these color spaces were supposed to provide.\n\nThis carries **accessibility implications** as well, since RGB clipping can significantly affect contrast characteristics, making color pairs inaccessible. See [here a particularly egregious example](https://codepen.io/leaverou/pen/VYpvwwg) where **white is displayed as blue in non-GM browsers** ([bsky post](https://bsky.app/profile/lea.verou.me/post/3mufb5daups24)).\n\nTo display these colors correctly they need to be **mapped to the closest in-gamut color**, typically by reducing chroma (≈ saturation) while preserving hue and lightness. Here is a visual of the example above, with each color as a dot shown relative to the P3 gamut:\n\n<table>\n<thead><tr>\n<th></th>\n<th><a href=\"https://apps.colorjs.io/gamut/?color=%230075ff\"><code>#0075ff</code></a></th>\n<th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.2235%20258.41)\"><code>oklch(from #0075ff 97% c h)</code></a></th>\n<th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.015%20258.41)\"><code>oklch(from #0075ff 97% c h)</code>, gamut mapped to P3</a></th>\n</tr></thead>\n<tr><th>Color</th><td>\n\n<img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/594680e4-150b-4591-a582-ae406552d8c3\" />\n\n</td><td>\n\n<img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4d1804fa-bddf-45da-85e1-a3fc6c4119f9\" />\n\n</td><td>\n\n<img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dab1f040-ddfe-41f3-86cd-4342b948b66f\" />\n\n</td></tr>\n<tr><th>Color relative to P3 gamut</th><td>\n\n<img width=\"472\" height=\"456\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4c00090a-e2b1-4b29-bd26-484be3307244\" />\n\n</td><td>\n<img width=\"472\" height=\"447\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d730345f-db2a-4537-864e-2c2779d00ba9\" />\n</td><td>\n<img width=\"468\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/e5afd9a0-fc36-4a99-a69d-4af3ede7bf35\" />\n\n</td></tr>\n</table>\n\nNotice how **the gamut shrinks dramatically as we get towards white** (100%) or black (0%), so a color that was perfectly in-gamut for midtones, can be _wildly_ out of gamut for lighter tints. We promised authors that color spaces like `oklch()` + relative colors would let them create dynamic color ramps, but that promise was never realized due to the lack of GM.\n",
-          "parsedGoal": "Create dynamic color scales from a single accent color",
-          "parsedWorkaround": "Hardcode all tints ----- More details CSS currently provides several ways to define and manipulate colors, that are independent of any particular RGB gamut, such as oklch() or lab(). While this makes it easier to define and manipulate colors in ways that are closer to human perception, it also makes it much easier to define colors that fall outside of the display gamut of any output device, especially when modifying existing colors (that are in gamut to begin with!), such as when creating color ramps from a dynamic accent color. For example, pick any non-neutral accent color (e.g. #0075ff, Chrome’s default AccentColor value), and adjust its OKLCh lightness to 97% to produce a tinted background color. The result (oklch(from #0075ff 97% c h) or oklch(0.97 0.2235 258.41)) is outside the display gamut of any conceivable display device. Without gamut mapping (i.e. currently in most UAs), this is displayed via converting to RGB, and clipping red, green, blue coordinates. This produces colors dramatically different than the specified color, losing all guarantees that these color spaces were supposed to provide. This carries accessibility implications as well, since RGB clipping can significantly affect contrast characteristics, making color pairs inaccessible. See here a particularly egregious example where white is displayed as blue in non-GM browsers (bsky post). To display these colors correctly they need to be mapped to the closest in-gamut color, typically by reducing chroma (≈ saturation) while preserving hue and lightness. Here is a visual of the example above, with each color as a dot shown relative to the P3 gamut: <table> <thead><tr> <th></th> <th><a href=\"https://apps.colorjs.io/gamut/?color=%230075ff\"><code>#0075ff</code></a></th> <th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.2235%20258.41)\"><code>oklch(from #0075ff 97% c h)</code></a></th> <th><a href=\"https://apps.colorjs.io/gamut/?color=oklch(97%%200.015%20258.41)\"><code>oklch(from #0075ff 97% c h)</code>, gamut mapped to P3</a></th> </tr></thead> <tr><th>Color</th><td> <img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/594680e4-150b-4591-a582-ae406552d8c3\" /> </td><td> <img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4d1804fa-bddf-45da-85e1-a3fc6c4119f9\" /> </td><td> <img width=\"442\" height=\"209\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dab1f040-ddfe-41f3-86cd-4342b948b66f\" /> </td></tr> <tr><th>Color relative to P3 gamut</th><td> <img width=\"472\" height=\"456\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/4c00090a-e2b1-4b29-bd26-484be3307244\" /> </td><td> <img width=\"472\" height=\"447\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d730345f-db2a-4537-864e-2c2779d00ba9\" /> </td><td> <img width=\"468\" height=\"452\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/e5afd9a0-fc36-4a99-a69d-4af3ede7bf35\" /> </td></tr> </table> Notice how the gamut shrinks dramatically as we get towards white (100%) or black (0%), so a color that was perfectly in-gamut for midtones, can be wildly out of gamut for lighter tints. We promised authors that color spaces like oklch() + relative colors would let them create dynamic color ramps, but that promise was never realized due to the lack of GM.",
-          "positiveReactions": 0,
-          "classification": "excluded",
-          "exclusionReason": "insufficient-specificity",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none"
-        },
-        {
-          "id": "IC_kwDOLb9kWM8AAAABccD0Rw",
-          "author": "wavebeem",
-          "authorAssociation": "NONE",
-          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/945#issuecomment-6203438151",
-          "createdAt": "2026-10-15T22:18:26Z",
-          "body": "## What I want to do with this feature\n\n1. I wanted to build a theme editor from two hue inputs, for my CSS library [candy.css](https://candy.wavebeem.com/theme-editor/), that would output a full OKLCH color palette for UI\n\n2. I also wanted to use the OKLCH colors directly in my CSS to make defining [my website's theme](https://www.wavebeem.com/past-designs/) more logical (again, focusing more on hue and possibly allowing a theme selector later) back in 2024.\n## What I'm having to do in the meantime\n\n1. I abandoned that approach entirely, and just made direct CSS color text fields for each color (a huge DX downgrade)\n\n2. I actually got all the way to a production release before realizing that the gamut mapping was both inconsistent between browsers AND even inconsistent within parts of the same browser. As I recall, `scrollbar-color` actually performed different gamut mapping than `background-image` with `linear-gradient`, which really puzzled me for a long time. The next step I took was an obnoxious build system that converted OKLCH colors in JS to hex codes, so that the gamut mapping would be done correctly. As of 2026 I ended up moving to Google's HCT system with their Material 3 color palette library instead.",
-          "parsedGoal": "1. I wanted to build a theme editor from two hue inputs, for my CSS library candy.css, that would output a full OKLCH color palette for UI 2. I also wanted to use the OKLCH colors directly in my CSS to make defining my website's theme more logical (again, focusing more on hue and possibly allowing a theme selector later) back in 2024.",
-          "parsedWorkaround": "1. I abandoned that approach entirely, and just made direct CSS color text fields for each color (a huge DX downgrade) 2. I actually got all the way to a production release before realizing that the gamut mapping was both inconsistent between browsers AND even inconsistent within parts of the same browser. As I recall, scrollbar-color actually performed different gamut mapping than background-image with linear-gradient, which really puzzled me for a long time. The next step I took was an obnoxious build system that converted OKLCH colors in JS to hex codes, so that the gamut mapping would be done correctly. As of 2026 I ended up moving to Google's HCT system with their Material 3 color palette library instead.",
-          "positiveReactions": 0,
-          "classification": "qualified",
-          "themes": [
-            "developer experience"
-          ],
-          "workaroundSeverity": "none",
-          "generatedSummary": "1. I wanted to build a theme editor from two hue inputs, for my CSS library candy.css, that would output a full OKLCH color palette for UI 2. I also wanted to use the OKLCH colors…",
-          "summaryKind": "source-excerpt"
-        }
-      ],
-      "snapshots": [
-        {
-          "date": "2026-10-06",
-          "votes": 3,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 22.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 11.1
-          }
-        },
-        {
-          "date": "2026-10-15",
-          "votes": 6,
-          "qualifiedAuthors": 1,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 19.8,
-            "workaroundBurden": 0,
-            "composite": 22.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-10-15T22:18:26Z"
     },
     {
       "id": "getboxquads",
@@ -13482,20 +13482,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-21",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-22",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13914,9 +13900,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-28",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-27T12:11:20Z"
+      "lastActivityAt": "2026-12-28T14:54:52Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -21253,6 +21253,68 @@
       "lastActivityAt": "2026-08-14T14:48:17Z"
     },
     {
+      "id": "measure-memory",
+      "slug": "measure-memory",
+      "title": "Memory measurement",
+      "summary": "The measureUserAgentSpecificMemory() method estimates the memory usage of a web application including all its iframes and workers.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 138,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/138"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/measure-memory/",
+      "categories": [
+        "Performance"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 3,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 22.3,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 11.1
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.09,
+        "rationale": "0 distinct qualified authors; 3 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-26",
+          "votes": 3,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 22.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 11.1
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-26T12:09:58Z"
+    },
+    {
       "id": "media-session",
       "slug": "media-session",
       "title": "Media session",
@@ -22993,68 +23055,6 @@
         }
       ],
       "lastActivityAt": "2026-09-03T14:36:29Z"
-    },
-    {
-      "id": "measure-memory",
-      "slug": "measure-memory",
-      "title": "Memory measurement",
-      "summary": "The measureUserAgentSpecificMemory() method estimates the memory usage of a web application including all its iframes and workers.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 138,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/138"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/measure-memory/",
-      "categories": [
-        "Performance"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 2,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 17.7,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 8.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.07,
-        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-26",
-          "votes": 2,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 17.7,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 8.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-26T12:09:58Z"
     },
     {
       "id": "non-cookie-storage-access",
@@ -28110,9 +28110,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-28",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-27T12:11:21Z"
+      "lastActivityAt": "2026-12-28T14:54:53Z"
     },
     {
       "id": "document-isolation-policy",

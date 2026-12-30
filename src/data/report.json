@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-29T12:53:29.179Z",
-    "staleAfter": "2026-12-31T12:53:29.179Z",
+    "generatedAt": "2026-12-30T12:03:16.779Z",
+    "staleAfter": "2027-01-01T12:03:16.779Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,24 +10,26 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-29T12:53:29.179Z"
+        "retrievedAt": "2026-12-30T12:03:16.779Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-29T12:53:29.179Z"
+        "retrievedAt": "2026-12-30T12:03:16.779Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-29T12:53:29.179Z"
+        "retrievedAt": "2026-12-30T12:03:16.779Z"
       }
     ],
     "warnings": [
-      "function: feed votes 130 differed from GitHub 131; GitHub value used.",
-      "gamut-mapping: feed votes 6 differed from GitHub 7; GitHub value used.",
-      "measure-memory: feed votes 2 differed from GitHub 3; GitHub value used.",
-      "move-before: feed votes 44 differed from GitHub 45; GitHub value used."
+      "customizable-select: feed votes 278 differed from GitHub 280; GitHub value used.",
+      "function: feed votes 131 differed from GitHub 132; GitHub value used.",
+      "grid-lanes: feed votes 140 differed from GitHub 141; GitHub value used.",
+      "view-transitions-element-scoped: feed votes 29 differed from GitHub 30; GitHub value used.",
+      "webgpu: feed votes 78 differed from GitHub 79; GitHub value used.",
+      "webhid: feed votes 1 differed from GitHub 2; GitHub value used."
     ]
   },
   "features": [
@@ -766,27 +768,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 140,
+      "votes": 141,
       "qualifiedAuthors": 3,
       "reactionBoost": 0.2,
       "workaroundBurdenRaw": 1.25,
       "workaroundAuthors": 2,
       "score": {
-        "voteDemand": 79.6,
+        "voteDemand": 79.7,
         "useCaseEvidence": 41,
         "workaroundBurden": 27.5,
-        "composite": 58.3
+        "composite": 58.4
       },
       "confidence": {
         "level": "medium",
         "score": 0.54,
-        "rationale": "3 distinct qualified authors; 140 issue votes; 60% of reviewed comments qualified."
+        "rationale": "3 distinct qualified authors; 141 issue votes; 60% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 2,
-        "votes30d": 2,
-        "score7d": 2.8,
-        "score30d": 2.8
+        "votes7d": 3,
+        "votes30d": 3,
+        "score7d": 2.9,
+        "score30d": 2.9
       },
       "comments": [
         {
@@ -920,16 +922,16 @@
         },
         {
           "date": "2026-12-17",
-          "votes": 140,
+          "votes": 141,
           "qualifiedAuthors": 3,
           "reactionBoost": 0.2,
           "workaroundBurdenRaw": 1.25,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 79.6,
+            "voteDemand": 79.7,
             "useCaseEvidence": 41,
             "workaroundBurden": 27.5,
-            "composite": 58.3
+            "composite": 58.4
           }
         }
       ],
@@ -957,27 +959,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 278,
+      "votes": 280,
       "qualifiedAuthors": 2,
-      "reactionBoost": 0.24,
+      "reactionBoost": 0.4,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 90.6,
-        "useCaseEvidence": 33.6,
+        "voteDemand": 90.7,
+        "useCaseEvidence": 35,
         "workaroundBurden": 0,
-        "composite": 57.1
+        "composite": 57.6
       },
       "confidence": {
         "level": "medium",
         "score": 0.58,
-        "rationale": "2 distinct qualified authors; 278 issue votes; 100% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 280 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 5,
-        "votes30d": 5,
-        "score7d": 4.8,
-        "score30d": 4.8
+        "votes7d": 7,
+        "votes30d": 7,
+        "score7d": 5.3,
+        "score30d": 5.3
       },
       "comments": [
         {
@@ -989,7 +991,7 @@
           "body": "## What I want to do with this feature\n\nI have a personal tasks and notes management app I work on. In this app, I can select a new status for a task via a custom dropdown that displays status icons. Dozens of these selectors can appear on the page at once.\n\n## What I'm having to do in the meantime\n\nI'm having to create a custom JavaScript-driven component, using CSS anchor positioning to position it. It's been up to my to ensure all the relevant accessibility features of a native `<select>` element are implemented in this custom JavaScript.",
           "parsedGoal": "I have a personal tasks and notes management app I work on. In this app, I can select a new status for a task via a custom dropdown that displays status icons. Dozens of these selectors can appear on the page at once.",
           "parsedWorkaround": "I'm having to create a custom JavaScript-driven component, using CSS anchor positioning to position it. It's been up to my to ensure all the relevant accessibility features of a native <select> element are implemented in this custom JavaScript.",
-          "positiveReactions": 3,
+          "positiveReactions": 5,
           "classification": "qualified",
           "themes": [
             "developer experience"
@@ -1007,7 +1009,7 @@
           "body": "# What I want to do with this feature\n\nI develop and maintain a newer version of Piskel, Piskel Sharp. I'm always up to using the latest CSS features for the app to modernize the UI, and this is one of the features I am interested in utilizing. It makes styling `<select>` elements much easier rather than having to use the default. Firefox is the main holdup, I'm not sure how many people would use it (as the app is packaged using NW.JS; an online hosted version is available on the Multi-Bit-Catalogue), but I don't want to ruin the page's formatting because of it.\n\n# What I'm having to do in the meantime\n\nA technique I've seen from other developers, creating their own selectors using inputs and lists. This is what I am currently using:\n\n```html\n<label style=\"display: block; text-align: center;\">\n  Color Format \n  <input type=\"checkbox\" id=\"color-format-toggle\" class=\"dropdown-toggle\"> \n  <label for=\"color-format-toggle\" class=\"dropdown-header\"> \n    <span id=\"current-color-format-display\" class=\"current-value\">Hex</span> \n    <span class=\"arrow\">▼</span> \n  </label> \n  <ul class=\"dropdown-options color-format-options\"> \n    <li><button type=\"button\" data-value=\"hex\">Hex</button></li> \n    <li><button type=\"button\" data-value=\"rgb\">RGB</button></li> \n  </ul> \n</label>\n```",
           "parsedGoal": "I develop and maintain a newer version of Piskel, Piskel Sharp. I'm always up to using the latest CSS features for the app to modernize the UI, and this is one of the features I am interested in utilizing. It makes styling <select> elements much easier rather than having to use the default. Firefox is the main holdup, I'm not sure how many people would use it (as the app is packaged using NW.JS; an online hosted version is available on the Multi-Bit-Catalogue), but I don't want to ruin the page's formatting because of it.",
           "parsedWorkaround": "A technique I've seen from other developers, creating their own selectors using inputs and lists. This is what I am currently using: code sample",
-          "positiveReactions": 3,
+          "positiveReactions": 5,
           "classification": "qualified",
           "themes": [
             "developer experience"
@@ -1062,16 +1064,16 @@
         },
         {
           "date": "2026-11-19",
-          "votes": 278,
+          "votes": 280,
           "qualifiedAuthors": 2,
-          "reactionBoost": 0.24,
+          "reactionBoost": 0.4,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 90.6,
-            "useCaseEvidence": 33.6,
+            "voteDemand": 90.7,
+            "useCaseEvidence": 35,
             "workaroundBurden": 0,
-            "composite": 57.1
+            "composite": 57.6
           }
         }
       ],
@@ -1360,27 +1362,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 131,
+      "votes": 132,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.08,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 78.5,
+        "voteDemand": 78.7,
         "useCaseEvidence": 32.2,
         "workaroundBurden": 0,
-        "composite": 50.5
+        "composite": 50.6
       },
       "confidence": {
         "level": "medium",
         "score": 0.43,
-        "rationale": "2 distinct qualified authors; 131 issue votes; 22% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 132 issue votes; 22% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
-        "score7d": 0,
-        "score30d": 0
+        "votes7d": 2,
+        "votes30d": 2,
+        "score7d": 0.1,
+        "score30d": 0.1
       },
       "comments": [
         {
@@ -1570,16 +1572,16 @@
         },
         {
           "date": "2026-12-22",
-          "votes": 131,
+          "votes": 132,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.08,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 78.5,
+            "voteDemand": 78.7,
             "useCaseEvidence": 32.2,
             "workaroundBurden": 0,
-            "composite": 50.5
+            "composite": 50.6
           }
         }
       ],
@@ -1719,27 +1721,27 @@
       "missingBrowsers": [
         "firefox"
       ],
-      "votes": 78,
+      "votes": 79,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.04,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 70.3,
+        "voteDemand": 70.5,
         "useCaseEvidence": 31.8,
         "workaroundBurden": 0,
-        "composite": 46.3
+        "composite": 46.4
       },
       "confidence": {
         "level": "medium",
         "score": 0.47,
-        "rationale": "2 distinct qualified authors; 78 issue votes; 50% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 79 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 4.2,
-        "score30d": 4.2
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 4.3,
+        "score30d": 4.3
       },
       "comments": [
         {
@@ -1838,16 +1840,16 @@
         },
         {
           "date": "2026-12-21",
-          "votes": 78,
+          "votes": 79,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.04,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 70.3,
+            "voteDemand": 70.5,
             "useCaseEvidence": 31.8,
             "workaroundBurden": 0,
-            "composite": 46.3
+            "composite": 46.4
           }
         }
       ],
@@ -2164,27 +2166,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 113,
+      "votes": 114,
       "qualifiedAuthors": 1,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 76.2,
+        "voteDemand": 76.3,
         "useCaseEvidence": 19.8,
         "workaroundBurden": 0,
-        "composite": 45
+        "composite": 45.1
       },
       "confidence": {
         "level": "medium",
         "score": 0.54,
-        "rationale": "1 distinct qualified author; 113 issue votes; 100% of reviewed comments qualified."
+        "rationale": "1 distinct qualified author; 114 issue votes; 100% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 85,
-        "votes30d": 85,
-        "score7d": 17.9,
-        "score30d": 17.9
+        "votes7d": 86,
+        "votes30d": 86,
+        "score7d": 18,
+        "score30d": 18
       },
       "comments": [
         {
@@ -2223,16 +2225,16 @@
         },
         {
           "date": "2026-09-14",
-          "votes": 113,
+          "votes": 114,
           "qualifiedAuthors": 1,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 76.2,
+            "voteDemand": 76.3,
             "useCaseEvidence": 19.8,
             "workaroundBurden": 0,
-            "composite": 45
+            "composite": 45.1
           }
         }
       ],
@@ -3617,13 +3619,13 @@
         "firefox",
         "safari"
       ],
-      "votes": 98,
+      "votes": 99,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 73.9,
+        "voteDemand": 74.1,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
         "composite": 37
@@ -3631,11 +3633,11 @@
       "confidence": {
         "level": "low",
         "score": 0.3,
-        "rationale": "0 distinct qualified authors; 98 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 99 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 46,
-        "votes30d": 46,
+        "votes7d": 47,
+        "votes30d": 47,
         "score7d": 5.1,
         "score30d": 5.1
       },
@@ -3677,13 +3679,13 @@
         },
         {
           "date": "2026-10-20",
-          "votes": 98,
+          "votes": 99,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 73.9,
+            "voteDemand": 74.1,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
             "composite": 37
@@ -4200,6 +4202,85 @@
       "lastActivityAt": "2026-11-05T11:04:17Z"
     },
     {
+      "id": "focusgroup",
+      "slug": "focusgroup",
+      "title": "focusgroup",
+      "summary": "The focusgroup global HTML attribute combines descendant elements into a single tab stop, with arrow-key navigation between them, for toolbars, tabs, menus, radio groups, and other composite controls. It's an alternative to the sequential navigation of tabindex.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 546,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/546"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/focusgroup/",
+      "categories": [
+        "HTML",
+        "Reading order"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "chrome",
+        "edge",
+        "firefox",
+        "safari"
+      ],
+      "votes": 77,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 70.1,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 35
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.28,
+        "rationale": "0 distinct qualified authors; 77 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 53,
+        "votes30d": 53,
+        "score7d": 9.1,
+        "score30d": 9.1
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-03",
+          "votes": 24,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 51.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.9
+          }
+        },
+        {
+          "date": "2026-11-05",
+          "votes": 77,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 70.1,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 35
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-05T21:41:31Z"
+    },
+    {
       "id": "window-management",
       "slug": "window-management",
       "title": "Window management",
@@ -4404,85 +4485,6 @@
         }
       ],
       "lastActivityAt": "2026-11-24T01:25:15Z"
-    },
-    {
-      "id": "focusgroup",
-      "slug": "focusgroup",
-      "title": "focusgroup",
-      "summary": "The focusgroup global HTML attribute combines descendant elements into a single tab stop, with arrow-key navigation between them, for toolbars, tabs, menus, radio groups, and other composite controls. It's an alternative to the sequential navigation of tabindex.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 546,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/546"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/focusgroup/",
-      "categories": [
-        "HTML",
-        "Reading order"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "chrome",
-        "edge",
-        "firefox",
-        "safari"
-      ],
-      "votes": 76,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 69.9,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 34.9
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.28,
-        "rationale": "0 distinct qualified authors; 76 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 52,
-        "votes30d": 52,
-        "score7d": 9,
-        "score30d": 9
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-03",
-          "votes": 24,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 51.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.9
-          }
-        },
-        {
-          "date": "2026-11-05",
-          "votes": 76,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 69.9,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 34.9
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-05T21:41:31Z"
     },
     {
       "id": "flexbox-flex-wrap-balance",
@@ -8167,21 +8169,21 @@
         "firefox",
         "safari"
       ],
-      "votes": 29,
+      "votes": 30,
       "qualifiedAuthors": 0,
       "reactionBoost": 0,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 54.7,
+        "voteDemand": 55.2,
         "useCaseEvidence": 0,
         "workaroundBurden": 0,
-        "composite": 27.4
+        "composite": 27.6
       },
       "confidence": {
         "level": "low",
         "score": 0.22,
-        "rationale": "0 distinct qualified authors; 29 issue votes; 0% of reviewed comments qualified."
+        "rationale": "0 distinct qualified authors; 30 issue votes; 0% of reviewed comments qualified."
       },
       "trend": {
         "votes7d": 0,
@@ -8193,16 +8195,16 @@
       "snapshots": [
         {
           "date": "2026-09-03",
-          "votes": 29,
+          "votes": 30,
           "qualifiedAuthors": 0,
           "reactionBoost": 0,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 54.7,
+            "voteDemand": 55.2,
             "useCaseEvidence": 0,
             "workaroundBurden": 0,
-            "composite": 27.4
+            "composite": 27.6
           }
         }
       ],
@@ -9526,20 +9528,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-24",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-26",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -9958,9 +9946,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-29",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-28T14:54:51Z"
+      "lastActivityAt": "2026-12-29T14:02:21Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13482,20 +13484,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-22",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-24",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13914,9 +13902,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-29",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-28T14:54:52Z"
+      "lastActivityAt": "2026-12-29T14:02:22Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -24244,6 +24246,68 @@
       "lastActivityAt": "2026-08-14T14:46:10Z"
     },
     {
+      "id": "webhid",
+      "slug": "webhid",
+      "title": "WebHID",
+      "summary": "The WebHID API provides access to Human Interface Devices (HID) that are connected to the user's device.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 1003,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/1003"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webhid/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 2,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 17.7,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 8.8
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.07,
+        "rationale": "0 distinct qualified authors; 2 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "votes": 2,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 17.7,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 8.8
+          }
+        }
+      ],
+      "lastActivityAt": "2026-12-22T13:00:43Z"
+    },
+    {
       "id": "webvtt-cue-alignment",
       "slug": "webvtt-cue-alignment",
       "title": "WebVTT cue alignment",
@@ -27195,68 +27259,6 @@
       "lastActivityAt": "2026-08-26T12:08:51Z"
     },
     {
-      "id": "webhid",
-      "slug": "webhid",
-      "title": "WebHID",
-      "summary": "The WebHID API provides access to Human Interface Devices (HID) that are connected to the user's device.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 1003,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/1003"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/webhid/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 1,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 11.1,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 5.6
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.05,
-        "rationale": "0 distinct qualified authors; 1 issue vote; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-12-22",
-          "votes": 1,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 11.1,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 5.6
-          }
-        }
-      ],
-      "lastActivityAt": "2026-12-22T13:00:43Z"
-    },
-    {
       "id": "webxr-anchors",
       "slug": "webxr-anchors",
       "title": "Anchors (WebXR)",
@@ -28124,9 +28126,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-29",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-28T14:54:53Z"
+      "lastActivityAt": "2026-12-29T14:02:23Z"
     },
     {
       "id": "document-isolation-policy",

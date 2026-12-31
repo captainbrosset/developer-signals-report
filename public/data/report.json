@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-30T12:03:16.779Z",
-    "staleAfter": "2027-01-01T12:03:16.779Z",
+    "generatedAt": "2026-12-31T12:33:44.392Z",
+    "staleAfter": "2027-01-02T12:33:44.392Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,26 +10,23 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2026-12-30T12:03:16.779Z"
+        "retrievedAt": "2026-12-31T12:33:44.392Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2026-12-30T12:03:16.779Z"
+        "retrievedAt": "2026-12-31T12:33:44.392Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2026-12-30T12:03:16.779Z"
+        "retrievedAt": "2026-12-31T12:33:44.392Z"
       }
     ],
     "warnings": [
-      "customizable-select: feed votes 278 differed from GitHub 280; GitHub value used.",
-      "function: feed votes 131 differed from GitHub 132; GitHub value used.",
-      "grid-lanes: feed votes 140 differed from GitHub 141; GitHub value used.",
-      "view-transitions-element-scoped: feed votes 29 differed from GitHub 30; GitHub value used.",
-      "webgpu: feed votes 78 differed from GitHub 79; GitHub value used.",
-      "webhid: feed votes 1 differed from GitHub 2; GitHub value used."
+      "function: feed votes 132 differed from GitHub 133; GitHub value used.",
+      "jpegxl: feed votes 540 differed from GitHub 541; GitHub value used.",
+      "webgpu: feed votes 79 differed from GitHub 80; GitHub value used."
     ]
   },
   "features": [
@@ -55,7 +52,7 @@
         "edge",
         "firefox"
       ],
-      "votes": 540,
+      "votes": 541,
       "qualifiedAuthors": 8,
       "reactionBoost": 1,
       "workaroundBurdenRaw": 0,
@@ -69,11 +66,11 @@
       "confidence": {
         "level": "medium",
         "score": 0.68,
-        "rationale": "8 distinct qualified authors; 540 issue votes; 22% of reviewed comments qualified."
+        "rationale": "8 distinct qualified authors; 541 issue votes; 22% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 3,
-        "votes30d": 6,
+        "votes7d": 4,
+        "votes30d": 7,
         "score7d": 1.1,
         "score30d": 2.2
       },
@@ -730,7 +727,7 @@
         },
         {
           "date": "2026-11-22",
-          "votes": 540,
+          "votes": 541,
           "qualifiedAuthors": 8,
           "reactionBoost": 1,
           "workaroundBurdenRaw": 0,
@@ -1362,27 +1359,27 @@
         "firefox",
         "safari"
       ],
-      "votes": 132,
+      "votes": 133,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.08,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 78.7,
+        "voteDemand": 78.8,
         "useCaseEvidence": 32.2,
         "workaroundBurden": 0,
-        "composite": 50.6
+        "composite": 50.7
       },
       "confidence": {
         "level": "medium",
         "score": 0.43,
-        "rationale": "2 distinct qualified authors; 132 issue votes; 22% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 133 issue votes; 22% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 2,
-        "votes30d": 2,
-        "score7d": 0.1,
-        "score30d": 0.1
+        "votes7d": 3,
+        "votes30d": 3,
+        "score7d": 0.2,
+        "score30d": 0.2
       },
       "comments": [
         {
@@ -1572,16 +1569,16 @@
         },
         {
           "date": "2026-12-22",
-          "votes": 132,
+          "votes": 133,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.08,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 78.7,
+            "voteDemand": 78.8,
             "useCaseEvidence": 32.2,
             "workaroundBurden": 0,
-            "composite": 50.6
+            "composite": 50.7
           }
         }
       ],
@@ -1721,27 +1718,27 @@
       "missingBrowsers": [
         "firefox"
       ],
-      "votes": 79,
+      "votes": 80,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.04,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 70.5,
+        "voteDemand": 70.7,
         "useCaseEvidence": 31.8,
         "workaroundBurden": 0,
-        "composite": 46.4
+        "composite": 46.5
       },
       "confidence": {
         "level": "medium",
         "score": 0.47,
-        "rationale": "2 distinct qualified authors; 79 issue votes; 50% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 80 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 1,
-        "votes30d": 1,
-        "score7d": 4.3,
-        "score30d": 4.3
+        "votes7d": 2,
+        "votes30d": 2,
+        "score7d": 4.4,
+        "score30d": 4.4
       },
       "comments": [
         {
@@ -1840,16 +1837,16 @@
         },
         {
           "date": "2026-12-21",
-          "votes": 79,
+          "votes": 80,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.04,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 70.5,
+            "voteDemand": 70.7,
             "useCaseEvidence": 31.8,
             "workaroundBurden": 0,
-            "composite": 46.4
+            "composite": 46.5
           }
         }
       ],
@@ -9528,20 +9525,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-26",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-27",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -9960,9 +9943,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2026-12-30",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-29T14:02:21Z"
+      "lastActivityAt": "2026-12-30T13:14:23Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -13484,20 +13481,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-24",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-26",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13916,9 +13899,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2026-12-30",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-29T14:02:22Z"
+      "lastActivityAt": "2026-12-30T13:14:24Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -28140,9 +28137,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2026-12-30",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-29T14:02:23Z"
+      "lastActivityAt": "2026-12-30T13:14:25Z"
     },
     {
       "id": "document-isolation-policy",

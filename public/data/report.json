@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T13:00:25.781Z",
-    "staleAfter": "2027-01-03T13:00:25.781Z",
+    "generatedAt": "2027-01-02T11:39:10.497Z",
+    "staleAfter": "2027-01-04T11:39:10.497Z",
     "formulaVersion": "1.0.0",
     "qualificationVersion": "1.0.0",
     "fixture": false,
@@ -10,26 +10,24 @@
       {
         "name": "web-features developer signals",
         "url": "https://web-platform-dx.github.io/developer-signals/web-features-signals.json",
-        "retrievedAt": "2027-01-01T13:00:25.781Z"
+        "retrievedAt": "2027-01-02T11:39:10.497Z"
       },
       {
         "name": "GitHub issues and comments",
         "url": "https://github.com/web-platform-dx/developer-signals/issues",
-        "retrievedAt": "2027-01-01T13:00:25.781Z"
+        "retrievedAt": "2027-01-02T11:39:10.497Z"
       },
       {
         "name": "web-features",
         "url": "https://github.com/web-platform-dx/web-features",
-        "retrievedAt": "2027-01-01T13:00:25.781Z"
+        "retrievedAt": "2027-01-02T11:39:10.497Z"
       }
     ],
     "warnings": [
-      "column-wrap: feed votes 12 differed from GitHub 13; GitHub value used.",
-      "corner-shape: feed votes 162 differed from GitHub 163; GitHub value used.",
-      "gamepad-haptics: feed votes 11 differed from GitHub 12; GitHub value used.",
-      "supports-named-feature: feed votes 9 differed from GitHub 10; GitHub value used.",
-      "view-transitions-element-scoped: feed votes 30 differed from GitHub 31; GitHub value used.",
-      "webhid: feed votes 2 differed from GitHub 3; GitHub value used."
+      "battery: feed votes 8 differed from GitHub 7; GitHub value used.",
+      "html-setters: feed votes 16 differed from GitHub 17; GitHub value used.",
+      "interactivity: feed votes 14 differed from GitHub 15; GitHub value used.",
+      "webgpu: feed votes 80 differed from GitHub 81; GitHub value used."
     ]
   },
   "features": [
@@ -1721,27 +1719,27 @@
       "missingBrowsers": [
         "firefox"
       ],
-      "votes": 80,
+      "votes": 81,
       "qualifiedAuthors": 2,
       "reactionBoost": 0.04,
       "workaroundBurdenRaw": 0,
       "workaroundAuthors": 0,
       "score": {
-        "voteDemand": 70.7,
+        "voteDemand": 70.9,
         "useCaseEvidence": 31.8,
         "workaroundBurden": 0,
-        "composite": 46.5
+        "composite": 46.6
       },
       "confidence": {
         "level": "medium",
         "score": 0.47,
-        "rationale": "2 distinct qualified authors; 80 issue votes; 50% of reviewed comments qualified."
+        "rationale": "2 distinct qualified authors; 81 issue votes; 50% of reviewed comments qualified."
       },
       "trend": {
-        "votes7d": 2,
-        "votes30d": 2,
-        "score7d": 4.4,
-        "score30d": 4.4
+        "votes7d": 3,
+        "votes30d": 3,
+        "score7d": 4.5,
+        "score30d": 4.5
       },
       "comments": [
         {
@@ -1840,16 +1838,16 @@
         },
         {
           "date": "2026-12-21",
-          "votes": 80,
+          "votes": 81,
           "qualifiedAuthors": 2,
           "reactionBoost": 0.04,
           "workaroundBurdenRaw": 0,
           "formulaVersion": "1.0.0",
           "components": {
-            "voteDemand": 70.7,
+            "voteDemand": 70.9,
             "useCaseEvidence": 31.8,
             "workaroundBurden": 0,
-            "composite": 46.5
+            "composite": 46.6
           }
         }
       ],
@@ -9590,20 +9588,6 @@
       "comments": [],
       "snapshots": [
         {
-          "date": "2026-11-28",
-          "votes": 22,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 50.4,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 25.2
-          }
-        },
-        {
           "date": "2026-11-30",
           "votes": 22,
           "qualifiedAuthors": 0,
@@ -10022,9 +10006,23 @@
             "workaroundBurden": 0,
             "composite": 25.2
           }
+        },
+        {
+          "date": "2027-01-01",
+          "votes": 22,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 50.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 25.2
+          }
         }
       ],
-      "lastActivityAt": "2026-12-31T13:32:10Z"
+      "lastActivityAt": "2027-01-01T13:59:57Z"
     },
     {
       "id": "link-rel-prefetch",
@@ -11119,6 +11117,93 @@
       "lastActivityAt": "2026-12-08T17:18:53Z"
     },
     {
+      "id": "html-setters",
+      "slug": "html-setters",
+      "title": "HTML setter methods",
+      "summary": "Developer demand and implementation evidence for Html Setters.",
+      "summaryKind": "editorial",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 930,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/930"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-setters/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "unknown",
+      "missingBrowsers": [],
+      "votes": 17,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 46.5,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 23.2
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.19,
+        "rationale": "0 distinct qualified authors; 17 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 11,
+        "votes30d": 12,
+        "score7d": 7.5,
+        "score30d": 8.8
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-09-18",
+          "votes": 5,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 28.8,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 14.4
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "votes": 6,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 31.3,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 15.7
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "votes": 17,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 46.5,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 23.2
+          }
+        }
+      ],
+      "lastActivityAt": "2026-11-16T22:03:57Z"
+    },
+    {
       "id": "selection",
       "slug": "selection",
       "title": "::selection",
@@ -11483,93 +11568,6 @@
       "lastActivityAt": "2026-08-14T14:47:03Z"
     },
     {
-      "id": "html-setters",
-      "slug": "html-setters",
-      "title": "HTML setter methods",
-      "summary": "Developer demand and implementation evidence for Html Setters.",
-      "summaryKind": "editorial",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 930,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/930"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/html-setters/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "unknown",
-      "missingBrowsers": [],
-      "votes": 16,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 45.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 22.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.18,
-        "rationale": "0 distinct qualified authors; 16 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 10,
-        "votes30d": 11,
-        "score7d": 7.1,
-        "score30d": 8.4
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-09-18",
-          "votes": 5,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 28.8,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 14.4
-          }
-        },
-        {
-          "date": "2026-11-02",
-          "votes": 6,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 31.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 15.7
-          }
-        },
-        {
-          "date": "2026-11-16",
-          "votes": 16,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 45.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 22.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-11-16T22:03:57Z"
-    },
-    {
       "id": "image-function",
       "slug": "image-function",
       "title": "image()",
@@ -11886,6 +11884,100 @@
       "lastActivityAt": "2026-12-15T13:46:19Z"
     },
     {
+      "id": "interactivity",
+      "slug": "interactivity",
+      "title": "interactivity",
+      "summary": "The interactivity: inert CSS declaration makes an element and its descendants inert, like when using the inert HTML attribute. Inert elements can't be focused or clicked, their text can't be selected or found using the browser's find-in-page feature.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 305,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/305"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/interactivity/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 15,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 44.6,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 22.3
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.18,
+        "rationale": "0 distinct qualified authors; 15 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 1,
+        "votes30d": 1,
+        "score7d": 0.5,
+        "score30d": 0.5
+      },
+      "comments": [
+        {
+          "id": "IC_kwDOLb9kWM8AAAAB7uev4g",
+          "author": "ultradronson",
+          "authorAssociation": "NONE",
+          "sourceUrl": "https://github.com/web-platform-dx/developer-signals/issues/305#issuecomment-8303128546",
+          "createdAt": "2027-01-02T08:52:07Z",
+          "body": "## What I want to do with this feature\nDrop focus use css\n.el:focus{interactivity:inert;}\n\n## What I'm having to do in the meantime\nDrop focus use css\n.el:focus{visibility:hidden;}\nBut this works inconsistently across different browsers and versions.",
+          "parsedGoal": "Drop focus use css .el:focus{interactivity:inert;}",
+          "parsedWorkaround": "Drop focus use css .el:focus{visibility:hidden;} But this works inconsistently across different browsers and versions.",
+          "positiveReactions": 0,
+          "classification": "excluded",
+          "exclusionReason": "insufficient-specificity",
+          "themes": [
+            "developer experience"
+          ],
+          "workaroundSeverity": "none"
+        }
+      ],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 14,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 43.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 21.8
+          }
+        },
+        {
+          "date": "2027-01-02",
+          "votes": 15,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 44.6,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 22.3
+          }
+        }
+      ],
+      "lastActivityAt": "2027-01-02T08:52:07Z"
+    },
+    {
       "id": "navigation-source",
       "slug": "navigation-source",
       "title": ":navigation-source",
@@ -12139,68 +12231,6 @@
         }
       ],
       "lastActivityAt": "2026-12-15T09:05:25Z"
-    },
-    {
-      "id": "interactivity",
-      "slug": "interactivity",
-      "title": "interactivity",
-      "summary": "The interactivity: inert CSS declaration makes an element and its descendants inert, like when using the inert HTML attribute. Inert elements can't be focused or clicked, their text can't be selected or found using the browser's find-in-page feature.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 305,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/305"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/interactivity/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 14,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 43.6,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 21.8
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.18,
-        "rationale": "0 distinct qualified authors; 14 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 14,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 43.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 21.8
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:48:48Z"
     },
     {
       "id": "object-view-box",
@@ -13546,20 +13576,6 @@
       ],
       "snapshots": [
         {
-          "date": "2026-11-27",
-          "votes": 10,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 38.6,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 19.3
-          }
-        },
-        {
           "date": "2026-11-28",
           "votes": 10,
           "qualifiedAuthors": 0,
@@ -13978,9 +13994,23 @@
             "workaroundBurden": 0,
             "composite": 20
           }
+        },
+        {
+          "date": "2027-01-01",
+          "votes": 11,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 40,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 20
+          }
         }
       ],
-      "lastActivityAt": "2026-12-31T13:32:11Z"
+      "lastActivityAt": "2027-01-01T13:59:58Z"
     },
     {
       "id": "overflow-clip-margin",
@@ -15484,68 +15514,6 @@
       "lastActivityAt": "2026-10-07T21:57:50Z"
     },
     {
-      "id": "battery",
-      "slug": "battery",
-      "title": "Battery status",
-      "summary": "The navigator.getBattery() API obtains information about the device's battery, including charge level and status. Also known as the Battery API.",
-      "summaryKind": "source",
-      "issue": {
-        "owner": "web-platform-dx",
-        "repo": "developer-signals",
-        "number": 45,
-        "url": "https://github.com/web-platform-dx/developer-signals/issues/45"
-      },
-      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/battery/",
-      "categories": [
-        "Other"
-      ],
-      "supportState": "limited",
-      "missingBrowsers": [
-        "firefox",
-        "safari"
-      ],
-      "votes": 8,
-      "qualifiedAuthors": 0,
-      "reactionBoost": 0,
-      "workaroundBurdenRaw": 0,
-      "workaroundAuthors": 0,
-      "score": {
-        "voteDemand": 35.3,
-        "useCaseEvidence": 0,
-        "workaroundBurden": 0,
-        "composite": 17.7
-      },
-      "confidence": {
-        "level": "low",
-        "score": 0.14,
-        "rationale": "0 distinct qualified authors; 8 issue votes; 0% of reviewed comments qualified."
-      },
-      "trend": {
-        "votes7d": 0,
-        "votes30d": 0,
-        "score7d": 0,
-        "score30d": 0
-      },
-      "comments": [],
-      "snapshots": [
-        {
-          "date": "2026-08-14",
-          "votes": 8,
-          "qualifiedAuthors": 0,
-          "reactionBoost": 0,
-          "workaroundBurdenRaw": 0,
-          "formulaVersion": "1.0.0",
-          "components": {
-            "voteDemand": 35.3,
-            "useCaseEvidence": 0,
-            "workaroundBurden": 0,
-            "composite": 17.7
-          }
-        }
-      ],
-      "lastActivityAt": "2026-08-14T14:45:15Z"
-    },
-    {
       "id": "beforeunload",
       "slug": "beforeunload",
       "title": "beforeunload",
@@ -16375,6 +16343,68 @@
         }
       ],
       "lastActivityAt": "2026-08-26T12:10:11Z"
+    },
+    {
+      "id": "battery",
+      "slug": "battery",
+      "title": "Battery status",
+      "summary": "The navigator.getBattery() API obtains information about the device's battery, including charge level and status. Also known as the Battery API.",
+      "summaryKind": "source",
+      "issue": {
+        "owner": "web-platform-dx",
+        "repo": "developer-signals",
+        "number": 45,
+        "url": "https://github.com/web-platform-dx/developer-signals/issues/45"
+      },
+      "featureUrl": "https://web-platform-dx.github.io/web-features-explorer/features/battery/",
+      "categories": [
+        "Other"
+      ],
+      "supportState": "limited",
+      "missingBrowsers": [
+        "firefox",
+        "safari"
+      ],
+      "votes": 7,
+      "qualifiedAuthors": 0,
+      "reactionBoost": 0,
+      "workaroundBurdenRaw": 0,
+      "workaroundAuthors": 0,
+      "score": {
+        "voteDemand": 33.4,
+        "useCaseEvidence": 0,
+        "workaroundBurden": 0,
+        "composite": 16.7
+      },
+      "confidence": {
+        "level": "low",
+        "score": 0.14,
+        "rationale": "0 distinct qualified authors; 7 issue votes; 0% of reviewed comments qualified."
+      },
+      "trend": {
+        "votes7d": 0,
+        "votes30d": 0,
+        "score7d": 0,
+        "score30d": 0
+      },
+      "comments": [],
+      "snapshots": [
+        {
+          "date": "2026-08-14",
+          "votes": 7,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 33.4,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 16.7
+          }
+        }
+      ],
+      "lastActivityAt": "2026-08-14T14:45:15Z"
     },
     {
       "id": "color-mix-variadic",
@@ -28230,9 +28260,23 @@
             "workaroundBurden": 0,
             "composite": 0
           }
+        },
+        {
+          "date": "2027-01-01",
+          "votes": 0,
+          "qualifiedAuthors": 0,
+          "reactionBoost": 0,
+          "workaroundBurdenRaw": 0,
+          "formulaVersion": "1.0.0",
+          "components": {
+            "voteDemand": 0,
+            "useCaseEvidence": 0,
+            "workaroundBurden": 0,
+            "composite": 0
+          }
         }
       ],
-      "lastActivityAt": "2026-12-31T13:32:12Z"
+      "lastActivityAt": "2027-01-01T13:59:59Z"
     },
     {
       "id": "document-isolation-policy",
